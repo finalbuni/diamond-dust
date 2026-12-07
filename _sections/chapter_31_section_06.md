@@ -24,7 +24,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That much was satisfying enough. And it had to be satisfying.</p>
 
-<p>The day after signing the lease for the apartment, Liu left the hotel and parked his car diagonally across from The Hands. He was waiting for Yeehyeon to leave for his morning walk.</p>
+<p>The day after signing the purchase contract for the apartment, Liu left the hotel and parked his car diagonally across from The Hands. He was waiting for Yeehyeon to leave for his morning walk.</p>
 
 <p>The nondescript car with heavily tinted windows was suitable for hiding.</p>
 
@@ -70,11 +70,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even though Yeehyeon's neck, without even a scarf, looked cold, and even though he wanted to button up his coat for him, there was nothing the current version of himself could do. He had once been right beside him, even inside him….</p>
 
-<p>Liu forced a smile, hiding his bitterness as if speaking directly to Seo Yeehyeon.</p>
+<p>Liu forced a smile, hiding his bitterness as if speaking directly to Yeehyeon.</p>
 
 <p>"Our Seo Yeehyeon has truly become a Parisian."</p>
 
-<p>Unaware that someone was watching him, Yeehyeon began sketching objects, scenery, and people around him. Judging by the way his focused gaze kept tracking the busy movements of passersby, it seemed he was drawing a bicycle parked nearby.</p>
+<p>Unaware that someone was watching him, Yeehyeon began sketching objects, scenery, and people around him. Judging by the way his gaze kept moving busily, it seemed he was drawing a bicycle parked nearby.</p>
 
 <p>As he watched Yeehyeon's intensely concentrated and composed face, the rigid worry on Liu's face slowly melted away. In its place, a gentle fondness welled up.</p>
 
@@ -218,7 +218,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Although he had asked Yuni to monitor Yeehyeon's health and report any abnormalities — keeping it secret from Yeehyeon — he couldn't feel completely reassured. This was especially true because he knew Yeehyeon wouldn't let people around him notice if he wasn't feeling well.</p>
 
-<p>"Even if it meant physically separating you from him, you should have removed him from that situation entirely."</p>
+<p>"Even if it meant moving him physically far away from you, you should have removed Yeehyeon-ssi from that situation entirely."</p>
 
 <p>When he confessed that he was the Ghost and that he was Changing Yeehyeon, Choi Inwu had said that with contempt in his eyes. He said that if Liu couldn't resist the power of pheromones near Yeehyeon, he should have maintained a distance where they couldn't work.</p>
 
@@ -258,7 +258,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu deeply inhaled the filter of his cigarette.</p>
 
-<p>He remembered Yeehyeon's pheromones. That richness and power, as if secreted by the highest-ranking Golden Omega, forcing a state of willing submission. They would call out and pull close his own pheromones, hidden deep beyond the defensive walls, and then seductively wrap around them and swallow them whole….</p>
+<p>He remembered Yeehyeon's pheromones. That richness and power, as if secreted by the highest-ranking Golden Omega, leaving him no choice but to submit and be dragged along. They would call out and pull close his own pheromones, hidden deep beyond the defensive walls, and then seductively wrap around them and swallow them whole….</p>
 
 <p>He remembered the ecstasy when the two pheromones achieved complete union, maximizing their communion. How could he possibly forget?</p>
 
@@ -292,7 +292,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah? What's up?"</p>
 
-<p>[You call on a weekend and immediately bring that up?]</p>
+<p>[I call on a weekend and immediately bring that up?]</p>
 
 <p>"Sunday's almost over, I thought something urgent might have come up…"</p>
 
@@ -356,7 +356,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Whether things weren't going his way or not, the man's expression and gait looked rushed and anxious.</p>
 
-<p>In Liu's memory, Ben was always frivolous when he was with his colleagues — the type to hold back from everything, act nonchalant, avoid serious conversations, and be quite playful. Yet even such a man seemed to have worries. He just didn't share them with others.</p>
+<p>In Liu's memory, the man was always frivolous when he was with his colleagues — the type to hold back from everything, act nonchalant, avoid serious conversations, and be quite playful. Yet even such a man seemed to have worries. He just didn't share them with others.</p>
 
 <p>As far as Liu knew, Ben hadn't been able to release any new work for several months now.</p>
 
@@ -366,7 +366,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The art world today changed just as rapidly as the fashion industry. New stars emerged in droves, and just as many were pushed aside. Many artists, despite retaining their talent, left on their own because their mental fortitude couldn't keep up.</p>
 
-<p>Liu let out a heavy sigh as he watched Ben's retreating figure cross the bridge over the canal and disappear into the distance.</p>
+<p>Liu let out a heavy sigh as he watched the man's retreating figure cross the bridge over the canal and disappear into the distance.</p>
 
 <p>It was bitter, but unavoidable. He supposed The Hands was also trying hard to help their affiliated artists overcome slumps. He stubbed out the cigarette he had briefly smoked in the ashtray. The taste in his mouth was bitter.</p>
 

@@ -104,7 +104,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I bet you will. I think you'll be able to read it soon enough."</p>
 
-<p>The child broke into a wide, happy smile. It was a smile Liu couldn't help but return.</p>
+<p>The child broke into a wide, happy smile. It was a smile he couldn't help but return.</p>
 
 <p>"So, can you keep this a secret between detectives?"</p>
 
@@ -218,7 +218,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>In the mirror, Yeehyeon quickly receded into the distance.</p>
 
-<p>He imagined immediately wrenching the wheel, stopping the car, and revealing himself in front of him. <em>Yeehyeon, it's Christmas.</em> What would his reaction be if he offered that awkward smile as an excuse?</p>
+<p>He imagined immediately wrenching the wheel, stopping the car, and revealing himself in front of him. <em>Yeehyeon-ah, it's Christmas.</em> What would his reaction be if he offered that awkward smile as an excuse?</p>
 
 <p>Liu rested his elbow on the window frame and toyed with his lower lip, letting out a wry smile. It was nothing but useless fantasy.</p>
 
@@ -322,7 +322,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Go and take him back."</p>
 
-<p>He had said that with a challenging look — go and steal Yeehyeon back. Because Kwon Juhan was someone who dreamed a Peter Pan-like dream, wanting Phantom to remain whole more than anyone else. The changed relationship between Liu and Yeehyeon might have been a wound for Juhan comparable to his parents' divorce.</p>
+<p>He had said that with a challenging look — go and steal Yeehyeon back. Because he was someone who dreamed a Peter Pan-like dream, wanting Phantom to remain whole more than anyone else. The changed relationship between Liu and Yeehyeon might have been a wound for Kwon Juhan comparable to his parents' divorce.</p>
 
 <p><em>Take him back….</em></p>
 
@@ -378,7 +378,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As he casually glanced over his shoulder just after turning the corner, he noticed Ben from The Hands following behind him. Strictly speaking, Ben wasn't following him; they were simply headed to the same destination.</p>
 
-<p>While pretending to browse the store displays, Ben passed Liu.</p>
+<p>While Liu pretended to browse the store displays, Ben passed him.</p>
 
 <p>Tap, tap. Ben shook the snow off his feet after stamping them on the steps and disappeared inside the main entrance of The Hands. In that moment, Ben was the man Liu envied most in the world. He lived in the same building as Yeehyeon and could visit him whenever he wanted.</p>
 
@@ -390,7 +390,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He pictured Yeehyeon spending a boisterous, warm year-end surrounded by people. With a faint smile, Liu turned away. Should he find some stark bar, one lacking any soft Christmas cheer, and have another drink? With that thought, he walked slowly toward the apartment.</p>
 
-<p>He stopped on the street to slow his pace and took out his cigarette pack. He cupped his left hand around the tip of the cigarette to shield it from the wind and struck a match.</p>
+<p>He stopped on the street to slow his pace and took out his cigarette pack. He cupped his left hand around the tip of the cigarette to shield it from the wind to light it.</p>
 
 <p>Crackling. The sound of footsteps running down the snow-covered alley suddenly captured Liu's attention.</p>
 
@@ -404,7 +404,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His left hand moved of its own accord, pulling the cigarette from his lips.</p>
 
-<p>White breath plumed from Yeehyeon's lips as he gasped for air. He couldn't believe it.</p>
+<p>White breath plumed from Yeehyeon's lips as he gasped for air. Liu couldn't believe it.</p>
 
 <p><em>Should he run? Did he have to run?</em></p>
 

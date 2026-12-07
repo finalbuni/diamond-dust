@@ -30,7 +30,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I figured as much."</p>
 
-<p>Liu snorted, never taking his eyes off the road ahead. He hadn't expected Choi Inwu, Shushu, and the three of them to finish with just a meal.</p>
+<p>Liu snorted, never taking his eyes off the road ahead. He hadn't expected the three of them — Choi Inwu, Shushu, and Manager Han — to finish with just a meal.</p>
 
 <p>[Choi Inwu is one thing, but when did Shushu get such a high tolerance? He downed two bottles of wine by himself. Director Liu, have you ever seen Shushu drink that much?]</p>
 
@@ -38,11 +38,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[Hasn't it been a long time since Director Liu had drinks with anyone these days? Huh?]</p>
 
-<p>The sound of an awkward, guilty laugh came through the receiver.</p>
+<p>Apparently, his awkward, apologetic laugh had carried through the phone.</p>
 
 <p>[Trying to laugh it off, are we? Anyway — Jeong Se-in has turned into a total drunk, hanging around Choi Inwu so often lately.]</p>
 
-<p>Jeong Se-in was the Korean pronunciation of Shushu's Hong Kong name, Zhang Shuiyan. Just like how Awi went by Liu in Korea.</p>
+<p>Jeong Se-in was the Korean pronunciation of Shushu's Hong Kong name, Zhang Shuiyan. Just like how Liu went by Director Liu in Korea.</p>
 
 <p>[Ah, but why are you calling?]</p>
 
@@ -78,7 +78,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu let out a silent laugh at how unpredictable life truly was.</p>
 
-<p>"No. I have to go out this afternoon. Thank you."</p>
+<p>"No. I have to go out in the afternoon. Thank you."</p>
 
 <p>After ending the call, he quickly booked a flight for 4:30 PM. Even as he did so, he made sure not to forget to check on the situation across the canal.</p>
 
@@ -102,7 +102,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You certainly don't give me a moment to let my guard down."</p>
 
-<p>He tossed the cigarette pack onto the trench coat in the passenger seat and took off his sunglasses. While hooking the arms of the sunglasses onto the V-neck of his sweater, he continued to observe the group's movements with his eyes.</p>
+<p>He tossed the cigarette pack onto the trench coat in the passenger seat and took off his sunglasses. While hooking the arms of the sunglasses onto the V-neck of his sweater, Liu continued to observe the group's movements with his eyes.</p>
 
 <p>A smile spread across his face when he spotted Yeehyeon walking with both hands shoved into the pockets of his coat.</p>
 
@@ -160,7 +160,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The rabbit, dressed in a waistcoat and jacket while holding a pocket watch, appeared to be a high-quality, rather elaborately made piece. It was also quite large, about the height of a four- or five-year-old child.</p>
 
-<p>The drawing that Morae had hung on the wall of the beach club in Bali.</p>
+<p>The drawing that Lim Morae had hung on the wall of the beach club in Bali.</p>
 
 <p>And now, it was the drawing carefully placed on the bedside table next to Liu's bed.</p>
 
@@ -204,7 +204,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Life in Seoul, for Liu, was like being underwater. And the time spent in Paris, where he could look at Yeehyeon even just a little closer, was like the sumbisori.</p>
 
-<p>They passed a sign indicating ten kilometers remained to Charles de Gaulle.</p>
+<p>He passed a sign indicating ten kilometers remained to Charles de Gaulle.</p>
 
 <p>It was time to dive again.</p>
 

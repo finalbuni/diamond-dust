@@ -20,7 +20,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>They first had to go through an interview with Manager Han. Afterward, a select few deemed promising by Manager Han would be sent to the Director, Liu Weikun.</p>
 
-<p>"I heard that Seo Yeehyeon was discovered here at Phantom."</p>
+<p>"I heard that Artist Seo Yeehyeon was discovered here at Phantom."</p>
 
 <p>And six or seven out of ten of them inevitably brought up Seo Yeehyeon's name.</p>
 
@@ -28,13 +28,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Pretending not to be surprised, pretending his heart hadn't dropped at that name, he would try to maintain a composed demeanor and ask,</p>
 
-<p>"Is the fact that we discovered Seo Yeehyeon the reason you want to sign with us?"</p>
+<p>"Is the fact that we discovered Artist Seo Yeehyeon the reason you want to sign with us?"</p>
 
 <p>"He's a fairly successful artist in our generation. I'm not interested in recognition from the mainstream market, but I don't want to be ignored either. If I'm going to do work that divides opinion anyway, I'd rather be clearly hated and clearly loved. For people like me, he's practically a role model."</p>
 
-<p>Even from a place this far removed, Yeehyeon's name was still being heard. He was continuing to grow — not by Liu Weikun's side.</p>
+<p>Even from a place this far removed, Yeehyeon's name was still being heard. Artist Seo Yeehyeon was continuing to grow — not by Liu Weikun's side.</p>
 
-<p>"But of course, I'll be different from Seo Yeehyeon."</p>
+<p>"But of course, I'll be different from Artist Seo Yeehyeon."</p>
 
 <p>"What do you mean by that?"</p>
 
@@ -48,11 +48,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu would close the portfolio and explain to each of them, every time.</p>
 
-<p>"Seo Yeehyeon didn't betray Phantom. It was simply a decision made after mutual consultation because we judged it to be a very good opportunity for him. He wasn't our business tool — he was a friend."</p>
+<p>"Seo Yeehyeon-ssi didn't betray Phantom. It was simply a decision made after mutual consultation because we judged it to be a very good opportunity for him. He wasn't our business tool — he was a friend."</p>
 
 <p>After they left with expressions of having made a mistake, he inevitably wanted a cigarette. Sometimes he felt something almost vicious stir in him. It was anger directed at himself.</p>
 
-<p>Even without the Changing, Yeehyeon should have gone to The Hands. It was too great an opportunity for him as an artist, and the experience there would allow him to grow far more. He couldn't ask him to give up such a chance. That wouldn't be love.</p>
+<p>Even without the Changing, Seo Yeehyeon should have gone to The Hands. It was too great an opportunity for him as an artist, and the experience there would allow him to grow far more. He couldn't ask him to give up such a chance. That wouldn't be love.</p>
 
 <p>And perhaps, if it hadn't been for the Changing, Liu himself would have abandoned Phantom for Yeehyeon and gone to Paris with him. The word "abandon" might sound harsh, but he wouldn't have hesitated for a moment. That was the truth.</p>
 
@@ -70,7 +70,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 </div>
 {% include scene-break.html %}
 <div id="section-2" class="hybrid-section" data-section="2">
-<p>The group exhibition of artists belonging to the Autumn Collection was one of Phantom's annual events.</p>
+<p>The autumn group exhibition of Phantom’s affiliated artists was one of Phantom's annual events.</p>
 
 <p>Prior to the main exhibition, a pre-opening event was held for VIP clients. Because of this, the lights at Phantom remained on late into the night.</p>
 
@@ -86,7 +86,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The man, who was around Liu's age, was a new client introduced through one of the existing VIPs. Though still young, he was a significant collector who had already purchased dozens of pieces in less than half a year.</p>
 
-<p>"This is the artist Jin Jaeyeon. He received a very positive reception at this year's Hong Kong Art Fair — all the pieces he exhibited there sold out. I think they would fit well with the collection you have, Jeongmin."</p>
+<p>"This is the artist Jin Jaeyeon. He received a very positive reception at this year's Hong Kong Art Fair — all the pieces he exhibited there sold out. I think they would fit well with the collection you have, Jeongmin-ssi."</p>
 
 <p>"This artist is an Omega, correct…?"</p>
 
@@ -94,7 +94,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>What does an artist's gender have to do with their work?</em> It was an uncomfortable question, but he couldn't simply refuse to answer.</p>
 
-<p>"You must have met the artist as well, Director?"</p>
+<p>"You must have met Artist-nim as well, Director-nim?"</p>
 
 <p>"Well… yes. He's one of our affiliated artists."</p>
 
@@ -104,17 +104,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>This man showing his interest in Liu was also an Omega. That much was certain, unless Liu's pheromone nervous system had completely broken down. And he was probably a Golden Omega at that.</p>
 
-<p>He was keeping tabs on the other Omegas around Liu, even though they had no relationship whatsoever.</p>
+<p>The man was keeping tabs on the other Omegas around Liu, even though they had no relationship whatsoever.</p>
 
 <p>Liu wasn't naive enough to misread the intention behind the man's words and actions.</p>
 
 <p>And he was seasoned enough to naturally pretend he hadn't noticed, even while understanding everything.</p>
 
-<p>"I also heard I had some talent for painting when I was young…. But after meeting so many artists while doing this job, I realized it wasn't something I could achieve. It's a realm where overwhelming geniuses are active. Just being able to assist with their work and appreciate it up close is a great joy. Would you like to see another piece by Jin Jaeyeon?"</p>
+<p>"I also heard I had some talent for painting when I was young…. But after meeting so many artists while doing this job, I realized it wasn't something I could achieve. It's a realm where overwhelming geniuses are active. Just being able to assist with their work and appreciate it up close is a great joy. Would you like to see another piece by Artist Jin Jaeyeon?"</p>
 
 <p>The man didn't hide his disappointment at Liu's pretense of indifference. Nor did he back down.</p>
 
-<p>"If I purchase that painting from earlier, will you bring it over yourself, Director?"</p>
+<p>"If I purchase that painting from earlier, will you bring it over yourself, Director-nim?"</p>
 
 <p>"Haha…. Deliveries are usually handled by staff member Kwon Juhan."</p>
 
@@ -130,7 +130,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I am not an escort."</p>
 
-<p>Even as a VIP client, Liu refused to act subserviently.</p>
+<p>Even to a VIP client, Liu refused to act subserviently.</p>
 
 <p>His policy was to respond politely and respectfully, but never to grovel just to sell a painting. If a gallery had good artists and good work, flattery was unnecessary — that had been Phantom's operating philosophy since opening day.</p>
 
@@ -182,7 +182,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His demeanor while attending to clients now was much the same.</p>
 
-<p>Judging by his somewhat stiff expression and rigid posture, Liu seemed to be aware of the man's interest and was clearly signaling his refusal. To Manager Han, who knew Liu well, they did not appear to be hitting it off at all. The VIP client's hopes would likely remain just that.</p>
+<p>Judging by his somewhat stiff expression and rigid posture, Liu seemed to be aware of the man's interest and was clearly signaling his refusal. To Manager Han, who knew Liu well, they did not appear to be hitting it off at all. The VIP clients' hopes would likely remain just that.</p>
 
 <p>Other than that, there were no longer any signs of instability, or of someone so absorbed in his own world that he was unable to function socially.</p>
 
@@ -222,17 +222,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Haha…. As far as I know, no — but who can truly know what's going on inside him?"</p>
 
-<p>"People around him won't leave him alone, yet I haven't heard anything about him seeing someone. Look over there, Jeongmin is making a move on Director Liu right now. Am I wrong?"</p>
+<p>"People around him won't leave him alone, yet I haven't heard anything about him seeing someone. Look over there, Jeongmin-ssi is making a move on Director Liu right now. Am I wrong?"</p>
 
 <p>When the woman with the white brooch nudged her neighbor, the person next to her glanced toward Liu and nodded.</p>
 
-<p>"Of course it's a move. Otherwise, why would Jeongmin be buying up paintings like that?"</p>
+<p>"Of course it's a move. Otherwise, why would Jeongmin-ssi be buying up paintings like that?"</p>
 
 <p>"Please don't talk like that. He probably purchased them because he liked the artwork."</p>
 
 <p>Manager Han reacted with some firmness, sensing the conversation was veering in a strange direction. Vicious rumors always tended to start in settings like this.</p>
 
-<p><em>Jeongmin was making a move on Phantom's Director Liu, Director Liu didn't seem to mind, the two were dating, Jeongmin had even gone to pay a formal visit to Director Liu's family home….</em> Rumors swelled up just like that, in an instant.</p>
+<p><em>Jeongmin-ssi was making a move on Phantom's Director Liu, Director Liu didn't seem to mind, the two were dating, Jeongmin-ssi had even gone to pay a formal visit to Director Liu's family home….</em> Rumors swelled up just like that, in an instant.</p>
 
 <p>"Or maybe Director Liu has someone he's hiding overseas?"</p>
 
@@ -270,7 +270,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>What is it? Why has that man been creating so many secrets lately?</em></p>
 
-<p>"Director Liu, Jeongmin! Come over here already! Come mingle with us!"</p>
+<p>"Director Liu, Jeongmin-ssi! Come over here already! Come mingle with us!"</p>
 
 <p>The woman with the white brooch waved her hand enthusiastically, calling the two of them over. Liu turned toward them and approached with a gentle smile.</p>
 
@@ -288,7 +288,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What were you two talking about so intently? You both looked very serious."</p>
 
-<p>"I've been expanding my collection lately. I was just asking the Director for some advice."</p>
+<p>"I've been expanding my collection lately. I was just asking the Director-nim for some advice."</p>
 
 <p>Judging by Liu's demeanor, he had clearly declined the man's advances, yet Jeongmin didn't seem the least bit discouraged.</p>
 
@@ -296,7 +296,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Receiving others' interest was as common as breathing for Liu. Thus he couldn't help but become an expert at refusing it.</p>
 
-<p>"Oh, speaking of which, I heard Seo Yeehyeon released another new work."</p>
+<p>"Oh, speaking of which, I heard Artist Seo Yeehyeon released another new work."</p>
 
 <p>It happened in an instant.</p>
 
@@ -318,15 +318,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>No one suspected any connection between the name Seo Yeehyeon and Liu's blunder. Only Manager Han, Choi Inwu, and Kwon Juhan exchanged knowing, bitter glances.</p>
 
-<p>"I saw the article about Seo's new work too. The Colorful Ghosts series. The impact is incredible this time as well, isn't it?"</p>
+<p>"I saw the article about Artist Seo's new work too. The Colorful Ghosts series. The impact is incredible this time as well, isn't it?"</p>
 
-<p>"Seo is quite diligent for someone so young. Consistent work — that's a very important virtue for an artist."</p>
+<p>"Artist Seo is quite diligent for someone so young. Consistent work — that's a very important virtue for an artist."</p>
 
 <p>The woman with the white brooch, who had always held Yeehyeon in high regard, nodded with a pleased expression. Behind her, someone raised a differing opinion in an excited tone.</p>
 
 <p>"But the critical reception to this latest series seems sharply divided, doesn't it?"</p>
 
-<p>"When you're young, you have to try making those kinds of pieces. Only by pushing your own style to the absolute limit does the real thing emerge. Can you call yourself an artist if you're just pandering to critics? Of course, his recent works are good, but I'm really looking forward to what Seo will release after he turns thirty."</p>
+<p>"When you're young, you have to try making those kinds of pieces. Only by pushing your own style to the absolute limit does the real thing emerge. Can you call yourself an artist if you're just pandering to critics? Of course, his recent works are good, but I'm really looking forward to what Artist Seo will release after he turns thirty."</p>
 
 <p>"Still, I find that artist a bit much."</p>
 
@@ -336,13 +336,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Before being an artist, one must first be a decent human being. I'm the type who can't separate the art from the artist."</p>
 
-<p>"Why? What does that mean? Did Seo have some kind of scandal?"</p>
+<p>"Why? What does that mean? Did Artist Seo have some kind of scandal?"</p>
 
 <p>The man in the horn-rimmed glasses tilted his head and asked.</p>
 
-<p>"Honestly, it was thanks to Director Liu that Seo Yeehyeon could get to where he is. The Director discovered him and barely gave him a foothold, and then he just left immediately for The Hands…. Frankly, it makes him look like an opportunist."</p>
+<p>"Honestly, it was thanks to Director Liu-nim that Artist Seo Yeehyeon could get to where he is. The Director-nim discovered him and barely gave him a foothold, and then he just left immediately for The Hands…. Frankly, it makes him look like an opportunist."</p>
 
-<p>Just as Jeongmin was finishing his sentence, Liu's footsteps could be heard returning. Manager Han involuntarily checked Liu's expression. It was calm and unreadable, but judging by the distance, he had certainly heard everything Jeongmin said.</p>
+<p>Just as Jeongmin was finishing his sentence, Liu's footsteps could be heard returning. Manager Han involuntarily checked Liu's expression. It was calm and unreadable, but judging by the distance, it seemed he must have heard everything Jeongmin said.</p>
 
 <p>"Director Liu, your trousers — don't you need to change?"</p>
 
@@ -350,11 +350,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu shrugged in response to someone's concerned remark and sat back down. He must have heard Jeongmin's words, but seemed determined not to react to them. That was a relief.</p>
 
-<p>"Opportunist…. I've only met Seo Yeehyeon a few times at Phantom, but he didn't strike me as that kind of person."</p>
+<p>"Opportunist…. I've only met Artist Seo Yeehyeon a few times at Phantom, but he didn't strike me as that kind of person."</p>
 
 <p>"That's right. He was surprisingly gentle, given the intensity of the work he creates."</p>
 
-<p>"Seo is like mild milk soap."</p>
+<p>"Artist Seo is like mild milk soap."</p>
 
 <p>Manager Han hoped this topic would drop here, but the situation wasn't unfolding as she'd hoped.</p>
 
@@ -376,13 +376,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Someone voiced reluctant agreement, but the woman with the white brooch spoke with conviction.</p>
 
-<p>"But it's also true that once you reach our age, you develop an eye for distinguishing what's real from what's fake. In my view, Seo isn't someone who says one thing and does another."</p>
+<p>"But it's also true that once you reach our age, you develop an eye for distinguishing what's real from what's fake. In my view, Artist Seo isn't someone who says one thing and does another."</p>
 
 <p>"Still, it's an undeniable fact that he left Phantom and accepted an offer from somewhere else before the contract was even up."</p>
 
 <p>Jeongmin's assertiveness was slowly making the atmosphere awkward. Kwon Juhan, quick to notice this, slyly worked his way into the conversation with his characteristic easygoing manner.</p>
 
-<p>"Hey, don't put it so strongly. Seo Yeehyeon received that offer because he had the talent, and it was the Director himself who practically pushed him toward that opportunity to gain experience."</p>
+<p>"Hey, don't put it so strongly. Artist Seo Yeehyeon received that offer because he had the talent, and it was the Director-nim himself who practically pushed him toward that opportunity to gain experience."</p>
 
 <p>At the end of Juhan's remark, Jeongmin looked over at Liu, seated across from him. The indifferent man was sipping champagne, not even sparing Jeongmin a glance.</p>
 
@@ -392,17 +392,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>How desperate must he have been to go that far? Couldn't he have been more gracious about refusing — wrapped a towel around that naked body, at least?</em></p>
 
-<p>Even so, even after suffering that humiliation, Jeongmin couldn't bring himself to give up.</p>
+<p>Even so, even after suffering that humiliation, Jeongmin couldn't bring himself to give him up.</p>
 
-<p>"Director Liu always considers the artists' perspective. Someone as generous as him deserved more loyalty in return. Just because he recommended it doesn't mean Seo had to actually go…. I don't think it looks good."</p>
+<p>"Director Liu-nim always considers the artists' perspective. Someone as generous as him deserved more loyalty in return. Just because he recommended it doesn't mean Seo had to actually go…. I don't think it looks good."</p>
 
 <p>"Let's drop this topic. He was our affiliated artist, and it was an amicable agreement between both parties."</p>
 
 <p>Liu, who had been silent until then, spoke to Jeongmin in a low, measured voice.</p>
 
-<p>"It's because you, Director, are too generous and lenient that you were taken advantage of. That was an opportunity that wouldn't have existed without you in the first place — there's a limit to how ungrateful one can be."</p>
+<p>"It's because you, Director-nim, are too generous and lenient that you were taken advantage of. That was an opportunity that wouldn't have existed without Director-nim in the first place — there's a limit to how ungrateful one can be."</p>
 
-<p>"No, I mean, Yeehyeon — Seo Yeehyeon didn't betray anyone."</p>
+<p>"No, I mean, Yeehyeon — Artist Seo Yeehyeon didn't betray anyone."</p>
 
 <p>Kwon Juhan stood awkwardly, not knowing what to do, glancing at Liu. But Jeongmin, convinced that Liu had been betrayed by Seo Yeehyeon, only intensified the criticism. It was his way of defending Liu.</p>
 
@@ -418,7 +418,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Perhaps Seo Yeehyeon didn't use me — but rather, I committed a terrible sin against Seo Yeehyeon that left him no choice but to leave."</p>
 
-<p>"How could that be? What fault could someone like you possibly have committed against such a rookie artist? Someone who goes around stabbing people in the back with that innocent face, knowing nothing  — "</p>
+<p>"How could that be? What fault could someone like you, Director-nim, possibly have committed against such a rookie artist? Someone who goes around stabbing people in the back with that innocent face, knowing nothing  — "</p>
 
 <p>This time, Liu sprang to his feet. He walked around the long table until he was standing behind Jeongmin.</p>
 
@@ -440,7 +440,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know. Such a composed person…."</p>
 
-<p>"The Director must have had too much to drink today. You know how much he cares for his artists. He didn't part badly with Yeehyeon — I mean, with Seo — but perhaps he got heated because of the constant misunderstandings."</p>
+<p>"The Director-nim must have had too much to drink today. You know how much he cares for his artists. He didn't part badly with Yeehyeonie — I mean, with Artist Seo — but perhaps he got heated because of the constant misunderstandings."</p>
 
 <p>While Juhan skillfully calmed the other patrons, Manager Han called the event staff over to clean up. Meanwhile, the two men were halfway down the marble staircase, its curve sweeping elegantly.</p>
 
@@ -452,7 +452,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>Who said he was getting better?</em></p>
 
-<p><em>He hadn't forgotten that man, nor did he have any intention of forgetting him.</em></p>
+<p><em>That man hadn't forgotten, nor did he have any intention of forgetting.</em></p>
 
 <p><em>He might look fine on the outside, but it was clear he was bleeding somewhere no one could see, carrying a serious internal wound. His heart wasn't here. In this place without Yeehyeon, he was merely wandering like a ghost.</em></p>
 </div>
@@ -506,7 +506,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Stop with that disgusting talk and just go."</p>
 
-<p>"Who said anything about sleeping with you? I'm not into some big muscle-bound Alpha anyway."</p>
+<p>"Who said anything about sleeping with you? I'm not into a muscle-bound Alpha bigger than me anyway."</p>
 
 <p>"……"</p>
 
@@ -548,13 +548,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Although Yeehyeon's tools and materials were gone, the easel, chair, and trolley remained. The furniture, a few potted plants, and miscellaneous household items were all still there.</p>
 
-<p>The yellowish light from the garden lamps slanted in through the window above. Standing blankly on the hazy stage of light, Liu looked around the empty room — as if searching for the owner even knowing he had already left.</p>
+<p>The yellowish light from the garden lamps slanted in through the window above. Standing blankly on the hazy stage of light, he looked around the empty room — as if searching for the owner even knowing he had already left.</p>
 
 <p>He lowered his head, brushed the back of his neck, and approached the bed. He had tidied this spot himself just a few days ago. He sat on the edge and swept his palm across the sheet. The bedding, too, was exactly what Yeehyeon had used.</p>
 
 <p>He had never entrusted the care of this basement to the housekeeper who helped with the chores. He had tended to everything here with his own hands.</p>
 
-<p>That was the case now, but for a long time he hadn't even dared come down here. It was only after meeting Morae and Yeehan in Bali the previous summer that he had finally been able to set foot in this place for the first time.</p>
+<p>That was the case now, but for a long time he hadn't even dared come down here. It was only after meeting Lim Morae and Seo Yeehan in Bali the previous summer that he had finally been able to set foot in this place for the first time.</p>
 
 <p>Yet even now, he still couldn't bring himself to sleep here.</p>
 
@@ -572,7 +572,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Just as he had lived without sharing this peculiar trait — no, this deformed trait called Ghost — with anyone, the state of sedimentation that had grown from his love with Yeehyeon was his burden alone to carry.</p>
 
-<p>He finished showering in the basement bathroom just as he was. The closet was stocked with underwear, pajamas, and loungewear he could use.</p>
+<p>He finished showering in the basement bathroom just as he was. The closet was stocked with underwear, pajamas, and loungewear Liu could use.</p>
 
 <p>And striped T-shirts were neatly hung on the hangers.</p>
 
@@ -730,13 +730,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It had already been several months since he started flying back and forth to Paris, spending over twenty-five hours round-trip on the plane every weekend. That was since he had used his summer vacation to visit Bali.</p>
 
-<p>He had met Morae and Yeehan at Double Six Beach in Bali.</p>
+<p>He had met Lim Morae and Seo Yeehan at Double Six Beach in Bali.</p>
 
 <p>Meeting them had never been the initial goal. He hadn't expected them to recognize him at all. It was practically a scouting trip — perhaps he had just wanted to soothe his longing indirectly by watching over the people who were precious to Yeehyeon.</p>
 
-<p>But Morae recognized Liu immediately and approached him. Then, pointing to the painting of Liu that Yeehyeon had done, she said:</p>
+<p>But Lim Morae recognized Liu immediately and approached him. Then, pointing to the painting of Liu that Yeehyeon had done, she said:</p>
 
-<p>"How could I not recognize him? Yeehyeon really has a talent."</p>
+<p>"How could I not recognize him? Yeehyeonie really has a talent."</p>
 
 <p>The man in the painting — wearing large rabbit ears and looking at the pocket watch dangling from his vest. It was unmistakably Liu, from every angle.</p>
 
@@ -754,11 +754,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But that wasn't the kind of reception he wanted from Yeehyeon.</p>
 
-<p>Simple pity wasn't enough. He wanted Yeehyeon's entire heart.</p>
+<p>Simple pity wasn't enough. He wanted his entire heart.</p>
 
 <p>After repeatedly booking and canceling plane tickets, Liu changed his mind following the Bali trip.</p>
 
-<p>For now, he decided to focus only on surviving. He had to live and endure if he wanted to wait for him. To do that, he accepted the conclusion that he could only breathe by looking at Yeehyeon, even from afar.</p>
+<p>For now, he decided to focus only on surviving. He had to live and endure if he wanted to wait for him. To do that, he accepted the conclusion that he could only breathe by looking at him, even from afar.</p>
 
 <p>He booked a ticket to Paris, and this time, he didn't cancel it.</p>
 
@@ -782,7 +782,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The real estate agent shrugged, speaking with a slight air of boastfulness.</p>
 
-<p>It had already been a month since Liu began touring apartments to secure a place in the 19th arrondissement, where The Hands was located. Although he was viewing three or four places per visit, a property that truly suited him had yet to appear.</p>
+<p>It had already been a month since he began touring apartments to secure a place in the 19th arrondissement, where The Hands was located. Although he was viewing three or four places per visit, a property that truly suited him had yet to appear.</p>
 
 <p>The conditions Liu had set were, in a way, simple.</p>
 
@@ -894,7 +894,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That much was satisfying enough. And it had to be satisfying.</p>
 
-<p>The day after signing the lease for the apartment, Liu left the hotel and parked his car diagonally across from The Hands. He was waiting for Yeehyeon to leave for his morning walk.</p>
+<p>The day after signing the purchase contract for the apartment, Liu left the hotel and parked his car diagonally across from The Hands. He was waiting for Yeehyeon to leave for his morning walk.</p>
 
 <p>The nondescript car with heavily tinted windows was suitable for hiding.</p>
 
@@ -940,11 +940,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even though Yeehyeon's neck, without even a scarf, looked cold, and even though he wanted to button up his coat for him, there was nothing the current version of himself could do. He had once been right beside him, even inside him….</p>
 
-<p>Liu forced a smile, hiding his bitterness as if speaking directly to Seo Yeehyeon.</p>
+<p>Liu forced a smile, hiding his bitterness as if speaking directly to Yeehyeon.</p>
 
 <p>"Our Seo Yeehyeon has truly become a Parisian."</p>
 
-<p>Unaware that someone was watching him, Yeehyeon began sketching objects, scenery, and people around him. Judging by the way his focused gaze kept tracking the busy movements of passersby, it seemed he was drawing a bicycle parked nearby.</p>
+<p>Unaware that someone was watching him, Yeehyeon began sketching objects, scenery, and people around him. Judging by the way his gaze kept moving busily, it seemed he was drawing a bicycle parked nearby.</p>
 
 <p>As he watched Yeehyeon's intensely concentrated and composed face, the rigid worry on Liu's face slowly melted away. In its place, a gentle fondness welled up.</p>
 
@@ -1088,7 +1088,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Although he had asked Yuni to monitor Yeehyeon's health and report any abnormalities — keeping it secret from Yeehyeon — he couldn't feel completely reassured. This was especially true because he knew Yeehyeon wouldn't let people around him notice if he wasn't feeling well.</p>
 
-<p>"Even if it meant physically separating you from him, you should have removed him from that situation entirely."</p>
+<p>"Even if it meant moving him physically far away from you, you should have removed Yeehyeon-ssi from that situation entirely."</p>
 
 <p>When he confessed that he was the Ghost and that he was Changing Yeehyeon, Choi Inwu had said that with contempt in his eyes. He said that if Liu couldn't resist the power of pheromones near Yeehyeon, he should have maintained a distance where they couldn't work.</p>
 
@@ -1128,7 +1128,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu deeply inhaled the filter of his cigarette.</p>
 
-<p>He remembered Yeehyeon's pheromones. That richness and power, as if secreted by the highest-ranking Golden Omega, forcing a state of willing submission. They would call out and pull close his own pheromones, hidden deep beyond the defensive walls, and then seductively wrap around them and swallow them whole….</p>
+<p>He remembered Yeehyeon's pheromones. That richness and power, as if secreted by the highest-ranking Golden Omega, leaving him no choice but to submit and be dragged along. They would call out and pull close his own pheromones, hidden deep beyond the defensive walls, and then seductively wrap around them and swallow them whole….</p>
 
 <p>He remembered the ecstasy when the two pheromones achieved complete union, maximizing their communion. How could he possibly forget?</p>
 
@@ -1162,7 +1162,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah? What's up?"</p>
 
-<p>[You call on a weekend and immediately bring that up?]</p>
+<p>[I call on a weekend and immediately bring that up?]</p>
 
 <p>"Sunday's almost over, I thought something urgent might have come up…"</p>
 
@@ -1226,7 +1226,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Whether things weren't going his way or not, the man's expression and gait looked rushed and anxious.</p>
 
-<p>In Liu's memory, Ben was always frivolous when he was with his colleagues — the type to hold back from everything, act nonchalant, avoid serious conversations, and be quite playful. Yet even such a man seemed to have worries. He just didn't share them with others.</p>
+<p>In Liu's memory, the man was always frivolous when he was with his colleagues — the type to hold back from everything, act nonchalant, avoid serious conversations, and be quite playful. Yet even such a man seemed to have worries. He just didn't share them with others.</p>
 
 <p>As far as Liu knew, Ben hadn't been able to release any new work for several months now.</p>
 
@@ -1236,7 +1236,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The art world today changed just as rapidly as the fashion industry. New stars emerged in droves, and just as many were pushed aside. Many artists, despite retaining their talent, left on their own because their mental fortitude couldn't keep up.</p>
 
-<p>Liu let out a heavy sigh as he watched Ben's retreating figure cross the bridge over the canal and disappear into the distance.</p>
+<p>Liu let out a heavy sigh as he watched the man's retreating figure cross the bridge over the canal and disappear into the distance.</p>
 
 <p>It was bitter, but unavoidable. He supposed The Hands was also trying hard to help their affiliated artists overcome slumps. He stubbed out the cigarette he had briefly smoked in the ashtray. The taste in his mouth was bitter.</p>
 
@@ -1302,7 +1302,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He desperately wanted to jump out of the driver's seat right then and call out to him.</p>
 
-<p>If he called out, "Yeehyeon!" he imagined Yeehyeon would stop walking and turn around, then rush over with a smile that seemed brighter by several magnitudes than the one he showed his colleagues — a smile encompassing his whole face and heart.</p>
+<p>If he called out, "Yeehyeon-ah!" he imagined Yeehyeon would stop walking and turn around, then rush over with a smile that seemed brighter by several magnitudes than the one he showed his colleagues — a smile encompassing his whole face and heart.</p>
 
 <p>He would embrace Yeehyeon fully, breathe in deeply the scent of Diamond Dust that only he was allowed to savor, and confess his true feelings.</p>
 
@@ -1352,7 +1352,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I figured as much."</p>
 
-<p>Liu snorted, never taking his eyes off the road ahead. He hadn't expected Choi Inwu, Shushu, and the three of them to finish with just a meal.</p>
+<p>Liu snorted, never taking his eyes off the road ahead. He hadn't expected the three of them — Choi Inwu, Shushu, and Manager Han — to finish with just a meal.</p>
 
 <p>[Choi Inwu is one thing, but when did Shushu get such a high tolerance? He downed two bottles of wine by himself. Director Liu, have you ever seen Shushu drink that much?]</p>
 
@@ -1360,11 +1360,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[Hasn't it been a long time since Director Liu had drinks with anyone these days? Huh?]</p>
 
-<p>The sound of an awkward, guilty laugh came through the receiver.</p>
+<p>Apparently, his awkward, apologetic laugh had carried through the phone.</p>
 
 <p>[Trying to laugh it off, are we? Anyway — Jeong Se-in has turned into a total drunk, hanging around Choi Inwu so often lately.]</p>
 
-<p>Jeong Se-in was the Korean pronunciation of Shushu's Hong Kong name, Zhang Shuiyan. Just like how Awi went by Liu in Korea.</p>
+<p>Jeong Se-in was the Korean pronunciation of Shushu's Hong Kong name, Zhang Shuiyan. Just like how Liu went by Director Liu in Korea.</p>
 
 <p>[Ah, but why are you calling?]</p>
 
@@ -1400,7 +1400,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu let out a silent laugh at how unpredictable life truly was.</p>
 
-<p>"No. I have to go out this afternoon. Thank you."</p>
+<p>"No. I have to go out in the afternoon. Thank you."</p>
 
 <p>After ending the call, he quickly booked a flight for 4:30 PM. Even as he did so, he made sure not to forget to check on the situation across the canal.</p>
 
@@ -1424,7 +1424,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You certainly don't give me a moment to let my guard down."</p>
 
-<p>He tossed the cigarette pack onto the trench coat in the passenger seat and took off his sunglasses. While hooking the arms of the sunglasses onto the V-neck of his sweater, he continued to observe the group's movements with his eyes.</p>
+<p>He tossed the cigarette pack onto the trench coat in the passenger seat and took off his sunglasses. While hooking the arms of the sunglasses onto the V-neck of his sweater, Liu continued to observe the group's movements with his eyes.</p>
 
 <p>A smile spread across his face when he spotted Yeehyeon walking with both hands shoved into the pockets of his coat.</p>
 
@@ -1482,7 +1482,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The rabbit, dressed in a waistcoat and jacket while holding a pocket watch, appeared to be a high-quality, rather elaborately made piece. It was also quite large, about the height of a four- or five-year-old child.</p>
 
-<p>The drawing that Morae had hung on the wall of the beach club in Bali.</p>
+<p>The drawing that Lim Morae had hung on the wall of the beach club in Bali.</p>
 
 <p>And now, it was the drawing carefully placed on the bedside table next to Liu's bed.</p>
 
@@ -1526,7 +1526,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Life in Seoul, for Liu, was like being underwater. And the time spent in Paris, where he could look at Yeehyeon even just a little closer, was like the sumbisori.</p>
 
-<p>They passed a sign indicating ten kilometers remained to Charles de Gaulle.</p>
+<p>He passed a sign indicating ten kilometers remained to Charles de Gaulle.</p>
 
 <p>It was time to dive again.</p>
 
@@ -1630,7 +1630,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I bet you will. I think you'll be able to read it soon enough."</p>
 
-<p>The child broke into a wide, happy smile. It was a smile Liu couldn't help but return.</p>
+<p>The child broke into a wide, happy smile. It was a smile he couldn't help but return.</p>
 
 <p>"So, can you keep this a secret between detectives?"</p>
 
@@ -1744,7 +1744,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>In the mirror, Yeehyeon quickly receded into the distance.</p>
 
-<p>He imagined immediately wrenching the wheel, stopping the car, and revealing himself in front of him. <em>Yeehyeon, it's Christmas.</em> What would his reaction be if he offered that awkward smile as an excuse?</p>
+<p>He imagined immediately wrenching the wheel, stopping the car, and revealing himself in front of him. <em>Yeehyeon-ah, it's Christmas.</em> What would his reaction be if he offered that awkward smile as an excuse?</p>
 
 <p>Liu rested his elbow on the window frame and toyed with his lower lip, letting out a wry smile. It was nothing but useless fantasy.</p>
 
@@ -1848,7 +1848,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Go and take him back."</p>
 
-<p>He had said that with a challenging look — go and steal Yeehyeon back. Because Kwon Juhan was someone who dreamed a Peter Pan-like dream, wanting Phantom to remain whole more than anyone else. The changed relationship between Liu and Yeehyeon might have been a wound for Juhan comparable to his parents' divorce.</p>
+<p>He had said that with a challenging look — go and steal Yeehyeon back. Because he was someone who dreamed a Peter Pan-like dream, wanting Phantom to remain whole more than anyone else. The changed relationship between Liu and Yeehyeon might have been a wound for Kwon Juhan comparable to his parents' divorce.</p>
 
 <p><em>Take him back….</em></p>
 
@@ -1904,7 +1904,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As he casually glanced over his shoulder just after turning the corner, he noticed Ben from The Hands following behind him. Strictly speaking, Ben wasn't following him; they were simply headed to the same destination.</p>
 
-<p>While pretending to browse the store displays, Ben passed Liu.</p>
+<p>While Liu pretended to browse the store displays, Ben passed him.</p>
 
 <p>Tap, tap. Ben shook the snow off his feet after stamping them on the steps and disappeared inside the main entrance of The Hands. In that moment, Ben was the man Liu envied most in the world. He lived in the same building as Yeehyeon and could visit him whenever he wanted.</p>
 
@@ -1916,7 +1916,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He pictured Yeehyeon spending a boisterous, warm year-end surrounded by people. With a faint smile, Liu turned away. Should he find some stark bar, one lacking any soft Christmas cheer, and have another drink? With that thought, he walked slowly toward the apartment.</p>
 
-<p>He stopped on the street to slow his pace and took out his cigarette pack. He cupped his left hand around the tip of the cigarette to shield it from the wind and struck a match.</p>
+<p>He stopped on the street to slow his pace and took out his cigarette pack. He cupped his left hand around the tip of the cigarette to shield it from the wind to light it.</p>
 
 <p>Crackling. The sound of footsteps running down the snow-covered alley suddenly captured Liu's attention.</p>
 
@@ -1930,7 +1930,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His left hand moved of its own accord, pulling the cigarette from his lips.</p>
 
-<p>White breath plumed from Yeehyeon's lips as he gasped for air. He couldn't believe it.</p>
+<p>White breath plumed from Yeehyeon's lips as he gasped for air. Liu couldn't believe it.</p>
 
 <p><em>Should he run? Did he have to run?</em></p>
 

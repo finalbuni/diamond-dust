@@ -78,13 +78,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It had already been several months since he started flying back and forth to Paris, spending over twenty-five hours round-trip on the plane every weekend. That was since he had used his summer vacation to visit Bali.</p>
 
-<p>He had met Morae and Yeehan at Double Six Beach in Bali.</p>
+<p>He had met Lim Morae and Seo Yeehan at Double Six Beach in Bali.</p>
 
 <p>Meeting them had never been the initial goal. He hadn't expected them to recognize him at all. It was practically a scouting trip — perhaps he had just wanted to soothe his longing indirectly by watching over the people who were precious to Yeehyeon.</p>
 
-<p>But Morae recognized Liu immediately and approached him. Then, pointing to the painting of Liu that Yeehyeon had done, she said:</p>
+<p>But Lim Morae recognized Liu immediately and approached him. Then, pointing to the painting of Liu that Yeehyeon had done, she said:</p>
 
-<p>"How could I not recognize him? Yeehyeon really has a talent."</p>
+<p>"How could I not recognize him? Yeehyeonie really has a talent."</p>
 
 <p>The man in the painting — wearing large rabbit ears and looking at the pocket watch dangling from his vest. It was unmistakably Liu, from every angle.</p>
 
@@ -102,11 +102,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But that wasn't the kind of reception he wanted from Yeehyeon.</p>
 
-<p>Simple pity wasn't enough. He wanted Yeehyeon's entire heart.</p>
+<p>Simple pity wasn't enough. He wanted his entire heart.</p>
 
 <p>After repeatedly booking and canceling plane tickets, Liu changed his mind following the Bali trip.</p>
 
-<p>For now, he decided to focus only on surviving. He had to live and endure if he wanted to wait for him. To do that, he accepted the conclusion that he could only breathe by looking at Yeehyeon, even from afar.</p>
+<p>For now, he decided to focus only on surviving. He had to live and endure if he wanted to wait for him. To do that, he accepted the conclusion that he could only breathe by looking at him, even from afar.</p>
 
 <p>He booked a ticket to Paris, and this time, he didn't cancel it.</p>
 
