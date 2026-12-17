@@ -28,7 +28,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh, right."</p>
 
-<p>"You packed it, didn't you? Juhan hyung kept saying it was a special request."</p>
+<p>"You packed it, didn't you? Juhani hyung kept saying it was a special request."</p>
 
 <p>Liu, who had just finished pouring the first round of water over the dripper, glanced back over his shoulder. Yeehyeon stood stock-still in the middle of the studio, wearing Liu's sweatshirt over his jeans, hands on his hips. He had been pacing around anxiously like that for an hour. It was unlike him.</p>
 
@@ -48,11 +48,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That was once. And there was no problem because you sent it to me via FedEx."</p>
 
-<p>"Now that you mention it, did you pack the tablet? You were looking at it this morning."</p>
+<p>"Now that you mention it, did you pack the tablet? Kun, you were looking at it this morning."</p>
 
 <p>Yeehyeon moved to rummage through Liu's Boston bag resting on top of the carry-on.</p>
 
-<p>"Seo Yeehyeon."</p>
+<p>"Seo Yeehyeon-ssi."</p>
 
 <p>"......"</p>
 
@@ -94,7 +94,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Only then could Liu finally relax his shoulders, let out a long breath, and manage an awkward smile.</p>
 
-<p>"You were right. I'm sorry for dragging you all the way out here when you have a fever."</p>
+<p>"Seo Yeehyeon was right. I'm sorry for dragging you all the way out here when you have a fever."</p>
 
 <p>That was what Liu had said in the backseat of the car as they headed to Room 601. Yeehyeon, taking his hand, rested his head on his shoulder and replied,</p>
 
@@ -122,7 +122,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why are you smiling like that?"</p>
 
-<p>That smile clearly displeased his lover.</p>
+<p>That smile seemed to displease his lover.</p>
 
 <p>"How am I smiling?"</p>
 
@@ -146,7 +146,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're all flushed and dazed... honestly, it's even sexier than usual."</p>
 
-<p>"You're unbelievable."</p>
+<p>"Kun, you're unbelievable."</p>
 
 <p>Yeehyeon let out a laugh and pushed at Liu's chest. Liu only chuckled, catching his hand.</p>
 
@@ -214,7 +214,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Was that a little much?"</p>
 
-<p>"A little."</p>
+<p>"A little?"</p>
 
 <p>"Why? Were you worried your pheromones might leak out?"</p>
 
@@ -272,7 +272,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's true. There's nothing to worry about with you, Seo Yeehyeon. I know there's nothing to worry about... but I'm still worried, you know?"</p>
 
-<p>"If I feel even a little bit worse, I promise I'll call you right away. Okay?"</p>
+<p>"If I feel even a little bit worse, I'll ask nuna to come over right away. Okay?"</p>
 
 <p>It was exactly the kind of answer one would expect from Seo Yeehyeon. Only then did Liu relax and manage a smile.</p>
 
@@ -284,7 +284,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He gave a quick kiss to the lips that nodded in agreement, then pulled him into a tight embrace. The words <em>I don't want to leave</em> rose to the tip of his tongue, but knowing they would only make his lover suffer more, he swallowed them down.</p>
 
-<p>"We'll meet again in three weeks. It'll be fun catching up with Morae and Yeehan after so long. I'm looking forward to it."</p>
+<p>"We'll meet again in three weeks. It'll be fun catching up with Morae and Seo Yeehan after so long. I'm looking forward to it."</p>
 
 <p>A nod.</p>
 
@@ -368,7 +368,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>For a time, Yeehyeon refused to let go of Liu. He kept his forehead buried in Liu's shoulder and wouldn't lift his head. Liu had to hold him even while canceling the plane ticket.</p>
 
-<p>Liu thought he knew the person named Seo Yeehyeon well enough. At least, Yeehyeon was the other person Liu knew best in the world — he had never taken that much interest in anyone else.</p>
+<p>Liu thought he knew the person named Seo Yeehyeon well enough. At least, Seo Yeehyeon was the other person Liu knew best in the world — he had never taken that much interest in anyone else.</p>
 
 <p>This was something the Yeehyeon he knew until now would never have done. Yet it had happened.</p>
 
@@ -380,7 +380,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>These were neither words spoken easily nor sentimental demands.</p>
 
-<p>Liu gave Yeehyeon another fever reducer, changed him into pajamas, and got into bed with him. Yeehyeon tried hard not to close his eyes, afraid Liu might disappear while he slept.</p>
+<p>Liu gave Yeehyeon another fever reducer, changed him into pajamas, and got into bed with him. Yeehyeon tried hard not to close his eyes, apparently afraid Liu might disappear while he slept.</p>
 
 <p>"I already canceled all my flights. I haven't booked the next ones either. I'll stay here until you're better."</p>
 
@@ -398,7 +398,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A Beta who had indiscriminately demolished the defensive walls that no Golden Omega could shake. Pheromones with a destructive power so intense they rendered knotting and Changing impossible to suppress. His first experience of being utterly helpless before another person's pheromones.</p>
 
-<p>When the call came from <em>Seo Yeehyeon</em>, Liu had to hide a smile by pretending to rub his lips. He hadn't attended the dinner, but he had hoped — perhaps — that Yeehyeon was calling because he too couldn't stop thinking about him.</p>
+<p>When the call came from <em>Seo Yeehyeon-ssi</em>, Liu had to hide a smile by pretending to rub his lips. Yeehyeon hadn't attended the dinner, but Liu had hoped — perhaps — that he was calling because he too couldn't stop thinking about him.</p>
 
 <p>["I apologize for the late hour..."]</p>
 
@@ -478,17 +478,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The trip went well. I returned to Paris yesterday."</p>
 
-<p>[How is Yeehyeon? Is he healthy?]</p>
+<p>[How is Yeehyeonie? Is he healthy?]</p>
 
 <p>"Yes, he's fine. He's taking his suppressants regularly and is healthy."</p>
 
 <p>In truth, he wasn't entirely healthy — but this wasn't the time to go into that.</p>
 
-<p>[He's different from those whose abilities are manifesting naturally. You always have to be especially careful. I wonder if this trip was too much for Yeehyeon.]</p>
+<p>[He's different from those whose abilities are manifesting naturally. You always have to be especially careful. I wonder if this trip was too much for Yeehyeonie.]</p>
 
-<p>"How could I possibly put Yeehyeon in danger?"</p>
+<p>"How could I possibly put Yeehyeonie in danger?"</p>
 
-<p>Liu snapped back sharply without meaning to, then immediately pressed a hand to his forehead and shook his head. Yeehyeon wasn't healthy right now, and it was possible that Liu himself had pushed him too far.</p>
+<p>Liu snapped back sharply without meaning to, then immediately pressed a hand to his forehead and shook his head. Yeehyeon wasn't healthy right now, and it was possible that Liu himself had put him in danger.</p>
 
 <p>"I'm sorry. That's not what I meant to say..."</p>
 
@@ -512,7 +512,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[Of course I do. Why are you asking about that necklace suddenly...?]</p>
 
-<p>"Could you give it to me? No... could you give it to Yeehyeon?"</p>
+<p>"Could you give it to me? No... could you give it to Yeehyeonie?"</p>
 
 <p>At the time of their twentieth anniversary, Liu's parents had been legally divorced — though it was a divorce in name only, and their love had remained solid. To commemorate that love, his father had given Suki Kim a special diamond.</p>
 
@@ -552,7 +552,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The couple hadn't wanted this wedding to become a social event. They wanted to be surrounded only by people who could genuinely celebrate them and truly cherish them. Once they decided that, finalizing the guest list was simple.</p>
 
-<p>Yeehyeon's father, uncle, and aunt, along with Liu's parents, were the first to be invited. Liu's closest circle included Marcus and Ellen, who were like family, their son Jonas — who had grown up like a brother to Liu in his younger years — and Jonas's fiancée. From among the colleagues at 'The Hands' who had shared everything with Yeehyeon, the closest were Ben and Jun. Baek Yuni and Michelle were invited as well. Lim Morae and Seo Yeehan, who lived in Bali, were there too. And of course Manager Han, Choi Inwu, Shushu, and Kwon Juhan.</p>
+<p>Yeehyeon's father, uncle, and aunt, along with Liu's parents, were the first to be invited. Liu's closest circle included Marcus and Ellen, who were like family, their son Jonas — who had grown up like a brother to Liu in his younger years — and Jonas's fiancée. From among the colleagues at 'The Hands' who had shared everything with Yeehyeon, the closest were Ben and Jun. Baek Yuni and Michelle were invited as well. The married couple Lim Morae and Seo Yeehan, who lived in Bali, were there too. And of course Manager Han, Choi Inwu, Shushu, and Kwon Juhan.</p>
 
 <p>Most guests had traveled specifically to Seoul for this wedding — Hong Kong, Boston, Paris, Bali. Fewer than twenty people, living in different cities, and Liu and Yeehyeon had arranged both plane tickets and accommodations for them.</p>
 
@@ -570,11 +570,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>'Such an incredible family — it would knock your jaw out. Everyone in the neighborhood found out before we did and made a fuss....'</em></p>
 
-<p><em>'I suppose I can wear the clothes Yeehyeon bought for me... but how am I supposed to act around people like that? I worry we'll make you fall out of favor with your in-laws.'</em></p>
+<p><em>'I suppose I can wear the clothes you bought for me, Yeehyeonie... but how am I supposed to act around people like that? I worry we'll make you fall out of favor with your in-laws.'</em></p>
 
 <p>Yeehyeon had tried to calm them patiently.</p>
 
-<p>"They're very polite people too. You just need to be yourselves around them."</p>
+<p>"Uncle, Aunt, you're very polite people too. You just need to be yourselves around them."</p>
 
 <p>"I wonder if people like us — who didn't have much of an education — will even be able to hold a conversation with them..."</p>
 
@@ -594,15 +594,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He had brought up the exact same topic with Yeehyeon during last night's rehearsal.</p>
 
-<p>"Yeehyeon, have you ever eaten fish as sashimi right after catching it on a boat?"</p>
+<p>"Yeehyeon-ah, have you ever eaten fish as sashimi right after catching it on a boat?"</p>
 
 <p>"Yes, once or twice."</p>
 
-<p>"You went with your uncle?"</p>
+<p>"You went with Keun-sadon?"</p>
 
 <p>"That's right."</p>
 
-<p>William called Yeehyeon's uncle <em>Geun-sadon</em> — "Great In-Law" — a title he had proposed at their first family meeting, since the uncle was Yeehyeon's family elder. His uncle and his wife had readily agreed.</p>
+<p>William called Yeehyeon's uncle <em>Keun-sadon</em>. At their first family meeting, he'd suggested adding <em>keun</em> from <em>keunabeoji</em>, Yeehyeon's term for his uncle, to <em>sadon</em>, the term for a member of the family joined to theirs through marriage. Yeehyeon's uncle and aunt had readily agreed.</p>
 
 <p>"When we go to the East Sea this time, Geun-sadon has promised to take us out on his boat. He says flounder is in season. Ah, what was the Korean word for flounder again? Something like <em>doraji</em>... Do... Do..."</p>
 
@@ -610,23 +610,23 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Right, <em>dodari</em>! It's still hard for me to remember the names of fish I don't eat often, in Korean."</p>
 
-<p>William said this with a boyish flush. In moments like that, he faintly resembled Liu.</p>
+<p>Will said this with a boyish flush. In moments like that, he faintly resembled Liu.</p>
 
-<p>"Compared to my English, your Korean is already excellent, sir. I still get nervous whenever I have to speak in English."</p>
+<p>"Compared to my English, your Korean is already excellent, Father. I still get nervous whenever I have to speak in English."</p>
 
-<p>At Yeehyeon's words, William looked as though he had heard something completely absurd. He even set down his glass and replied with full sincerity.</p>
+<p>At Yeehyeon's words, Will looked as though he had heard something completely absurd. He even set down his glass and replied with full sincerity.</p>
 
-<p>"What are you talking about? You speak English and French both. That's truly remarkable. I've tried learning French several times myself, and I still can't manage more than a simple greeting. French pronunciation is especially tricky, you know."</p>
+<p>"What are you talking about? Yeehyeonie, you speak English and French both. That's truly remarkable. I've tried learning French several times myself, and I still can't manage more than a simple greeting. French pronunciation is especially tricky, you know."</p>
 
 <p>William finished in the tone of a suffering student, then looked at Yeehyeon the next moment and smiled warmly.</p>
 
-<p>"But Yeehyeon's French sounds like listening to Alfred de Vigny's poetry."</p>
+<p>"But Yeehyeonie's French sounds like listening to Alfred de Vigny's poetry."</p>
 
 <p>It was a compliment that left Yeehyeon entirely at a loss for words.</p>
 
 <p>William was an energetic, optimistic person who expressed his emotions freely, and he adored Yeehyeon. Sometimes Liu even had to step in and pull his father away, telling him to stop teasing Yeehyeon so much.</p>
 
-<p>But Yeehyeon didn't dislike William's warmth and cheerfulness. He was especially grateful for how kindly and attentively both William and his wife treated him — a debt he felt he could never fully repay.</p>
+<p>But Yeehyeon didn't dislike William's warmth and cheerfulness. He was especially grateful for how kindly and attentively William treated his uncle and aunt — a debt he felt he could never fully repay.</p>
 
 <p>Yeehyeon's uncle and aunt. Liu's father and mother.</p>
 
@@ -638,7 +638,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why are Mom and Dad so excited? Have they been like this since last night?"</p>
 
-<p>Yeehan appeared at Yeehyeon's side, chuckling. He looked quite pleased himself.</p>
+<p>Seo Yeehan appeared at Yeehyeon's side, chuckling. He looked quite pleased himself.</p>
 
 <p>"Are they that happy that Seo Yeehyeon's getting married? They're glowing. Well, I suppose it would move anyone to see that little kid who used to scribble all over the cement yard with crayons finally grow up and get married."</p>
 
@@ -654,25 +654,25 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I remember. We were older then."</p>
 
-<p>It had happened after Yeehyeon started living at his uncle's house in the East Sea. He and Yeehan, who rarely fought even as children, had raised their voices over something trivial. When the argument escalated, the aunt grabbed a broom and went after the both of them.</p>
+<p>It had happened after Yeehyeon started living at his uncle's house in the East Sea. He and Seo Yeehan, who rarely fought even as children, had raised their voices over something trivial. When the argument escalated, the aunt grabbed a broom and went after the both of them.</p>
 
-<p>She hadn't treated Yeehyeon with any special consideration. He was hit on the thigh and backside just the same as Yeehan. And Yeehyeon, who rarely showed emotion, cried so hard the house seemed to shake. Not because he felt wronged. It was quite the opposite.</p>
+<p>She hadn't treated Yeehyeon with any special consideration. He was hit on the thigh and backside just the same as Seo Yeehan. And Yeehyeon, who rarely showed emotion, cried so hard the house seemed to shake. Not because he felt wronged. It was quite the opposite.</p>
 
 <p>He cried because he was relieved. Reassured by the simple fact that there was still someone in the world who cared about him, corrected him when necessary, and looked after him with affection.</p>
 
-<p>"Don't tell Liu about the fight, okay?"</p>
+<p>"Don't tell Liu hyung about the fight, okay?"</p>
 
 <p>"Why?"</p>
 
-<p>"If he finds out you got smacked around back then, I think he'll try to get revenge."</p>
+<p>"If he finds out you got smacked around back then, I think hyung will try to get revenge."</p>
 
 <p>Yeehyeon burst out laughing at the sheer absurdity of it.</p>
 
 <p>"What are you talking about? That was ten years ago."</p>
 
-<p>But Yeehan just clicked his tongue.</p>
+<p>But Seo Yeehan just clicked his tongue.</p>
 
-<p>"You still don't know that man at all."</p>
+<p>"You still don't know hyung at all."</p>
 
 <p>"Don't know him? I'm marrying him today."</p>
 
@@ -682,11 +682,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I mean it's a good thing you're marrying someone like that, you idiot."</p>
 
-<p>Yeehan raised his hand to mess up Yeehyeon's hair but stopped himself. He carefully avoided the perfectly styled hair and instead patted the shoulder of his cousin's tuxedo, then threw an arm over it.</p>
+<p>Seo Yeehan raised his hand to ruffle Yeehyeon's hair but stopped himself. Carefully avoiding the perfectly styled hair, he patted his cousin's tuxedo-clad shoulder instead, then slipped an arm around him.</p>
 
 <p>The two cousins stood shoulder to shoulder, looking toward where Liu's parents and Yeehan's parents were seated.</p>
 
-<p>"My father isn't usually this talkative. He must have really hit it off with Liu's parents."</p>
+<p>"My father isn't usually this talkative. He must have really hit it off with Liu hyung's parents."</p>
 
 <p>"They've traveled together and everything."</p>
 
@@ -696,15 +696,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Well, 'better' is relative. It just means things aren't awkward anymore. For my father-in-law, that's actually a significant change."</p>
 
-<p>Morae's father, who had fiercely opposed the relationship between Morae and Yeehan, had finally relented a few years ago. Thanks to that, the two no longer had to live in hiding. Now they came back to Korea about once a year to see family.</p>
+<p>Morae's father, who had fiercely opposed the relationship between Lim Morae and Seo Yeehan, had finally relented a few years ago. Thanks to that, the two no longer had to live in hiding. Now they came back to Korea about once a year to see family.</p>
 
-<p>What if Morae's father had never opposed them? Yeehyeon suddenly wondered.</p>
+<p>What if Lim Morae's father had never opposed them? Yeehyeon suddenly wondered.</p>
 
-<p>If that were the case, she and Yeehan wouldn't have needed to flee to Seoul on that rainy night.</p>
+<p>If that were the case, Lim Morae and Seo Yeehan wouldn't have needed to flee to Seoul on that rainy night.</p>
 
 <p>And if they had fled, what if they hadn't taken Yeehyeon with them?</p>
 
-<p>What if he hadn't crossed paths with Manager Han during that part-time job at the moving company?</p>
+<p>What if he hadn't met Manager Han again during that part-time job at the moving company?</p>
 
 <p>If even one of those countless connecting threads had snapped, he might never have met Liu. The thought sent a chill through him.</p>
 
@@ -754,7 +754,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 </div>
 {% include scene-break.html %}
 <div id="section-4" class="hybrid-section" data-section="4">
-<p>"Is that true? Liu actually did that? I can't believe it."</p>
+<p>"Is that true? Liu Weikun actually did that? I can't believe it."</p>
 
 <p>Shushu tilted his head, giving a perplexed smile.</p>
 
@@ -768,7 +768,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Manager Han also seemed incredulous. As the audience's doubt persisted, Yuni turned to Yeehyeon.</p>
 
-<p>"Yeehyeon, say something."</p>
+<p>"Yeehyeon-ah, say something."</p>
 
 <p>"Me?"</p>
 
@@ -802,7 +802,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon immediately looked anxious, and Liu looped an arm around his waist and smiled.</p>
 
-<p>"Nothing like that. You know what Javier's like. He just wanted us to check it because he's thorough. Everything is perfect — please relax."</p>
+<p>"Nothing like that. You know what Javi's like. He just wanted us to check it because he's thorough. Everything is perfect — please relax."</p>
 
 <p>Choi Inwu, seated on the sofa diagonally across from where the two stood, was giving Liu a sideways look.</p>
 
@@ -814,9 +814,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Liu Weikun's past dates would faint if they heard that."</p>
 
-<p>"Hmm… did the Director ever even see someone more than ten times? He wasn't exactly generous with his time."</p>
+<p>"Hmm… did Director Liu ever even see someone more than ten times? He wasn't exactly generous with his time."</p>
 
-<p>As Manager Han joined in after Choi Inwu, Liu playfully covered Yeehyeon's ears.</p>
+<p>As Manager Han joined in after Choi Inwu, Liu pretended to cover Yeehyeon's ears.</p>
 
 <p>"Are you going to do this to me too, Manager Han? I'm the groom. What if I get kicked out right after the wedding?"</p>
 
@@ -826,7 +826,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Then he caught Yeehyeon's eye and gestured toward Liu with his chin.</p>
 
-<p>"Yeehyeon, is that man actually Liu Weikun?"</p>
+<p>"Yeehyeon-ssi, is that man actually Liu Weikun?"</p>
 
 <p>Before Yeehyeon could answer, Kwon Juhan cut in.</p>
 
@@ -840,17 +840,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Kwon Juhan urged Yuni onward, and Choi Inwu shrugged.</p>
 
-<p>"What do you think happened? Yeehyeon said yes, so here we all are."</p>
+<p>"What do you think happened? Yeehyeon-ssi said yes, so here we all are."</p>
 
 <p>"No, no — that's not the whole story."</p>
 
 <p>Yuni shook her head, wagging her index finger. Then she looked at Yeehyeon with a meaningful smile.</p>
 
-<p>"Actually, Yeehyeon had also prepared a proposal that day."</p>
+<p>"Actually, Yeehyeonie had also prepared a proposal that day."</p>
 
 <p>A ripple of surprise went through the group. Choi Inwu, who had been lounging loosely against the sofa, straightened up.</p>
 
-<p>"Seo Yeehyeon? Is that story true, Yeehyeon?"</p>
+<p>"Seo Yeehyeon? Is that story true, Yeehyeon-ssi?"</p>
 
 <p>His expression was even more disbelieving than before — bordering on slightly offended.</p>
 
@@ -862,9 +862,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Choi Inwu denied it emphatically.</p>
 
-<p>"Why not? Even if Yeehyeon seems passive, he's the type to act when it counts."</p>
+<p>"Why not? Even if Yeehyeonie seems passive, he's the type to act when it counts."</p>
 
-<p>"That's true, but — what I mean is, Yeehyeon didn't <em>need</em> to propose. After being proposed to, couldn't you have played hard to get for at least a week or two? Awi would have been withering away from anxiety."</p>
+<p>"That's true, but — what I mean is, Yeehyeon-ssi didn't <em>need</em> to propose. Yeehyeon-ssi, after being proposed to, couldn't you have played hard to get for at least a week or two? Awi would have been withering away from anxiety."</p>
 
 <p>"I couldn't wait any longer."</p>
 
@@ -940,7 +940,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>If he hadn't done that — if he had let the incident fade away unresolved because he couldn't bear the distance — they wouldn't have been able to look at each other without reservation today. He didn't doubt that for a moment.</p>
 
-<p>"To think the little bee who used to just follow Manager Han around when he first came to 'Phantom' is getting married."</p>
+<p>"To think the little bee who used to just follow Manager around when he first came to 'Phantom' is getting married."</p>
 
 <p>"I know, right? I still can't believe it myself."</p>
 
@@ -956,7 +956,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yuni was laughing and shrugging when she suddenly burst into tears again. After a long stretch of crying and laughing both, she seemed to think of something, and she grabbed Yeehyeon's shoulders with an expression of sudden gravity.</p>
 
-<p>"Yeehyeon. Seo Yeehyeon. You're not... pregnant, are you?"</p>
+<p>"Yeehyeon-ah. Seo Yeehyeon. You're not... pregnant, are you?"</p>
 
 <p>"......"</p>
 
@@ -982,7 +982,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Alright. But if you feel like you're getting a fever, we're turning back immediately."</p>
 
-<p>Yeehyeon was worried Liu might notice how strangely excited he was, but Liu accepted the suggestion without any suspicion. A walk in Paris was routine for them — when the mood struck, they would walk all the way to the Luxembourg Gardens and back, a round trip of over two hours.</p>
+<p>Yeehyeon was worried Liu might notice how strangely excited he was, but Liu seemed to accept the suggestion without any suspicion. A walk in Paris was routine for them — when the mood struck, they would walk all the way to the Luxembourg Gardens and back, a round trip of over two hours.</p>
 
 <p>The next day, the slightly cool weather was perfect for walking.</p>
 
@@ -1000,7 +1000,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As they reached the bridge, Yeehyeon grew impatient. His steps quickened, pulling Liu along. Liu, oblivious to his state of mind, was unusually unhurried that day.</p>
 
-<p>"Yeehyeon, look. The sunset is prettier than usual."</p>
+<p>"Yeehyeon-ah, look. The sunset is prettier than usual."</p>
 
 <p>At the tug of Liu's hand, Yeehyeon turned around. Liu had stopped right there, looking at him and smiling.</p>
 
@@ -1048,7 +1048,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon led him to the abutment at the far end of the square, beneath the piers of the bridge on the opposite side. A small boat was moored there. A middle-aged man standing watch spotted them, removed his hat, and greeted them with a polite smile.</p>
 
-<p>"I asked Yuni nuna to arrange it. She put it together with Ben and Jun."</p>
+<p>"I asked Yuni nuna to arrange it. Nuna put it together with Ben and Jun."</p>
 
 <p>"This is... why you wanted to take a walk?"</p>
 
@@ -1080,7 +1080,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Leaning his temple against Liu's shoulder, Yeehyeon took his left hand. He fidgeted with the ring on his left ring finger and spoke.</p>
 
-<p>"At the Ritz Hotel, when you gave me this ring, you said..."</p>
+<p>"Kun, at the Ritz Hotel, when you gave me this ring, you said..."</p>
 
 <p>"......"</p>
 
@@ -1132,15 +1132,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>All eyes turned back to Yuni.</p>
 
-<p>"It's extremely rare for someone to manifest after already becoming an adult — something like a 3% chance, wasn't it? And yet Yeehyeon manifested after meeting the Director. That 3%. On its own, that's not ordinary. It's like a sign from the heavens — <em>get married, start a family, have children</em>."</p>
+<p>"It's extremely rare for someone to manifest after already becoming an adult — something like a 3% chance, wasn't it? And yet Yeehyeonie manifested after meeting the Director. That 3%. On its own, that's not ordinary. It's like a sign from the heavens — <em>get married, start a family, have children</em>."</p>
 
-<p>As Yuni understood, and as most of the people here knew, Yeehyeon had not manifested naturally as an Omega. Liu's grip on Yeehyeon's hand tightened. He looked down at him and gave a faint smile — a complex smile whose full meaning only Yeehyeon, only Diamond Dust, could truly read.</p>
+<p>Contrary to what Yuni thought, and what most of the people here believed, Yeehyeon had not manifested naturally as an Omega. Liu's grip on Yeehyeon's hand tightened. He looked down at him and gave a faint smile — a complex smile whose full meaning only Yeehyeon, only Diamond Dust, could truly read.</p>
 
 <p>Very few people in the world knew that Liu was Ghost and Yeehyeon was Diamond Dust. Even Shushu and Manager Han only knew that Liu was Ghost.</p>
 
 <p>Choi Inwu — one of the very few who knew the whole truth — glanced briefly at the two of them.</p>
 
-<p>"If Yeehyeon hadn't become an Omega, at least a legal marriage between the two of you would have been impossible in Korea."</p>
+<p>"If Yeehyeon-ssi hadn't become an Omega, at least a legal marriage between the two of you would have been impossible in Korea."</p>
 
 <p>"Exactly. And on top of that, you two overcame a notoriously difficult long-distance relationship. Believe it or not, the odds of a long-distance relationship succeeding are said to be 50 to 70% lower than for conventional ones."</p>
 
@@ -1154,13 +1154,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu agreed immediately.</p>
 
-<p>"You held back because you wanted to make a good impression on Yeehyeon?"</p>
+<p>"You held back because you wanted to make a good impression on Yeehyeon-ssi?"</p>
 
 <p>"This person right here can't stand irresponsible men."</p>
 
 <p>Liu held up the hand joined with Yeehyeon's and shrugged. Light laughter moved through the group, and for a brief moment, Choi Inwu's gaze drifted to Yeehyeon's left hand — the one holding Liu's right. The simple couple ring was still there.</p>
 
-<p>"But surely he didn't propose with just one bouquet. <em>That</em> would be irresponsible."</p>
+<p>"But surely you didn't propose with just one bouquet. <em>That</em> would be irresponsible."</p>
 
 <p>"Would the Director do something like that? This is Liu Weikun. Yeehyeon received a diamond."</p>
 
@@ -1180,7 +1180,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What? Did I say something wrong?"</p>
 
-<p>"Back in the day, there was a classmate of Minton's who was agonizing over what diamond ring to buy for a proposal. I remember exactly what Liu Weikun said in front of him."</p>
+<p>"Back in the day, there was a Minton classmate who was agonizing over what diamond ring to buy for a proposal. I remember exactly what Liu Weikun said in front of him."</p>
 
 <p>"Oh? Did something like that happen?"</p>
 
@@ -1218,7 +1218,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your memory for these things is remarkable."</p>
 
-<p>"Even though it's three carats smaller than Beyoncé's, what Yeehyeon received was a blue diamond — which is rarer and more expensive than white. Which means it's worth at least five million dollars, possibly more. You expect me <em>not</em> to shout?"</p>
+<p>"Even though it's three carats smaller than Beyoncé's, what Yeehyeonie received was a blue diamond — which is rarer and more expensive than white. Which means it's worth at least five million dollars, possibly more. You expect me <em>not</em> to shout?"</p>
 
 <p>"My, look who's become a great detective."</p>
 
@@ -1226,19 +1226,19 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I wasn't exactly complimenting you. And the story about Beyoncé's ring being five million dollars is gossip, not common knowledge."</p>
 
-<p>Ben and Jun, following the conversation through the delayed translations of the Koreans around them, had gone pale. They had caught enough to understand what was being said about the price. Jun, in particular, looked almost frightened.</p>
+<p>Ben and Jun, following Yuni and Juhan’s conversation through the delayed translations of the Koreans around them, had gone pale. They had caught enough to understand what was being said about the price. Jun, in particular, looked almost frightened.</p>
 
 <p>Liu immediately checked Yeehyeon's expression. As expected, Yeehyeon looked uncomfortable. Liu wrapped an arm around his shoulder and gave it a reassuring stroke. Meeting Yeehyeon's eyes when he looked up, Liu offered a calm smile.</p>
 
 <p>Kwon Juhan, momentarily pausing his bickering with Yuni, looked back and forth between Yeehyeon and Liu with a puzzled expression.</p>
 
-<p>"But where would Yeehyeon even wear a fifteen-carat diamond? A ring the size of a fist doesn't suit him at all."</p>
+<p>"But where would someone like Yeehyeonie even wear a fifteen-carat diamond? A ring the size of a fist doesn't suit Yeehyeon at all."</p>
 
 <p>"It's not a ring — it's a necklace."</p>
 
 <p>Yuni replied.</p>
 
-<p>"A diamond necklace for Yeehyeon? Shouldn't he be wearing an evening gown or something?"</p>
+<p>"A diamond necklace for Yeehyeonie? Shouldn't he be wearing an evening gown or something?"</p>
 
 <p>Kwon Juhan chuckled to himself, apparently picturing it. Yuni, frowning, jabbed him in the ribs with her elbow.</p>
 
@@ -1256,7 +1256,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The playfulness left Kwon Juhan's face. He grimaced and rubbed the back of his neck, visibly embarrassed by his earlier fixation on the diamond's value.</p>
 
-<p>"The moment I decided I had to propose, that necklace was all I could think about. When I told my mother I wanted to propose to Yeehyeon with that diamond, she agreed right away — right there and then. She was genuinely happy."</p>
+<p>"The moment I decided I had to propose, that necklace was all I could think about. When I told my mother I wanted to propose to Yeehyeonie with that diamond, she agreed right away — right there and then. She was genuinely happy."</p>
 
 <p>Upon hearing Liu's decision, Suki Kim had immediately contacted a specialized high-value security and delivery service and had the necklace shipped to Paris. In the early hours of the following morning — Paris time — while Yeehyeon was sleeping, Liu retrieved the necklace safely. After returning from the walk, he presented it and formally reaffirmed his proposal.</p>
 
@@ -1280,7 +1280,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"When you put it that way, it does sound romantic."</p>
 
-<p>Everyone looked fondly at the couple — everyone, that is, except Kwon Juhan, who was still quietly nursing his long-standing jealousy over Michelle.</p>
+<p>Everyone looked fondly at the couple — everyone, that is, except Kwon Juhan, who still felt that Michelle had stolen his soulmate and remained jealous of the two of them.</p>
 
 <p>Sensing the right moment, Liu set down his champagne glass and drew everyone's attention.</p>
 
@@ -1296,7 +1296,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As soon as the two rounded the corner of the building and were out of sight, Kwon Juhan raised a question.</p>
 
-<p>"Inwu hyung — what exactly is that famous story, anyway?"</p>
+<p>"Inwu hyung — what exactly is that famous slogan, anyway?"</p>
 
 <p>"What story?"</p>
 
@@ -1356,7 +1356,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Javier's voice called down from the railing above.</p>
 
-<p>Liu had asked him for ten minutes alone with Yeehyeon. Since all the preparations were complete, Javier ushered the waiting staff away and left them to it.</p>
+<p>Liu had asked him for ten minutes alone with Yeehyeon. Since all the preparations were complete, Javi ushered the waiting staff away and left them to it.</p>
 
 <p>Silence settled around them. It felt as if they were the only two people left inside this grand, still space.</p>
 
@@ -1494,7 +1494,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Tears slipped from beneath Yeehyeon's closed eyelids. It was only a soft kiss, barely more than lips touching and then parting — yet Liu's lips were trembling. He drew Yeehyeon carefully into his arms. Their cheeks and ears pressed together. If it wrinkled the tuxedo, if Javier nagged him later — he didn't care in the slightest.</p>
 
-<p>"Yeehyeon — it's okay even if he can't come."</p>
+<p>"Yeehyeon-ah — it's okay even if he can't come."</p>
 
 <p>Yeehyeon's hands, wrapped around Liu's waist and clutching the back of his jacket, gave a small flinch.</p>
 
@@ -1508,23 +1508,23 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Only Liu understood what was moving through him.</p>
 
-<p>Yeehyeon didn't ask how he knew. It would have been a foolish question. He simply nodded, swallowed his tears, and tightened his arms. It was then that Yeehan appeared.</p>
+<p>Yeehyeon didn't ask how he knew. It would have been a foolish question. He simply nodded, swallowed his tears, and tightened his arms. It was then that Seo Yeehan appeared.</p>
 
-<p>"Yeehyeon! Seo Yeehyeon! Where is Seo Yeehyeon?"</p>
+<p>"Yeehyeon-ah! Seo Yeehyeon! Where is Seo Yeehyeon?"</p>
 
-<p>The heavy main door burst open, and Yeehan's urgent voice rang out from below. Yeehyeon pulled back from Liu's arms and called down toward the first floor.</p>
+<p>The heavy main door burst open, and Seo Yeehan's urgent voice rang out from below. Yeehyeon pulled back from Liu's arms and called down toward the first floor.</p>
 
 <p>"Yeah, I'm here, hyung."</p>
 
 <p>As he did, Liu quietly wiped the traces of tears from Yeehyeon's face.</p>
 
-<p>"Hey, get down here! Your father is here!"</p>
+<p>"Hey, get down here! Uncle is here!"</p>
 
 <p>Liu and Yeehyeon looked at each other.</p>
 
-<p>Yeehan's uncle was Yeehyeon's father.</p>
+<p>Seo Yeehan's uncle was Yeehyeon's father.</p>
 
-<p>Without a word between them, they ran down the stairs together. Yeehyeon was faster. He burst out through the front door Yeehan held open. The unfiltered April sunlight made him squint for a moment.</p>
+<p>Without a word between them, they ran down the stairs together. Yeehyeon was faster. He burst out through the front door Seo Yeehan held open. The unfiltered April sunlight made him squint for a moment.</p>
 
 <p>The guests who had been in the garden were all gathered at the entrance of 'Phantom.' The uncle and aunt were surrounding someone. Yeehyeon, who had paused just inside the main gate, took a step forward without thinking.</p>
 
@@ -1538,7 +1538,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Father!"</p>
 
-<p>He ran straight to him without a moment's hesitation.</p>
+<p>He ran straight to his father without a moment's hesitation and threw himself into his arms.</p>
 
 <p>He couldn't even guess how many years it had been since he had last been held by his father. And yet he was surprised by himself — that there had been no hesitation at all.</p>
 

@@ -30,15 +30,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>All eyes turned back to Yuni.</p>
 
-<p>"It's extremely rare for someone to manifest after already becoming an adult — something like a 3% chance, wasn't it? And yet Yeehyeon manifested after meeting the Director. That 3%. On its own, that's not ordinary. It's like a sign from the heavens — <em>get married, start a family, have children</em>."</p>
+<p>"It's extremely rare for someone to manifest after already becoming an adult — something like a 3% chance, wasn't it? And yet Yeehyeonie manifested after meeting the Director. That 3%. On its own, that's not ordinary. It's like a sign from the heavens — <em>get married, start a family, have children</em>."</p>
 
-<p>As Yuni understood, and as most of the people here knew, Yeehyeon had not manifested naturally as an Omega. Liu's grip on Yeehyeon's hand tightened. He looked down at him and gave a faint smile — a complex smile whose full meaning only Yeehyeon, only Diamond Dust, could truly read.</p>
+<p>Contrary to what Yuni thought, and what most of the people here believed, Yeehyeon had not manifested naturally as an Omega. Liu's grip on Yeehyeon's hand tightened. He looked down at him and gave a faint smile — a complex smile whose full meaning only Yeehyeon, only Diamond Dust, could truly read.</p>
 
 <p>Very few people in the world knew that Liu was Ghost and Yeehyeon was Diamond Dust. Even Shushu and Manager Han only knew that Liu was Ghost.</p>
 
 <p>Choi Inwu — one of the very few who knew the whole truth — glanced briefly at the two of them.</p>
 
-<p>"If Yeehyeon hadn't become an Omega, at least a legal marriage between the two of you would have been impossible in Korea."</p>
+<p>"If Yeehyeon-ssi hadn't become an Omega, at least a legal marriage between the two of you would have been impossible in Korea."</p>
 
 <p>"Exactly. And on top of that, you two overcame a notoriously difficult long-distance relationship. Believe it or not, the odds of a long-distance relationship succeeding are said to be 50 to 70% lower than for conventional ones."</p>
 
@@ -52,13 +52,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu agreed immediately.</p>
 
-<p>"You held back because you wanted to make a good impression on Yeehyeon?"</p>
+<p>"You held back because you wanted to make a good impression on Yeehyeon-ssi?"</p>
 
 <p>"This person right here can't stand irresponsible men."</p>
 
 <p>Liu held up the hand joined with Yeehyeon's and shrugged. Light laughter moved through the group, and for a brief moment, Choi Inwu's gaze drifted to Yeehyeon's left hand — the one holding Liu's right. The simple couple ring was still there.</p>
 
-<p>"But surely he didn't propose with just one bouquet. <em>That</em> would be irresponsible."</p>
+<p>"But surely you didn't propose with just one bouquet. <em>That</em> would be irresponsible."</p>
 
 <p>"Would the Director do something like that? This is Liu Weikun. Yeehyeon received a diamond."</p>
 
@@ -78,7 +78,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What? Did I say something wrong?"</p>
 
-<p>"Back in the day, there was a classmate of Minton's who was agonizing over what diamond ring to buy for a proposal. I remember exactly what Liu Weikun said in front of him."</p>
+<p>"Back in the day, there was a Minton classmate who was agonizing over what diamond ring to buy for a proposal. I remember exactly what Liu Weikun said in front of him."</p>
 
 <p>"Oh? Did something like that happen?"</p>
 
@@ -116,7 +116,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your memory for these things is remarkable."</p>
 
-<p>"Even though it's three carats smaller than Beyoncé's, what Yeehyeon received was a blue diamond — which is rarer and more expensive than white. Which means it's worth at least five million dollars, possibly more. You expect me <em>not</em> to shout?"</p>
+<p>"Even though it's three carats smaller than Beyoncé's, what Yeehyeonie received was a blue diamond — which is rarer and more expensive than white. Which means it's worth at least five million dollars, possibly more. You expect me <em>not</em> to shout?"</p>
 
 <p>"My, look who's become a great detective."</p>
 
@@ -124,19 +124,19 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I wasn't exactly complimenting you. And the story about Beyoncé's ring being five million dollars is gossip, not common knowledge."</p>
 
-<p>Ben and Jun, following the conversation through the delayed translations of the Koreans around them, had gone pale. They had caught enough to understand what was being said about the price. Jun, in particular, looked almost frightened.</p>
+<p>Ben and Jun, following Yuni and Juhan’s conversation through the delayed translations of the Koreans around them, had gone pale. They had caught enough to understand what was being said about the price. Jun, in particular, looked almost frightened.</p>
 
 <p>Liu immediately checked Yeehyeon's expression. As expected, Yeehyeon looked uncomfortable. Liu wrapped an arm around his shoulder and gave it a reassuring stroke. Meeting Yeehyeon's eyes when he looked up, Liu offered a calm smile.</p>
 
 <p>Kwon Juhan, momentarily pausing his bickering with Yuni, looked back and forth between Yeehyeon and Liu with a puzzled expression.</p>
 
-<p>"But where would Yeehyeon even wear a fifteen-carat diamond? A ring the size of a fist doesn't suit him at all."</p>
+<p>"But where would someone like Yeehyeonie even wear a fifteen-carat diamond? A ring the size of a fist doesn't suit Yeehyeon at all."</p>
 
 <p>"It's not a ring — it's a necklace."</p>
 
 <p>Yuni replied.</p>
 
-<p>"A diamond necklace for Yeehyeon? Shouldn't he be wearing an evening gown or something?"</p>
+<p>"A diamond necklace for Yeehyeonie? Shouldn't he be wearing an evening gown or something?"</p>
 
 <p>Kwon Juhan chuckled to himself, apparently picturing it. Yuni, frowning, jabbed him in the ribs with her elbow.</p>
 
@@ -154,7 +154,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The playfulness left Kwon Juhan's face. He grimaced and rubbed the back of his neck, visibly embarrassed by his earlier fixation on the diamond's value.</p>
 
-<p>"The moment I decided I had to propose, that necklace was all I could think about. When I told my mother I wanted to propose to Yeehyeon with that diamond, she agreed right away — right there and then. She was genuinely happy."</p>
+<p>"The moment I decided I had to propose, that necklace was all I could think about. When I told my mother I wanted to propose to Yeehyeonie with that diamond, she agreed right away — right there and then. She was genuinely happy."</p>
 
 <p>Upon hearing Liu's decision, Suki Kim had immediately contacted a specialized high-value security and delivery service and had the necklace shipped to Paris. In the early hours of the following morning — Paris time — while Yeehyeon was sleeping, Liu retrieved the necklace safely. After returning from the walk, he presented it and formally reaffirmed his proposal.</p>
 
@@ -178,7 +178,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"When you put it that way, it does sound romantic."</p>
 
-<p>Everyone looked fondly at the couple — everyone, that is, except Kwon Juhan, who was still quietly nursing his long-standing jealousy over Michelle.</p>
+<p>Everyone looked fondly at the couple — everyone, that is, except Kwon Juhan, who still felt that Michelle had stolen his soulmate and remained jealous of the two of them.</p>
 
 <p>Sensing the right moment, Liu set down his champagne glass and drew everyone's attention.</p>
 
@@ -194,7 +194,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As soon as the two rounded the corner of the building and were out of sight, Kwon Juhan raised a question.</p>
 
-<p>"Inwu hyung — what exactly is that famous story, anyway?"</p>
+<p>"Inwu hyung — what exactly is that famous slogan, anyway?"</p>
 
 <p>"What story?"</p>
 

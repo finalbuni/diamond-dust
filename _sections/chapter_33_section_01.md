@@ -30,7 +30,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh, right."</p>
 
-<p>"You packed it, didn't you? Juhan hyung kept saying it was a special request."</p>
+<p>"You packed it, didn't you? Juhani hyung kept saying it was a special request."</p>
 
 <p>Liu, who had just finished pouring the first round of water over the dripper, glanced back over his shoulder. Yeehyeon stood stock-still in the middle of the studio, wearing Liu's sweatshirt over his jeans, hands on his hips. He had been pacing around anxiously like that for an hour. It was unlike him.</p>
 
@@ -50,11 +50,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That was once. And there was no problem because you sent it to me via FedEx."</p>
 
-<p>"Now that you mention it, did you pack the tablet? You were looking at it this morning."</p>
+<p>"Now that you mention it, did you pack the tablet? Kun, you were looking at it this morning."</p>
 
 <p>Yeehyeon moved to rummage through Liu's Boston bag resting on top of the carry-on.</p>
 
-<p>"Seo Yeehyeon."</p>
+<p>"Seo Yeehyeon-ssi."</p>
 
 <p>"......"</p>
 
@@ -96,7 +96,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Only then could Liu finally relax his shoulders, let out a long breath, and manage an awkward smile.</p>
 
-<p>"You were right. I'm sorry for dragging you all the way out here when you have a fever."</p>
+<p>"Seo Yeehyeon was right. I'm sorry for dragging you all the way out here when you have a fever."</p>
 
 <p>That was what Liu had said in the backseat of the car as they headed to Room 601. Yeehyeon, taking his hand, rested his head on his shoulder and replied,</p>
 
@@ -124,7 +124,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why are you smiling like that?"</p>
 
-<p>That smile clearly displeased his lover.</p>
+<p>That smile seemed to displease his lover.</p>
 
 <p>"How am I smiling?"</p>
 
@@ -148,7 +148,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're all flushed and dazed... honestly, it's even sexier than usual."</p>
 
-<p>"You're unbelievable."</p>
+<p>"Kun, you're unbelievable."</p>
 
 <p>Yeehyeon let out a laugh and pushed at Liu's chest. Liu only chuckled, catching his hand.</p>
 
@@ -216,7 +216,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Was that a little much?"</p>
 
-<p>"A little."</p>
+<p>"A little?"</p>
 
 <p>"Why? Were you worried your pheromones might leak out?"</p>
 
@@ -274,7 +274,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's true. There's nothing to worry about with you, Seo Yeehyeon. I know there's nothing to worry about... but I'm still worried, you know?"</p>
 
-<p>"If I feel even a little bit worse, I promise I'll call you right away. Okay?"</p>
+<p>"If I feel even a little bit worse, I'll ask nuna to come over right away. Okay?"</p>
 
 <p>It was exactly the kind of answer one would expect from Seo Yeehyeon. Only then did Liu relax and manage a smile.</p>
 
@@ -286,7 +286,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He gave a quick kiss to the lips that nodded in agreement, then pulled him into a tight embrace. The words <em>I don't want to leave</em> rose to the tip of his tongue, but knowing they would only make his lover suffer more, he swallowed them down.</p>
 
-<p>"We'll meet again in three weeks. It'll be fun catching up with Morae and Yeehan after so long. I'm looking forward to it."</p>
+<p>"We'll meet again in three weeks. It'll be fun catching up with Morae and Seo Yeehan after so long. I'm looking forward to it."</p>
 
 <p>A nod.</p>
 

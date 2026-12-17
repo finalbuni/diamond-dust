@@ -68,7 +68,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>If he hadn't done that — if he had let the incident fade away unresolved because he couldn't bear the distance — they wouldn't have been able to look at each other without reservation today. He didn't doubt that for a moment.</p>
 
-<p>"To think the little bee who used to just follow Manager Han around when he first came to 'Phantom' is getting married."</p>
+<p>"To think the little bee who used to just follow Manager around when he first came to 'Phantom' is getting married."</p>
 
 <p>"I know, right? I still can't believe it myself."</p>
 
@@ -84,7 +84,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yuni was laughing and shrugging when she suddenly burst into tears again. After a long stretch of crying and laughing both, she seemed to think of something, and she grabbed Yeehyeon's shoulders with an expression of sudden gravity.</p>
 
-<p>"Yeehyeon. Seo Yeehyeon. You're not... pregnant, are you?"</p>
+<p>"Yeehyeon-ah. Seo Yeehyeon. You're not... pregnant, are you?"</p>
 
 <p>"......"</p>
 
@@ -110,7 +110,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Alright. But if you feel like you're getting a fever, we're turning back immediately."</p>
 
-<p>Yeehyeon was worried Liu might notice how strangely excited he was, but Liu accepted the suggestion without any suspicion. A walk in Paris was routine for them — when the mood struck, they would walk all the way to the Luxembourg Gardens and back, a round trip of over two hours.</p>
+<p>Yeehyeon was worried Liu might notice how strangely excited he was, but Liu seemed to accept the suggestion without any suspicion. A walk in Paris was routine for them — when the mood struck, they would walk all the way to the Luxembourg Gardens and back, a round trip of over two hours.</p>
 
 <p>The next day, the slightly cool weather was perfect for walking.</p>
 
@@ -128,7 +128,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As they reached the bridge, Yeehyeon grew impatient. His steps quickened, pulling Liu along. Liu, oblivious to his state of mind, was unusually unhurried that day.</p>
 
-<p>"Yeehyeon, look. The sunset is prettier than usual."</p>
+<p>"Yeehyeon-ah, look. The sunset is prettier than usual."</p>
 
 <p>At the tug of Liu's hand, Yeehyeon turned around. Liu had stopped right there, looking at him and smiling.</p>
 
@@ -176,7 +176,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon led him to the abutment at the far end of the square, beneath the piers of the bridge on the opposite side. A small boat was moored there. A middle-aged man standing watch spotted them, removed his hat, and greeted them with a polite smile.</p>
 
-<p>"I asked Yuni nuna to arrange it. She put it together with Ben and Jun."</p>
+<p>"I asked Yuni nuna to arrange it. Nuna put it together with Ben and Jun."</p>
 
 <p>"This is... why you wanted to take a walk?"</p>
 
@@ -208,7 +208,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Leaning his temple against Liu's shoulder, Yeehyeon took his left hand. He fidgeted with the ring on his left ring finger and spoke.</p>
 
-<p>"At the Ritz Hotel, when you gave me this ring, you said..."</p>
+<p>"Kun, at the Ritz Hotel, when you gave me this ring, you said..."</p>
 
 <p>"......"</p>
 

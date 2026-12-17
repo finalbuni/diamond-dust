@@ -12,7 +12,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun, Kun! Let's do spelling practice!"</p>
 
-<p>The child ran to Liu, who was grabbing a slice of cake and some milk from the kitchen. Hugging his leg, the boy held a thin notebook in one hand.</p>
+<p>The child ran to Liu, who was grabbing a slice of cake and some milk from the kitchen. Hugging Kun's leg, the boy held a thin notebook in one hand.</p>
 
 <p>"Spelling practice? Sure. Come sit at the table."</p>
 
@@ -52,13 +52,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was then that he heard a small voice begin to whimper and cry.</p>
 
-<p>"Parang woke up!"</p>
+<p>"Parang must have woken up!"</p>
 
 <p>Leo was the first to shout it. Without needing to decide who would go first, both of them got up from their seats.</p>
 
 <p>In the middle of the living room, on the mat and cushions, a small baby lay on his stomach, crying while flailing his arms and legs.</p>
 
-<p>"Parang, did our Parang sleep well?"</p>
+<p>"Parang-ah, did our Parang sleep well?"</p>
 
 <p>Upon hearing Liu's voice, the baby's crying quieted. Liu lowered himself and revealed his face to the baby. Dark, wet eyes blinked as the baby examined him.</p>
 
@@ -70,7 +70,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The baby knew how to roll over but couldn't yet crawl. The sight of him lying on his stomach and waving his limbs around looked to Leo like he was trying to swim.</p>
 
-<p>"No — he wants to crawl forward. He'll be scooting around everywhere soon. Right, Parang?"</p>
+<p>"No — he wants to crawl forward. He'll be scooting around everywhere soon. Right, Parang-ah?"</p>
 
 <p>As the baby's cries grew louder, Liu picked up the small body. Leo spoke in a worried voice.</p>
 
@@ -80,7 +80,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu soothed the baby with practiced ease. Usually the crying would have stopped right away, but this time the fussing didn't subside even with gentle rocking.</p>
 
-<p>"Parang, what's upsetting you after waking up? Huh?"</p>
+<p>"Parang-ssi, what's upsetting you after waking up? Huh?"</p>
 
 <p>While rocking the baby and nuzzling his nose against the fragrant little head, Liu checked the diaper. The yellow star on the outside had turned blue — the baby had peed.</p>
 
@@ -148,7 +148,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Absolutely! When we play together, I'll tell him all about the fun places and the dangerous places he shouldn't go!"</p>
 
-<p>"That's really dependable. Parang is lucky to have a hyung like you."</p>
+<p>"That's really dependable. Parang is lucky to have a hyung like Leo."</p>
 
 <p>"Yep, I'm the hyung, so I have to protect Parang."</p>
 
@@ -246,7 +246,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Leo was the first to react happily to the visitor. Liu checked his wristwatch and lifted Parang high.</p>
 
-<p>"Parang, looks like Daddy's here."</p>
+<p>"Parang-ah, looks like Daddy's here."</p>
 </div>
 {% include scene-break.html %}
 <div id="section-2" class="hybrid-section" data-section="2">
@@ -260,23 +260,23 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The person who rang the doorbell at that gate and appeared was Seo Yeehan.</p>
 
-<p>"Parang! Did you come out to greet Daddy?"</p>
+<p>"Parang-ah! Did you come out to greet Daddy?"</p>
 
-<p>Yeehan's face filled with emotion the moment he saw the baby held by Liu, who had come out to the entrance.</p>
+<p>Seo Yeehan's face filled with emotion the moment he saw the baby held by Liu, who had come out to the entrance.</p>
 
-<p>"Daddy got even darker than this morning. Right, Parang?"</p>
+<p>"Daddy got even darker than this morning. Right, Parang-ah?"</p>
 
-<p>Liu turned his body so the baby in his arms could be seen more clearly by Yeehan.</p>
+<p>Liu turned his body so the baby in his arms could be seen more clearly by Seo Yeehan.</p>
 
 <p>"Tell me about it. I wondered if he could get any darker, but apparently it's possible."</p>
 
-<p>Yeehan, dressed in a sleeveless shirt and shorts, looked so dark that his skin seemed close to a deep gray rather than just brown.</p>
+<p>Seo Yeehan, dressed in a sleeveless shirt and shorts, looked so dark that his skin seemed close to a deep gray rather than just brown.</p>
 
 <p>"Don't stand in the doorway; come in. We need to get Parang's things too. Can I get you some tea?"</p>
 
 <p>"Ah, I'm so exhausted right now... hyung, give me coffee instead."</p>
 
-<p>Indeed, Yeehan looked extremely tired — not surprising after teaching classes all day. As he took off his shoes and stepped inside, he looked down at Leo, who was clinging to Liu's leg, and smiled brightly.</p>
+<p>Indeed, Seo Yeehan looked extremely tired — not surprising after teaching classes all day. As he took off his shoes and stepped inside, he looked down at Leo, who was clinging to Liu's leg, and smiled brightly.</p>
 
 <p>"Hi, Leo."</p>
 
@@ -286,13 +286,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did Leo help out a lot watching Parang?"</p>
 
-<p>While Leo addressed Liu and Yeehyeon familiarly by name, he treated Yeehan more formally, in the Korean way.</p>
+<p>While Leo addressed Liu and Yeehyeon familiarly by name, he treated Seo Yeehan more formally, in the Korean way.</p>
 
 <p>"I fanned Parang."</p>
 
 <p>"Did you? Thank you so much. Please continue to look after our Parang for us."</p>
 
-<p>Parang was the son Yeehan and Morae had obtained with great difficulty.</p>
+<p>Parang was the son Seo Yeehan and Lim Morae had obtained with great difficulty.</p>
 
 <p>The male Beta and female Alpha had almost given up on having a child after trying for so long. It was Liu and Yeehyeon who had introduced Marcus to them. Since Marcus and Ellen, who were in the same situation, had succeeded in having their son Jonas, Liu and Yeehyeon thought they might be able to help.</p>
 
@@ -314,15 +314,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Ripples and big waves. Waves. It was a naming choice befitting surfer parents.</p>
 
-<p>As they moved toward the kitchen, Parang, held in Liu's arms, stared intently at Yeehan. Then, apparently recognizing him, the baby stretched both arms out toward his father.</p>
+<p>As they moved toward the kitchen, Parang, held in Liu's arms, stared intently at Seo Yeehan. Then, apparently recognizing him, the baby stretched both arms out toward his father.</p>
 
-<p>"Parang, do you recognize your dad? Do you want to come to Daddy?"</p>
+<p>"Parang-ah, do you recognize your dad? Do you want to come to Daddy?"</p>
 
-<p>Overcome with emotion, Yeehan took the baby and held him close.</p>
+<p>Overcome with emotion, Seo Yeehan took the baby and held him close.</p>
 
 <p>"I thought I would die from missing you."</p>
 
-<p>Watching Yeehan gently kiss the baby's head, Liu felt a complicated mix of emotions.</p>
+<p>Watching Seo Yeehan gently kiss the baby's head, Liu felt a complicated mix of emotions.</p>
 
 <p>"He cried whenever I was out of sight for even a moment. He kept telling me to hold him constantly."</p>
 
@@ -334,13 +334,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You can become a father too, hyung."</p>
 
-<p>At Yeehan's suggestion, Liu only offered an unreadable smile. He turned away, using the excuse of needing to prepare the coffee maker.</p>
+<p>At Seo Yeehan's suggestion, Liu only offered an unreadable smile. He turned away, using the excuse of needing to prepare the coffee maker.</p>
 
 <p>"Sit down, I'll make coffee in a moment. How was the lesson? Did everything go smoothly?"</p>
 
 <p>"Thanks to you. Morae also asked me to pass along her thanks."</p>
 
-<p>Yeehan and Morae ran a surfing school at Kuta Beach, one of Bali's famous surfing spots. Because they had other instructors, the owners didn't schedule lessons on weekends when the nanny had time off. However, this weekend there was a special advanced lesson they needed to attend. That's why they had entrusted the baby here.</p>
+<p>Seo Yeehan and Lim Morae ran a surfing school at Kuta Beach, one of Bali's famous surfing spots. Because they had other instructors, the owners didn't schedule lessons on weekends when the nanny had time off. However, this weekend there was a special advanced lesson they needed to attend. That's why they had entrusted the baby here.</p>
 
 <p>Kuta was not a short distance from Ubud — even when traffic was good, it took an hour and a half. But whenever they were asked, Liu and Yeehyeon gladly helped look after Parang.</p>
 
@@ -358,17 +358,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Leaning against the counter, Liu looked worriedly toward the window facing the atelier. Except for a brief stop home for lunch, Yeehyeon had been holed up in his studio for eight hours already.</p>
 
-<p>"So you brought Parang home today because Yeehyeon had to be in the atelier."</p>
+<p>"So you brought Parang home today because Yeehyeonie had to be in the atelier."</p>
 
-<p>"I couldn't just leave Yeehyeon alone and leave the house."</p>
+<p>"I couldn't just leave Yeehyeonie alone and leave the house."</p>
 
-<p>Yeehan let out a short laugh watching Liu shrug as if it were the most natural thing in the world.</p>
+<p>Seo Yeehan let out a short laugh watching Liu shrug as if it were the most natural thing in the world.</p>
 
-<p>"Is Yeehyeon your baby, hyung?"</p>
+<p>"Is Yeehyeonie your baby, hyung?"</p>
 
 <p>Liu, looking a bit awkward, just smiled without answering as he placed the filter into the dripper.</p>
 
-<p>"Funny... you still light up just hearing Yeehyeon's name, don't you?"</p>
+<p>"Funny... you still light up just hearing Yeehyeonie's name, don't you?"</p>
 
 <p>"Still? We're in the middle of our honeymoon phase, you know?"</p>
 
@@ -378,9 +378,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know too! Kun and Yeehyeon are newlyweds!"</p>
 
-<p>Leo, sitting next to Yeehan, raised his arm and shouted proudly, leaving Liu and Yeehan no choice but to laugh.</p>
+<p>Leo, sitting next to Seo Yeehan, raised his arm and shouted proudly, leaving Liu and Seo Yeehan no choice but to laugh.</p>
 
-<p>"Hyung's been watching the baby all day by himself because of Yeehyeon's work?"</p>
+<p>"Hyung's been watching the baby all day by himself because of Yeehyeonie's work?"</p>
 
 <p>"Leo helped watch him."</p>
 
@@ -388,11 +388,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What's 'tough'?"</p>
 
-<p>Leo looked up at Yeehan, his eyes sparkling. Yeehan stroked the boy's head with a look of regret.</p>
+<p>Leo looked up at Seo Yeehan, his eyes sparkling. Seo Yeehan stroked the boy's head with a look of regret.</p>
 
 <p>"Oh... no, I misspoke. I'm sorry."</p>
 
-<p>While Yeehan was sweating over Leo, Liu brewed drip coffee with hot water. After pouring two cups and setting them on the table, his phone rang from the living room.</p>
+<p>While Seo Yeehan was sweating over Leo, Liu brewed drip coffee with hot water. After pouring two cups and setting them on the table, his phone rang from the living room.</p>
 
 <p>"I'll go get it!"</p>
 
@@ -412,7 +412,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Aww, but I want to play with Parang more."</p>
 
-<p>Having grown quite attached to the baby, Leo went to Yeehan's side and fiddled with Parang's small foot.</p>
+<p>Having grown quite attached to the baby, Leo went to Seo Yeehan's side and fiddled with Parang's small foot.</p>
 
 <p>"He said he bought you a bicycle. I heard you wanted one."</p>
 
@@ -420,15 +420,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"A bicycle? Awesome!"</p>
 
-<p>Leo, who had been halfway to the front door, stopped and turned back. He stood holding the edge of the table and looked up at Yeehan, his expression decidedly polite.</p>
+<p>Leo, who had been halfway to the front door, stopped and turned back. He stood holding the edge of the table and looked up at Seo Yeehan, his expression decidedly polite.</p>
 
 <p>"Mister, can I give Parang a goodbye kiss?"</p>
 
 <p>"Of course, absolutely."</p>
 
-<p>Leo carefully kissed the baby's forehead, then properly greeted both Kun and Yeehan before running back toward the front door.</p>
+<p>Leo carefully kissed the baby's forehead, then properly greeted both Kun and Seo Yeehan before running back toward the front door.</p>
 
-<p>Yeehan watched Leo's retreating back with a smile, then brought his mug to his lips and asked.</p>
+<p>Seo Yeehan watched Leo's retreating back with a smile, then brought his mug to his lips and asked.</p>
 
 <p>"'Awesome,' huh? Where did he pick up language like that?"</p>
 
@@ -440,17 +440,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Jungles, rivers, the sea, rice paddies, lakes... Deeply immersed in Bali's diverse nature, Yuni and Michelle were thoroughly enjoying life there, working passionately on weekdays and taking short trips on weekends.</p>
 
-<p>"But you must have had such a hard time taking care of the baby all by yourself. I'm so grateful."</p>
+<p>"But hyung, you must have had such a hard time taking care of the baby all by yourself. I'm so grateful."</p>
 
 <p>"You said you'd treat me to a meal, right? Make it an expensive one."</p>
 
 <p>"I definitely will. I'll buy good ingredients and cook a feast for you myself."</p>
 
-<p>"I was just saying that. Taking care of Parang isn't that hard. How could it be hard when he's this cute, right, Parang?"</p>
+<p>"I was just saying that. Taking care of Parang isn't that hard. How could it be hard when he's this cute, right, Parang-ah?"</p>
 
 <p>As Liu spoke to him from across the table, the baby made eye contact and giggled happily.</p>
 
-<p>"You're surprisingly talented at childcare. Even the way you hold him is so steady. You don't look like someone who just babysits once in a while."</p>
+<p>"Hyung, you're surprisingly talented at childcare. Even the way you hold him is so steady. You don't look like someone who just babysits once in a while."</p>
 
 <p>"I never really had the chance to spend time with kids before. It's kind of surprising to me, too."</p>
 
@@ -458,47 +458,47 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"He was so small — I was afraid I might hurt him."</p>
 
-<p>"Now, when you take Parang out, everyone assumes you're his father, right?"</p>
+<p>"Now, when you take Parang out, everyone assumes hyung is his father, right?"</p>
 
-<p>"I didn't know I could be like this either. Parang is precious. Maybe it's because he follows me so well? When he grips my shirt tightly with his little hands, it warms my heart."</p>
+<p>"I didn't know I could be like this either. Parangi is precious. Maybe it's because he follows me so well? When he grips my shirt tightly with his little hands, it warms my heart."</p>
 
-<p>Liu looked warmly at the baby, who was playing while tapping the table with his small hands in his father's arms. Yeehan stroked the baby's soft hair while looking at Liu.</p>
+<p>Liu looked warmly at the baby, who was playing while tapping the table with his small hands in his father's arms. Seo Yeehan stroked the baby's soft hair while looking at Liu.</p>
 
 <p>"If it were your own child, wouldn't it be even more beautiful?"</p>
 
 <p>"......"</p>
 
-<p>Yeehan's voice held a subtle weight — this wasn't a casual remark. Because of that, Liu couldn't just laugh it off. Yeehan looked at Liu, who was only sipping his coffee, and asked as if he had made up his mind.</p>
+<p>Seo Yeehan's voice held a subtle weight — this wasn't a casual remark. Because of that, Liu couldn't just laugh it off. Seo Yeehan looked at Liu, who was only sipping his coffee, and asked as if he had made up his mind.</p>
 
-<p>"You and Yeehyeon aren't thinking about it yet?"</p>
+<p>"Hyung and Yeehyeonie aren't thinking about it yet?"</p>
 
 <p>"Yeehyeon is only twenty-six. And we haven't even been married for six months."</p>
 
-<p>"Even if Yeehyeon is only twenty-six, you're thirty-six."</p>
+<p>"Even if Yeehyeonie is only twenty-six, hyung, you're thirty-six."</p>
 
 <p>"These days, thirty-six is just about the prime age for marriage. Look around me — Manager Han, Choi Inwu, Shushu. They're all my age, and I'm the only one who's married."</p>
 
-<p>Liu said this with his characteristic confidence, tinged with a smile. Yeehan paused to think for a moment before nodding.</p>
+<p>Liu said this with his characteristic confidence, tinged with a smile. Seo Yeehan paused to think for a moment before nodding.</p>
 
 <p>"Well, that's true."</p>
 
-<p>"Ah, I should prepare Parang's dishes in advance. Our angel ate his baby food so well today. Right, Parang?"</p>
+<p>"Ah, I should prepare Parang's dishes in advance. Our angel ate his baby food so well today. Right, Parang-ah?"</p>
 
 <p>Lifting himself off the chair, Liu stroked the baby's round cheek. The little one looked up at Liu, drooling onto his bib and grinning widely, kicking his arms and legs. Facing that sight, Liu could never help but smile back.</p>
 
 <p>Weekends were the housekeeper's days off. Liu picked up the baby's dishes, which he had washed himself, from the drying rack. They were still a bit damp.</p>
 
-<p>"Still, you know Yeehyeon wants one, right?"</p>
+<p>"Still, you know Yeehyeonie wants one, right?"</p>
 
 <p>"......"</p>
 
 <p>Liu's hands, wiping the dishes dry with a kitchen towel, paused momentarily. Without turning his head, he replied in a casual tone.</p>
 
-<p>"That's a topic we can think about in a year or two. We can still enjoy being newlyweds, just the two of us, for a little longer, can't we?"</p>
+<p>"That's a topic we can think about in a year or two. You can still enjoy being newlyweds with Yeehyeonie, for a little longer, can't we?"</p>
 
 <p>"It's a prejudice to think that having a baby means the newlywed atmosphere disappears. Can't you tell by looking at Morae and me?"</p>
 
-<p>Liu snickered at Yeehan's boastful confidence. It was an undeniable truth. While raising Parang, Yeehan and Morae seemed to have grown even closer than before. It wasn't just camaraderie from raising a child together — they seemed more grateful for each other's existence, and felt a different kind of attraction in the way they cared for one another.</p>
+<p>Liu snickered at Seo Yeehan's boastful confidence. It was an undeniable truth. While raising Parang, Seo Yeehan and Lim Morae seemed to have grown even closer than before. It wasn't just camaraderie from raising a child together — they seemed more grateful for each other's existence, and felt a different kind of attraction in the way they cared for one another.</p>
 
 <p>Liu was more confident than anyone else.</p>
 
@@ -516,11 +516,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As Liu packed the dried dishes into a special bag decorated with a bear, he chuckled softly.</p>
 
-<p>"I guarantee it — when you see Yeehyeon and the baby sleeping side by side, you might even cry from happiness, hyung."</p>
+<p>"I guarantee it — when you see Yeehyeonie and the baby sleeping side by side, you might even cry from happiness, hyung."</p>
 
 <p>"......"</p>
 
-<p>This time, Liu couldn't say anything. Yeehan's words had forced him to imagine it.</p>
+<p>This time, Liu couldn't say anything. Seo Yeehan's words had forced him to imagine it.</p>
 
 <p>Yeehyeon and their baby. Yeehyeon sleeping alongside that baby.</p>
 
@@ -534,27 +534,27 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your thoughts are pretty obvious, hyung."</p>
 
-<p>Yeehan made a sly face while soothing the baby, who had started fussing.</p>
+<p>Seo Yeehan made a sly face while soothing the baby, who had started fussing.</p>
 
 <p>"And what thoughts are those?"</p>
 
-<p>"Marrying at twenty-six was already too young. How could I possibly ask Yeehyeon, who married that young, to get pregnant at twenty-six? The physical toll of pregnancy and childbirth — that would all fall on Yeehyeon. I can't put him through something like that."</p>
+<p>"Marrying at twenty-six was already too young. How could I possibly ask Yeehyeonie, who married that young, to get pregnant at twenty-six? The physical toll of pregnancy and childbirth — that would all fall on Yeehyeonie. I can't put our Yeehyeonie through something like that."</p>
 
 <p>"Are you impersonating me?"</p>
 
 <p>Liu stood planted in front of the table, crossing his arms and frowning.</p>
 
-<p>"I can see it so clearly — do you really think Yeehyeon wouldn't know what you're thinking?"</p>
+<p>"I can see it so clearly — do you really think Yeehyeonie wouldn't know what hyung is thinking?"</p>
 
 <p>"......"</p>
 
-<p>"Talk to Yeehyeon properly. I'm saying this because I'm worried you might change the subject even if Yeehyeon tries to bring it up first."</p>
+<p>"Talk to Yeehyeonie properly. I'm saying this because I'm worried hyung might change the subject even if Yeehyeonie tries to bring it up first."</p>
 
 <p>It hit the nail on the head.</p>
 
-<p>As the baby continued to fuss, Yeehan rose from his seat.</p>
+<p>As the baby continued to fuss, Seo Yeehan rose from his seat.</p>
 
-<p>"You know he's strong enough to decide for himself what's best for him, don't you?"</p>
+<p>"Hyung, you know he's strong enough to decide for himself what's best for him, don't you?"</p>
 
 <p>That was also true.</p>
 
@@ -562,17 +562,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The baby, who had been stuffing his hand into his mouth, smiled at Liu and reached out an arm. Without hesitation, Liu took the small hand and kissed the tiny fist.</p>
 
-<p>"Parang, it seems like Daddy has been truly happy since you were born."</p>
+<p>"Parang-ah, it seems like Daddy has been truly happy since you were born."</p>
 
-<p>Yeehan slung the diaper bag over his shoulder, carried the baby in one arm, and stepped out the front door.</p>
+<p>Seo Yeehan slung the diaper bag over his shoulder, carried the baby in one arm, and stepped out the front door.</p>
 
 <p>"Yeehyeon might be concentrating, so I'll just go. Say hello for me."</p>
 
 <p>"Be careful driving."</p>
 
-<p>Seconds after the front door closed, the baby's crying started. Yeehan's voice, soothing the baby, drifted back.</p>
+<p>Seconds after the front door closed, the baby's crying started. Seo Yeehan's voice, soothing the baby, drifted back.</p>
 
-<p>"Did uncle disappear? It's okay, Parang. Don't cry. Let's go home and see Mom. Do you know how much Mom is waiting for you? We'll see uncle again next week, okay?"</p>
+<p>"Did uncle disappear? It's okay, Parang-ah. Don't cry. Let's go home and see Mom. Do you know how much Mom is waiting for you? We'll see uncle again next week, okay?"</p>
 
 <p>Liu's chest ached from the mournful cries that wouldn't stop and were gradually fading away. He stood with his hands on his hips for a while, listening blankly. Only after the crying was completely gone did he go to the living room and start cleaning up the traces of the baby.</p>
 
@@ -580,9 +580,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even though only the small baby was gone, the house felt empty and desolate, making his movements unnecessarily flustered. As Liu was tidying the playmat, blanket, and handkerchief into the laundry basket, he suddenly stopped and fell into thought.</p>
 
-<p><em>I'm saying this because I'm worried you might change the subject even if Yeehyeon tries to bring it up first.</em></p>
+<p><em>I'm saying this because I'm worried hyung might change the subject even if Yeehyeonie tries to bring it up first.</em></p>
 
-<p>Yeehan's meddling wasn't entirely groundless worry.</p>
+<p>Seo Yeehan's meddling wasn't entirely groundless worry.</p>
 
 <p>Every time after looking after Parang or spending time with his family, Yeehyeon would always fall silent for a moment. Liu was not unaware of the envious glances Yeehyeon directed toward the two people who looked so happy surrounding the baby. He understood exactly what those looks meant because he felt the same way.</p>
 
@@ -604,7 +604,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was unusual, so Liu chuckled awkwardly to himself and rubbed the back of his neck. He couldn't help but smile at the thought that only Seo Yeehyeon had the power to make this arrogant heart feel as soft as a boy's, or to make it race the way it did the moment he proposed.</p>
 
-<p>He tidied the rumpled sofa and put away the toys Leo had been playing with. He washed the mugs he and Yeehan had shared. Even while doing these things, the agitation in his chest didn't settle.</p>
+<p>He tidied the rumpled sofa and put away the toys Leo had been playing with. He washed the mugs he and Seo Yeehan had shared. Even while doing these things, the agitation in his chest didn't settle.</p>
 
 <p>Only then did Liu realize.</p>
 
@@ -630,7 +630,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The moment he spotted Yeehyeon crouched on the floor beyond the large window, every hair on Liu's body stood on end.</p>
 
-<p>"Yeehyeon!"</p>
+<p>"Yeehyeon-ah!"</p>
 
 <p>However, as soon as he opened the door, he couldn't rush toward Yeehyeon. He stumbled back half a step and had to squeeze his eyes shut.</p>
 
@@ -640,7 +640,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu knelt beside him carefully so as not to startle him. He gently placed a hand on Yeehyeon's back and stroked it.</p>
 
-<p>"Yeehyeon, Seo Yeehyeon? It's me."</p>
+<p>"Yeehyeon-ah, Seo Yeehyeon? It's me."</p>
 
 <p>"Kun...?"</p>
 
@@ -648,7 +648,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Exposed to the concentrated pheromone of Diamond Dust, Liu felt his own pheromones escaping uncontrollably. A throbbing desire for the body he was holding boiled up within him.</p>
 
-<p>"Yes, it's me. It's okay now, Yeehyeon."</p>
+<p>"Yes, it's me. It's okay now, Yeehyeon-ah."</p>
 
 <p>"Are you really, really Kun?"</p>
 
@@ -690,7 +690,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't go..."</p>
 
-<p>"I'm not going anywhere. I'll get the medicine. You need to take your medicine first, Yeehyeon."</p>
+<p>"I'm not going anywhere. I'll get the medicine. You need to take your medicine first, Yeehyeon-ah."</p>
 
 <p>Just in case, he had stocked plenty of suppressants and contraceptives at the atelier as well. In his current state, Yeehyeon seemed like he needed to take an extra dose of the strong sharp suppressant in addition to the balance suppressant he took daily. However, Yeehyeon gripped Liu's collar tightly and shook his head.</p>
 
@@ -718,13 +718,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I won't let anything go wrong with you. Do you think I would allow that?"</p>
 
-<p>Tears welled up in the eyes that traced over Yeehyeon's face, lingering here and there. Behind the gaze, which seemed both terrified and confused, a dark, deep desire flickered — like a bare body glimpsed on a bed through the gap in the curtains.</p>
+<p>Tears welled up in the eyes that traced over Liu's face, lingering here and there. Behind the gaze, which seemed both terrified and confused, a dark, deep desire flickered — like a bare body glimpsed on a bed through the gap in the curtains.</p>
 
 <p>Liu was on the verge of losing control as well. Maintaining this much rationality in the face of such potent pheromones was nothing short of a miracle. He was holding himself back without suppressants, driven only by the thought that he couldn't make Yeehyeon — already frightened by his first heat — any more anxious.</p>
 
 <p>Liu gently unclasped Yeehyeon's hand from his collar and pressed a kiss to the palm and inner wrist. As his lips made direct contact with Yeehyeon's skin, Liu's pulse began to race even more violently.</p>
 
-<p>"Take your medicine, and then I'll make things easier for you. You trust me, don't you, Yeehyeon-ah?"</p>
+<p>"Take your medicine, and then I'll make things easier for you. You trust me, don't you, Seo Yeehyeon?"</p>
 
 <p>Yeehyeon, his eyes wide with fear, nodded. Liu managed the gentlest smile he could muster. Even that smile soon froze awkwardly, twitching. He didn't know how much longer he could maintain his rationality.</p>
 
@@ -906,7 +906,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Last night, Liu had cooked, and Yeehyeon had been in charge of the dishes.</p>
 
-<p>Liu had approached Yeehyeon from behind as he was rinsing dishes before putting them in the dishwasher. He'd wrapped his arms around Yeehyeon's waist as he stood there wearing an apron. At first, he just held him like that. Yeehyeon tried to push him away, annoyed, but he knew Liu wasn't serious.</p>
+<p>Liu had approached Yeehyeon from behind as he was rinsing dishes before putting them in the dishwasher. He'd wrapped his arms around Yeehyeon's waist as he stood there wearing an apron. At first, he just held him like that. Yeehyeon tried to push him away, annoyed, but Liu knew Yeehyeon wasn't serious.</p>
 
 <p>When Liu rested his chin on Yeehyeon's shoulder and turned his head, there was a long, smooth nape of neck — and Liu lightly kissed that skin. The nape was also one of Yeehyeon's sensitive spots.</p>
 
@@ -956,7 +956,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Realizing he had completely lost control and bitten down too hard, Liu quickly released what was in his mouth.</p>
 
-<p>Pressed down by Liu's weight, Yeehyeon lay sprawled on the bed, gasping for breath. He was sure they had been sitting up just a moment ago. When had things gone this far?</p>
+<p>Pressed down by Liu's weight, Yeehyeon lay sprawled on the bed, gasping for breath. Liu was sure they had been sitting up just a moment ago. When had he pressed Yeehyeon back like this?</p>
 
 <p>Liu's breathing was also completely ragged. He shook his head, trying to regain his composure, and looked down at Yeehyeon lying beneath him.</p>
 
@@ -972,7 +972,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The areolae were swollen higher than usual, as if something were filling them from within, and the nipple at the center was hard and engorged. A slick sheen covered the entire nipple. He looked like an Omega early in pregnancy. It was because of the heat — the heat was altering his body to optimize it for reproduction.</p>
 
-<p>A rounded, bulging softness. It looked like it would instantly release if squeezed between two fingers. It was the kind no Alpha could resist. Yeehyeon's nipples, responding to the heat, were more voluptuous than ever.</p>
+<p>A rounded, bulging softness. It looked like it would instantly release if squeezed between two fingers. It was the kind no Alpha could resist. Yeehyeon's nipples, yearning for pregnancy, were more voluptuous than ever.</p>
 
 <p>Liu, positioned atop Yeehyeon with only his upper body raised, gasped for breath. His mind kept drifting away. His lower body, already hardened past firmness, kept thrusting against Yeehyeon's groin.</p>
 
@@ -992,7 +992,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Aah... yes. Haa... mm."</p>
 
-<p>Yeehyeon pulled Liu's head close and buried his face in the back of it. As he did so, Liu sucked on his nipple to his heart's content, pushing the T-shirt further up until it came off.</p>
+<p>Yeehyeon pulled Liu's head close and ran his fingers through the hair at the back of it. As he did so, Liu sucked on his nipple to his heart's content, pushing the T-shirt further up until it came off.</p>
 
 <p>Having shed their tops, the two embraced and lost themselves in each other. Yeehyeon's thigh rubbed against Liu's side, and Liu repeatedly pressed his arousal against Yeehyeon's crotch. Even so, neither dared to kiss the other on the lips.</p>
 
@@ -1002,7 +1002,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Me too."</p>
 
-<p>"I want him so much it scares me, and my body hurts."</p>
+<p>"I want you so much it scares me, and my body hurts."</p>
 
 <p>"Where does it hurt?"</p>
 
@@ -1014,7 +1014,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>An Alpha in rut experiences the same heat in his cock.</p>
 
-<p>Instinctively, one knows that the only way to be freed from that heat is to be inside the Omega, thrusting wildly. It's like a newborn chick instinctively seeking its mother's milk, even without anyone telling it to.</p>
+<p>Instinctively, one knows that the only way to be freed from that heat is to be inside the Omega, thrusting wildly. It's like a newborn animal instinctively seeking its mother's milk, even without anyone telling it to.</p>
 
 <p>Liu pulled Yeehyeon close, embracing him tightly with both arms. He buried his nose and mouth into the fragrant nape of Yeehyeon's neck and bare shoulders, inhaling his mate's pheromones — those powerful heat pheromones that strike the brain and paralyze it.</p>
 
@@ -1056,7 +1056,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Right here. This is where Awi made me an Omega."</p>
 
-<p><em>Uunh…</em></p>
+<p><em>Uungh…</em></p>
 
 <p>A pained groan escaped Liu's lips.</p>
 
@@ -1088,11 +1088,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <div id="section-5" class="hybrid-section" data-section="5">
 <p>Eumhwa.</p>
 
-<p>The fully developed opening of a mature male Omega.</p>
+<p>The anal opening of a fully manifested male Omega, now mature enough to serve as a sexual organ as well. Known as herma in English, or gunggari in vulgar slang.</p>
 
-<p>The entrance to the eumhwa develops dense peripheral nerves, heightening sensitivity, while the inner walls become soft and highly elastic. In its most receptive state, this area is referred to as the <em>gunggari</em>.</p>
+<p>Nerve endings had developed around its entrance, heightening sexual sensation, while the flesh lining the inner walls had grown fuller and more elastic.</p>
 
-<p>Yeehyeon's lower body was now a complete eumhwa. Moreover, because he was in heat, the <em>gunggari</em> — the sensitive region between his testicles and the entrance — was swollen tight, and the flesh around the opening was soft and cushiony — a sign that his body was ready to bear children.</p>
+<p>Yeehyeon's opening had now fully matured into an eumhwa. With his body in heat, the flesh between his balls and his opening was swollen and raised, and the flesh surrounding the opening was soft and cushiony. It was a sign that his body was ready to conceive.</p>
 
 <p>Rather than brutally thrusting in, submitting to the rut, Liu took his time rubbing around Yeehyeon's eumhwa.</p>
 
@@ -1104,7 +1104,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hngh!... yes. Ah — haa... ngh... Stop. Please, that..."</p>
 
-<p>Yeehyeon raised his right arm to cover his face. The sensation was driving him out of his mind — Liu's cock sliding up and down against his eumhwa, now swollen and intensely sensitive. The gray towel Liu had placed beneath him was turning dark with the ceaseless flow of slick from his body.</p>
+<p>Yeehyeon raised his right arm to cover his face. Liu's cock rubbing up and down over his eumhwa, which now served as a sexual organ too, was driving him out of his mind. The gray towel Liu had placed beneath him was turning dark with the ceaseless flow of slick from his body.</p>
 
 <p>"Please... Kun, stop! My stomach, my stomach hurts... it hurts..."</p>
 
@@ -1118,11 +1118,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But how much longer could he hold out?</p>
 
-<p><em>Put your Alpha in — no, ram it in! Shove your cock in and thrust violently.</em> That's what he felt like he was about to blurt out.</p>
+<p><em>Put it in. No, ram it in. My opening's a gunggari now. Shove your Alpha into it and thrust hard.</em> That's what he felt like he was about to blurt out.</p>
 
 <p>"Say it, Seo Yeehyeon. Nothing, what?"</p>
 
-<p>Liu looked down with a mischievous smile, sweat tracing down his temples.</p>
+<p>Liu looked wicked as he grinned and asked the question, sweat running down his temples.</p>
 
 <p>Yeehyeon, who had been looking up at him with resentment, suddenly looked drowsy and unfocused.</p>
 
@@ -1142,9 +1142,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why won't you say it? Still trying to fight it? Huh?"</p>
 
-<p>"...You want it too, Awi..."</p>
+<p>"...But you too, Awi..."</p>
 
-<p>"Want what?"</p>
+<p>"What about me?"</p>
 
 <p>"...You want me to let you in."</p>
 
@@ -1196,7 +1196,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Do what you want to do to me. You can. Please do it for me."</p>
 
-<p>Liu embraced and stroked Yeehyeon's back. His mate, whispering seductively while biting here and there, was so maddeningly adorable. And at the same time, he desperately wanted to make Yeehyeon his completely.</p>
+<p>Liu embraced and stroked Yeehyeon's back. His mate, whispering seductively while biting here and there, was so maddeningly adorable. And at the same time, he desperately wanted to get Yeehyeon pregnant.</p>
 
 <p>As he stroked Yeehyeon's hair that was brushing against his jaw, Liu kissed the tip of his nose. Then, keeping their noses touching, he shook his head slightly.</p>
 
@@ -1212,7 +1212,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon stroked Liu's cheek while subtly undulating his hips. He could almost feel a wave of heat rising from where they were pressed together.</p>
 
-<p>"Did you forget? Even when I was a Beta, I endured your knotting, Awi."</p>
+<p>"Did you forget? Even when I was a Beta, I endured Liu's knotting."</p>
 
 <p>Liu's cock was throbbing with such intensity it felt like it might burst.</p>
 
@@ -1234,7 +1234,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Finally possessing what he desired, Yeehyeon's eyelids drooped languidly. His thick eyelashes trembled slightly.</p>
 
-<p>"Because I have sex with my husband every night?"</p>
+<p>"Because you have sex with your husband every night?"</p>
 
 <p>Even as he tried to sound nonchalant, Liu's voice trembled with pleasure.</p>
 
@@ -1270,7 +1270,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How much more beautiful would you be if you were carrying my child?"</p>
 
-<p>"Hah… just give it to me… I-I can't — Awi!"</p>
+<p>"Hah… even though y-you won't do it for me!"</p>
 
 <p>Liu narrowed his brow. He doubted his ears.</p>
 
@@ -1352,13 +1352,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"K-Kun. Kun..."</p>
 
-<p>"Can I knot inside you? Hmm?"</p>
+<p>"Can I knot inside your gunggari? Hmm?"</p>
 
 <p>"Do it. Only for me. You can't do things like this with other Omegas, Kun."</p>
 
 <p>Yeehyeon's reason blurred along with the pulse of the knotting.</p>
 
-<p>Liu clutched Yeehyeon's neck, burying his lips against the other's as he spoke in a raspy voice.</p>
+<p>As Yeehyeon clung to his neck, Liu rubbed his lips hard against Yeehyeon's and spoke in a raspy voice.</p>
 
 <p>"In my eyes, everyone else is a Beta."</p>
 
@@ -1430,7 +1430,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You shouldn't take the pills."</p>
 
-<p>Even though he knew Liu had already taken an enormous amount of birth control pills, and that it was too late to prevent conception now, Yeehyeon said that as if he felt a sense of loss.</p>
+<p>Even though he knew Liu had already taken an enormous amount of birth control pills, and that skipping pills now could not result in a pregnancy, Yeehyeon said that as if he felt a sense of loss.</p>
 
 <p>Liu shook his head and flashed a grin at Yeehyeon.</p>
 
@@ -1498,7 +1498,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's hard, isn't it? I know. It's harder because it's the first time. But we've done this for longer than this before, haven't we?"</p>
 
-<p>"Back then, Kun didn't act so... so savage."</p>
+<p>"Back then, Kun didn't act like this... not this much...."</p>
 
 <p>"Didn't act like a beast like this?"</p>
 
@@ -1514,7 +1514,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But he didn't have enough strength left to hit Liu. The pillow bounced off the edge of the bed and fell to the floor. Liu ran a hand over the back of his neck, wordlessly picked up the pillow, and tossed it onto the sofa next to the bed.</p>
 
-<p>He left the room with nothing but a towel wrapped around his lower body. Every step made his erection bob uncomfortably. It was painful too. But he was used to his cock remaining hard even after ejaculation — he knew exactly how to walk comfortably.</p>
+<p>He left the room completely naked, without even a towel around his lower body. Every step made his erection bob uncomfortably. It was painful too. But he was used to his cock remaining hard even after ejaculation — he knew exactly how to walk comfortably.</p>
 
 <p>Drip. Drip. Plop, plop.</p>
 
@@ -1540,7 +1540,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>He was an Alpha in rut, so it was true that he existed only for that one act.</em></p>
 
-<p>Even though he had only moved slightly away within the same house, his arm trembled from the desperate need for Yeehyeon. It felt like his cock was scorching dry. He wanted to plunge back into Yeehyeon's warmth as soon as possible.</p>
+<p>Even though he had only moved slightly away within the same house, his arm trembled from the desperate need for Yeehyeon. It felt like his cock was scorching dry. He wanted to plunge back into Yeehyeon's eumhwa as soon as possible.</p>
 
 <p>Without even pouring water into a cup, he swallowed three or four pills with tap water. He grabbed the nearest bottle of medication and headed back down the hallway.</p>
 
@@ -1650,13 +1650,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even as he cried and suffered from the pleasure, Yeehyeon shook his head.</p>
 
-<p>"Yeehyeon, do you hate it? Do you hate me when I'm in rut?"</p>
+<p>"Yeehyeon-ah, do you hate it? Do you hate me when I'm in rut?"</p>
 
 <p>"I don't hate it... I didn't hate it... <em>sob</em>, hngh... Now I hate it."</p>
 
 <p>"It's hard to feel this much pleasure, isn't it? I'm sorry."</p>
 
-<p>Liu's cock, throbbing from the knot and pounding inside Yeehyeon's belly, resonated with pleasure many times greater than usual. It felt like he was about to flood this wonderful warmth with semen at any moment.</p>
+<p>Liu's cock, throbbing from the knot and pounding inside Yeehyeon's belly, resonated with pleasure many times greater than usual. It felt like he was about to flood Yeehyeon's eumhwa with semen at any moment.</p>
 
 <p>"But it hurts and itches if you don't keep my cock inside."</p>
 
@@ -1670,7 +1670,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon repeatedly shook his head, insisting that wasn't what he meant.</p>
 
-<p>"Then what else? What do you want? What should I give you, Yeehyeon? Hm?"</p>
+<p>"Then what else? What do you want? What should I give you, Yeehyeon-ah? Hm?"</p>
 
 <p>"...A baby."</p>
 
@@ -1702,7 +1702,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Those are words you shouldn't say in front of people. They're words for only you and me in bed."</p>
 
-<p>"Like my <em>gunggari</em>?"</p>
+<p>"Like saying '<em>gunggari</em>'?"</p>
 
 <p>"...Yes."</p>
 
@@ -1710,9 +1710,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I won't say it. I won't say it in front of anyone else..."</p>
 
-<p>Yeehyeon's hand, which had been holding Liu's neck, slipped downward. Then he began to toy with the edge of his own arousal, tightly sealed by the knot.</p>
+<p>Yeehyeon's hand, which had been holding Liu's neck, slipped downward. Then he began to toy with the edge of his own eumhwa, tightly sealed by the knot.</p>
 
-<p>"Let's do it too. Right here, give me pregnancy sex, Kun."</p>
+<p>"Let's do it too. Right here, in my gunggari, give me pregnancy sex, Kun."</p>
 
 <p>It was the threshold of the third climax.</p>
 
@@ -1728,7 +1728,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"This is how terrifying a heat can be."</p>
 
-<p>Liu firmly supported Yeehyeon's lower back, pulling him off the bed and settling him onto his lap. Facing each other, he gently circled his waist to stimulate Yeehyeon's erogenous zones.</p>
+<p>Liu firmly supported Yeehyeon's lower back, pulling him out from beneath the clothes rack and settling him onto his lap. Facing each other, he gently circled his waist to stimulate Yeehyeon's erogenous zones.</p>
 
 <p>"Then say it."</p>
 
@@ -1746,7 +1746,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>This time, Liu couldn't hold back his climax. From the bottom up, from the top down. The tremors of orgasm raced through his entire body several times.</p>
 
-<p><em>He had to get him pregnant. He had to get him pregnant.</em> The blood coursing through his body boiled at the thought. A thought? No, there was no room for thoughts right now. Liu was no longer in control; he was a slave to his own raw, driving instinct.</p>
+<p><em>He had to get him pregnant. He had to get him pregnant.</em> The blood coursing through his body boiled at the thought. A thought? No, there was no room for thoughts right now. His cock was now Liu Weikun's master.</p>
 
 <p>"Ah! Kun! Kun! I'm coming... I'm — ! Kun. Kun..."</p>
 
@@ -1766,7 +1766,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Stroking the bare skin that ran from his slender back down to his hips, Liu looked up at Yeehyeon.</p>
 
-<p>"You'll take responsibility, right? For igniting my rut."</p>
+<p>"You'll take responsibility, right? For awakening my rut."</p>
 
 <p>"Mmhmm…"</p>
 
@@ -1906,7 +1906,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Giving up the battle for the hair dryer, Yeehyeon instead grabbed the sash of Liu's robe and looked up at him.</p>
 
-<p>"It's just in front of the house, but just sending a message feels wrong. She is the gallery manager, after all. And nuna must be worried."</p>
+<p>"It's just in front of the house, but just sending a message feels wrong. You're the Director, after all. And nuna must be worried."</p>
 
 <p>Holding the hair dryer like a gun, Liu looked down at Yeehyeon. He had intended not to take his eyes off Yeehyeon even for a moment all day. But his resolve felt like it was wavering.</p>
 
@@ -1930,7 +1930,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The second message, which arrived a short time later, was somewhat threatening. However, it was no match for keeping Liu away from Yeehyeon after his first heat.</p>
 
-<p>[Yeehyeon isn't feeling well. He probably won't be able to come in today.]</p>
+<p>[Yeehyeonie isn't feeling well. He probably won't be able to come in today.]</p>
 
 <p>Having sent just that reply, he tossed his phone somewhere. He moved the groggy, barely conscious Yeehyeon to the bathtub, submerged his body, and quickly changed the sheets in the meantime.</p>
 
@@ -1954,7 +1954,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"...Fine. Here. Happy?"</p>
 
-<p>Yuni's threat hadn't worked, but Liu couldn't resist Yeehyeon. In the end, he handed the hair dryer over. With a reluctant expression, he turned away from the mirror and walked toward the dressing room, shrugging off his robe.</p>
+<p>Baek Yuni's threat hadn't worked, but Liu couldn't resist Yeehyeon. In the end, he handed the hair dryer over. With a reluctant expression, he turned away from the mirror and walked toward the dressing room, shrugging off his robe.</p>
 
 <p>"Eat something instead. Let's eat and then sleep. Okay?"</p>
 
@@ -1976,7 +1976,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Omia was one of Yeehyeon's favorite small bakeries in Ubud. It wasn't far from the gallery or their house.</p>
 
-<p>Yeehyeon seemed to hesitate for a moment, but he shook his head again. Then he walked out of the dressing room and fixed his gaze on Liu, who was approaching him.</p>
+<p>Yeehyeon seemed to hesitate for a moment, but he shook his head again. Then he fixed his gaze on Liu, who was walking out of the dressing room toward him.</p>
 
 <p>"It is one of my favorites, but I'm fine."</p>
 
@@ -2020,7 +2020,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon's comment was so unexpected that Liu's eyes widened without him realizing it. Then he burst out laughing as if greatly amused.</p>
 
-<p>"Excuse me? I think I misheard you, Seo Yeehyeon?"</p>
+<p>"Excuse me? I think I misheard you, Seo Yeehyeon-ssi?"</p>
 
 <p>It was the first time Yeehyeon had ever said something like that about his attire. Liu had thought he was pointing out that he was dressed too casually to go to the gallery… but this interference, this possessiveness, this jealousy — it only made Liu extremely happy.</p>
 
@@ -2078,7 +2078,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The world was bright, clear, and ordinary.</p>
 
-<p>A gentle ripple stirred the surface of the swimming pool, and the leaves of the frangipani tree Liu meticulously cared for rustled as they brushed against each other. Cars and motorbikes passed sporadically along the road in front of the gallery, and a group of children chatted merrily in Balinese not far away.</p>
+<p>A gentle ripple stirred the surface of the swimming pool, and the leaves of the frangipani tree Yeehyeon meticulously cared for rustled as they brushed against each other. Cars and motorbikes passed sporadically along the road in front of the gallery, and a group of children chatted merrily in Balinese not far away.</p>
 
 <p>Even when he had experienced things for the first time, he had remained composed — but now, after going through his first rut with Yeehyeon, the world looked different.</p>
 
@@ -2114,7 +2114,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As soon as Yuni spotted Liu entering the room, she put down the bagel sandwich she was eating onto her plate. Then she jumped up from her seat and approached him quickly.</p>
 
-<p>"Where's Yeehyeon? How is he?"</p>
+<p>"Where's Yeehyeonie? How is he?"</p>
 
 <p>"He's still not doing well."</p>
 
@@ -2126,7 +2126,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Nothing? Your lips are completely smashed up! Did you get into a fight with someone? Michelle, look at this!"</p>
 
-<p>"It's fine. Keep eating, Michelle. She just gets startled easily when she sees someone hurt."</p>
+<p>"It's fine. Keep eating, Michelle. She gets upset when she sees me hurt."</p>
 
 <p>Liu spoke to Michelle in Korean. Her Korean skills had improved remarkably, making this level of communication entirely possible.</p>
 
@@ -2138,7 +2138,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Fight whom? Am I the type of person who resorts to fists?"</p>
 
-<p>"If someone bothers Yeehyeon, you'd absolutely do that and more."</p>
+<p>"If someone bothers Yeehyeonie, you'd absolutely do that and more."</p>
 
 <p>"......"</p>
 
@@ -2156,7 +2156,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I bit them."</p>
 
-<p>"Yeehyeon did that?"</p>
+<p>"Yeehyeonie did that?"</p>
 
 <p>Yuni immediately asked that back, as if it were far more natural that his partner Yeehyeon had bitten him, rather than Liu biting his own lip. Liu let out an involuntary, small laugh. It was an inference he rather liked.</p>
 
@@ -2186,11 +2186,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Understand what."</p>
 
-<p>"Why Yeehyeon is 'not feeling well' today."</p>
+<p>"Why Yeehyeonie is 'not feeling well' today."</p>
 
 <p>With a look that suggested she had worried for nothing, Yuni went back to the lunch table and sat on the sofa. By then, Liu had already finished half of his mango juice.</p>
 
-<p>"If Yeehyeon were sick enough to miss the atelier, the Director wouldn't be more unconcerned than I am. I'm usually not this kind of person, but I was a little slow to catch on."</p>
+<p>"If Yeehyeonie were sick enough to miss the atelier, the Director wouldn't be more unconcerned than I am. I'm usually not this kind of person, but I was a little slow to catch on."</p>
 
 <p>"Sometimes, it would be nice if you just let things slide."</p>
 
@@ -2212,7 +2212,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yuni, her expression tightly pinched, slammed the sandwich back onto the plate. Then, covering her ears with both hands, she shook her head vehemently.</p>
 
-<p>"Aargh! Don't say things like that! To me, Seo Yeehyeon is still just a baby bird. Don't defile him!"</p>
+<p>"Aargh! Don't say things like that! To me, Seo Yeehyeon is still just a little honeybee. Don't defile him!"</p>
 
 <p>Then, suddenly stopping her head-shaking, she looked up at Liu with a look of utter disbelief.</p>
 
@@ -2240,7 +2240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>These caps were gifts for the friends who helped the gallery and the affiliated artists, and they were also made for promotional use at the Hong Kong Art Fair the following month.</p>
 
-<p>"They turned out better than I thought they would. Take them and show Yeehyeon. He'll be curious."</p>
+<p>"They turned out better than I thought they would. Take them and show Yeehyeonie. He'll be curious."</p>
 
 <p>"I will."</p>
 
@@ -2256,7 +2256,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The Director speaks as if to say, 'I'll thank you on my husband's behalf for taking care of him. We're one body.' It's kind of annoying when you talk like that, though."</p>
 
-<p>Reliable Michelle, who had completely teamed up with the perpetually sharp-tongued Yuni, was left to manage the gallery. Liu headed out of the lounge area.</p>
+<p>Liu left the gallery in the hands of both the perpetually sharp-tongued Baek Yuni and reliable Michelle, who had completely teamed up with her. Liu headed out of the lounge area.</p>
 
 <p>His steps toward home kept quickening. He was anxious that Yeehyeon might have developed some other symptom while alone. It seemed like the trauma belonged to Liu himself, not Yeehyeon.</p>
 
@@ -2302,7 +2302,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You shouldn't treat your spouse like a baby."</p>
 
-<p>"It's not because you're delicate; it's because you're the person I love."</p>
+<p>"It's not because you're younger; it's because you're the person I love."</p>
 
 <p>"......"</p>
 
@@ -2470,7 +2470,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Now?"</p>
 
-<p>"Not now. Right after my heat."</p>
+<p>"Not now. I've only just come out of heat."</p>
 
 <p>Yeehyeon, who had only his face peeking out from under the blanket, closed his eyes.</p>
 
@@ -2480,7 +2480,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <div id="section-10" class="hybrid-section" data-section="10">
 <p>After confirming Yeehyeon was deeply asleep, Liu hastily cleaned up the traces of the previous night. He gathered a huge pile of towels and underwear scattered on the floor and tossed them into the laundry basket before leaving the bedroom.</p>
 
-<p>There were five face towels and eight bath towels in total. These towels, along with the clothes soaked in Yeehyeon's fluids, were not something he could entrust to a dry cleaner. Besides, he had already told the cleaning lady to take the day off.</p>
+<p>There were five face towels and eight bath towels in total. These towels, along with the clothes soaked in Yeehyeon's fluids, were not something he could entrust to a dry cleaner. Besides, he had already told the housekeeper to take the day off.</p>
 
 <p>Entering the laundry room, Liu picked up Yeehyeon's T-shirt, which had been peeled off inside out. The fabric around the nipples was warped and stretched out because Liu had sucked on them.</p>
 
@@ -2516,7 +2516,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>Was it the right decision to make Yeehyeon pregnant at such an early age?</em></p>
 
-<p>Of course, that didn't mean he wasn't respecting Yeehyeon's wishes. Yeehyeon was an established, legitimate professional painter and an adult worthy of respect and admiration as a partner. Just as Yeehan had said, he was strong enough to decide for himself what was best for him.</p>
+<p>Of course, that didn't mean he wasn't respecting Yeehyeon's wishes. Yeehyeon was an established, legitimate professional painter and an adult worthy of respect and admiration as a partner. Just as Seo Yeehan had said, he was strong enough to decide for himself what was best for him.</p>
 
 <p>He recalled Yeehyeon's sweet expression and voice from last night, asking for a baby.</p>
 
@@ -2552,7 +2552,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hope you're doing well. I'm calling because it shouldn't be time for you to be asleep yet."</p>
 
-<p>[It's not time for sleep. I'm having a drink with Ellen. What's up? Is something wrong with Yeehyeon?]</p>
+<p>[It's not time for sleep. I'm having a drink with Ellen. What's up? Is something wrong with Yeehyeonie?]</p>
 
 <p>Marcus asked in a teasing tone. This was because whenever Liu detected even the slightest unusual symptom from Yeehyeon, he immediately called Marcus. Marcus often teased Liu, calling him an overprotective parent who rushed to the pediatrician even for minor things.</p>
 
@@ -2596,9 +2596,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[What about contraception?]</p>
 
-<p>"Both Yeehyeon and I took medication. I increased my usual dose, and just in case, I made sure Yeehyeon took it afterward too."</p>
+<p>"Both Yeehyeonie and I took medication. I increased my usual dose, and just in case, I made sure Yeehyeonie took it afterward too."</p>
 
-<p>[Yes, that was good. You handled it well enough. What about Yeehyeon? It must have been his first heat — he must have been quite startled. Especially since it wasn't a typical set of symptoms…]</p>
+<p>[Yes, that was good. You handled it well enough. What about Yeehyeonie? It must have been his first heat — he must have been quite startled. Especially since it wasn't a typical set of symptoms…]</p>
 
 <p>Liu took several gulps of the beer in front of him. In truth, Liu seemed more confused by this unidentified heat and rut than Yeehyeon himself. It reminded him of when they first met — the time he sensed a powerful pheromone from the Beta Yeehyeon that he couldn't resist.</p>
 
@@ -2610,7 +2610,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even though he took the balance suppressants every single day without fail, his heat broke out. And even when I gave him the sharp suppressants, it was useless. That means this is something we can't stop, doesn't it? What if something like this happens again when I'm not around..."</p>
 
-<p>[Liu Weikun. Keep your composure. If you get anxious, what will happen to Yeehyeon?]</p>
+<p>[Liu Weikun. Keep your composure. If you get anxious, what will happen to Yeehyeonie?]</p>
 
 <p>"......"</p>
 
@@ -2618,7 +2618,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Do you really think so?"</p>
 
-<p>[You said you felt like something had happened to Yeehyeon even though you were in different spaces. Yeehyeon's heat was probably stimulated by you in some way, and when Yeehyeon went into heat, your pheromones reacted to his. You weren't that far apart, were you?]</p>
+<p>[You said you felt like something had happened to Yeehyeonie even though you were in different spaces. Yeehyeon's heat was probably stimulated by you in some way, and when Yeehyeon went into heat, your pheromones reacted to his. You weren't that far apart, were you?]</p>
 
 <p>"It's only a few meters from the house to the atelier. But we were in separate spaces — is it possible for me to be affected by his pheromones from that distance?"</p>
 
@@ -2634,7 +2634,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I don't mind being Bonded to him. In fact, I welcome it. My only concern is..."</p>
 
-<p>[Don't worry too much about something similar happening to Yeehyeon when you're not around. Diamond Dust is stable as long as it's not with a Ghost. It's been fine so far. Just be cautious and keep an eye on things for about one to two weeks.]</p>
+<p>[Don't worry too much about something similar happening to Yeehyeonie when you're not around. Diamond Dust is stable as long as it's not with a Ghost. It's been fine so far. Just be cautious and keep an eye on things for about one to two weeks.]</p>
 
 <p>"Yes, I should do that."</p>
 
@@ -2658,11 +2658,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's all thanks to Yeehyeon."</p>
 
-<p>[Let's see each other at Yeehyeon's solo exhibition. Ellen and I are really looking forward to visiting Bali for the first time. I miss Yeehyeon too.]</p>
+<p>[Let's see each other at Yeehyeon's solo exhibition. Ellen and I are really looking forward to visiting Bali for the first time. I miss Yeehyeonie too.]</p>
 
 <p>Liu's parents, Marcus, and Ellen were scheduled to visit Yeehyeon's solo exhibition in two months. The members of Phantom Seoul were also planning to close the gallery for a week to come visit. They wanted to see Yeehyeon's first solo exhibition in Bali and look around the couple's new home. It would be their first time seeing them in months since the wedding.</p>
 
-<p>"Yeehyeon is waiting for you all very eagerly. Please do come."</p>
+<p>"Yeehyeonie is waiting for you all very eagerly. Please do come."</p>
 
 <p>[Let's stay healthy until then and meet.]</p>
 
@@ -2832,7 +2832,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah, go ahead."</p>
 
-<p>Liu, who had climbed into the passenger seat, rolled down the window and waved. As the van pulled back to make it easier to move, Yeehyeon waved back. Then he slowly followed the van as it backed out of the clearing.</p>
+<p>Liu, who had climbed into the passenger seat, rolled down the window and waved. Yeehyeon stepped back to give the van room to move and waved back. Then he slowly followed the van as it backed out of the clearing.</p>
 
 <p>Once on the road, the van drove straight ahead without delay. It stopped at the first intersection, only about thirty meters away, waiting for the light. Yeehyeon stood in front of the gallery, hands tucked into the back pockets of his jeans, watching the tail end of the vehicle.</p>
 
@@ -2852,7 +2852,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He prepared for his work according to his usual routine. His day always began by sitting at the window table and warming up his hand with some sketching. This was Yeehyeon's personal method for reviving the emotion and focus of the previous day's work to continue it.</p>
 
-<p>While sketching the empty chair placed opposite him, Yeehyeon would occasionally bite his lower lip hard or shake his wrist. He even changed the posture of the chair.</p>
+<p>While sketching the empty chair placed opposite him, Yeehyeon would occasionally bite his lower lip hard or shake his wrist. He even changed his sitting position in the chair.</p>
 
 <p>It was a signal that something wasn't going according to plan.</p>
 
@@ -2940,7 +2940,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was also the moment Yeehyeon first called him that: Mr. Rabbit.</p>
 
-<p>Because it was such a special city for the two of them, it was even more disappointing that Yeehyeon could not accompany him on this trip to Hong Kong. Though they didn't express it outwardly, his parents also seemed quite disappointed not to see Yeehyeon. <em>Well, they are the ones who are more fond of Yeehyeon than they are of me anyway.</em> With that thought, Liu shrugged his shoulders lightly and smiled to himself.</p>
+<p>Because it was such a special city for the two of them, it was even more disappointing that Yeehyeon could not accompany him on this trip to Hong Kong. Though they didn't express it outwardly, his parents also seemed quite disappointed not to see Yeehyeon. <em>Well, they are the ones who are more fond of Yeehyeonie than they are of me anyway.</em> With that thought, Liu shrugged his shoulders lightly and smiled to himself.</p>
 
 <p>However, the real reason he found it especially hard to be separated from Yeehyeon was something else entirely.</p>
 
@@ -2962,7 +2962,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu gave a wry smile and shook his head, adding awkwardly,</p>
 
-<p>"It's because of Yeehyeon."</p>
+<p>"It's because of Yeehyeonie."</p>
 
 <p>"Oh, I thought it was something else."</p>
 
@@ -2994,7 +2994,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yuni's expression, which had been casual up until that point, gradually grew serious. She lowered her voice to a whisper, as if someone might overhear.</p>
 
-<p>"Are you anxious because you're separated from Yeehyeon? Because of the Bonding?"</p>
+<p>"Are you anxious because you're separated from Yeehyeonie? Because of the Bonding?"</p>
 
 <p>"I'm not entirely sure, but I think that might be it."</p>
 
@@ -3016,7 +3016,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't be cheeky."</p>
 
-<p>Even as she scolded him, Yuni's joke allowed Liu to ease some of his tension. Perhaps sensing this, Yuni gave a slight smile and added a word of comfort.</p>
+<p>Even as Liu scolded her, Yuni's joke allowed Liu to ease some of his tension. Perhaps sensing this, Yuni gave a slight smile and added a word of comfort.</p>
 
 <p>"This is the first time you two have been apart for so long since getting married. Maybe that's why."</p>
 
@@ -3070,7 +3070,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The first person who came to his mind was Morae.</p>
 
-<p>Should he ask her to buy a pregnancy test kit?</p>
+<p>Should he ask nuna to buy a pregnancy test kit?</p>
 
 <p>But what if he really was pregnant? Though the chances were almost zero to none, what if — what if, what if he really was pregnant?</p>
 
@@ -3262,7 +3262,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Ding, ding, ding.</p>
 
-<p>Liu's message was mixed in with a few customary greetings sent due to the change in country of residence, and messages from partners involved in this fair.</p>
+<p>Yeehyeon's message was mixed in with a few customary greetings sent due to the change in country of residence, and messages from partners involved in this fair.</p>
 
 <p>『 Did you have a good flight? Give me a quick call when you get off the plane and can talk privately. Nothing to worry about, so don't be alarmed :) 』</p>
 
@@ -3276,7 +3276,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why? Did you leave something on the plane?"</p>
 
-<p>"No, Yeehyeon asked me to call him."</p>
+<p>"No, Yeehyeonie asked me to call him."</p>
 
 <p>"Got it. I'll wait at baggage claim."</p>
 
@@ -3292,7 +3292,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah, I just got off the plane and paused on my way to immigration. Is something wrong?"</p>
 
-<p>[What about the others? Yuni or Michelle...?]</p>
+<p>[What about the others? Yuni nuna or Michelle...?]</p>
 
 <p>"I told them to go ahead. I'm alone."</p>
 
@@ -3304,7 +3304,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu barely registered the word "baby." He only sensed that Yeehyeon's voice was becoming muffled and his breathing ragged.</p>
 
-<p>"Yeehyeon, what's wrong? Are you crying? What happened?"</p>
+<p>"Yeehyeon-ah, what's wrong? Are you crying? What happened?"</p>
 
 <p>To better catch every sound of Yeehyeon's breathing, Liu blocked his other ear and pressed even closer to the window.</p>
 
@@ -3312,7 +3312,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah."</p>
 
-<p>[We're... we're parents now.]</p>
+<p>[We're... we're fathers now.]</p>
 
 <p>"......"</p>
 
@@ -3322,7 +3322,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu had to wrestle with something inside himself just to properly grasp the meaning of what he had just heard. What Yeehyeon had said was a miracle profoundly difficult to accept.</p>
 
-<p>"Yeehyeon? Seo Yeehyeon?"</p>
+<p>"Yeehyeon-ah? Seo Yeehyeon?"</p>
 
 <p>He barely managed to move his lips to call out Yeehyeon's name.</p>
 
@@ -3336,11 +3336,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>While listening, Liu paced back and forth by the window, sometimes resting his hands on his hips or rubbing his face. He looked like a businessman dealing with an extremely troublesome work call.</p>
 
-<p>[Kun, this is really happening, right? I used five test kits. There's no way they could all be wrong, right? Our baby… our baby is really coming, isn't he?]</p>
+<p>[Kun, this is really happening, right? I used five test kits. There's no way they could all be wrong, right? Our baby… our baby really exists, doesn't it?]</p>
 
 <p>Yeehyeon, who had managed to maintain a fragile composure up to that point, looked to Liu for some kind of reassurance. Only then did Liu snap back to attention.</p>
 
-<p>"Yeehyeon."</p>
+<p>"Yeehyeon-ah."</p>
 
 <p>His tone was steady and firm, as if he were firmly gripping Yeehyeon's shoulders right in front of him and meeting his eyes.</p>
 
@@ -3416,7 +3416,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon was pregnant, or maybe he was pregnant. His brain hadn't even fully processed the reality yet, but his chest was swelling, laughter bubbled up uncontrollably, and he felt like leaping into the air.</p>
 
-<p>"Seo I-hyeoooon!"</p>
+<p>"Seo Yeehyeoooon!"</p>
 
 <p>Liu shouted Yeehyeon's name as if the whole world needed to hear it. This was the first time in his life that he had ever done anything like this, having been raised with manners and public decency ingrained in him.</p>
 
@@ -3442,7 +3442,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What are you talking about? Of course I'm happy. It's beyond the simple word 'happy.'"</p>
 
-<p>[It's proof that you actually wanted a baby.]</p>
+<p>[It's proof that Liu actually wanted a baby.]</p>
 
 <p>Only then did Liu realize what Yeehyeon was implying.</p>
 
@@ -3468,9 +3468,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I heard your morning sickness went away. I'm glad to see you're eating well now, Yeehyeon."</p>
 
-<p>Morae, who had been observing Yeehyeon intently from across the dining table, spoke in a warm tone. The atmosphere suggested she might even applaud Yeehyeon for finishing his meal so well.</p>
+<p>Lim Morae, who had been observing Yeehyeon intently from across the dining table, spoke in a warm tone. The atmosphere suggested she might even applaud Yeehyeon for finishing his meal so well.</p>
 
-<p>Yeehan chimed in.</p>
+<p>Seo Yeehan chimed in with Lim Morae.</p>
 
 <p>"That's right. There were times when he couldn't eat anything at all because it was so severe."</p>
 
@@ -3482,25 +3482,25 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh, the egg porridge your husband made for you?"</p>
 
-<p>Hearing Yeehyeon's small defense, Yeehan raised his eyebrows and teased him.</p>
+<p>Hearing Yeehyeon's small defense, Seo Yeehan raised his eyebrows and teased him.</p>
 
 <p>In the early stages of his pregnancy, Yeehyeon suffered from severe morning sickness. Yeehyeon, who used to eat anything well — whether Korean, traditional Balinese, French, or Italian — had become extremely picky.</p>
 
 <p>The only thing he could barely manage to eat was the egg porridge that Liu always made for him whenever Yeehyeon wasn't feeling well.</p>
 
-<p>Because of that, Liu had tried various things to enrich the nutrition even a little. He tried finely slicing the top-grade black truffles or abalone that Yeehyeon's parents had sent from Hong Kong, or melting cheese into it.</p>
+<p>Because of that, Liu had tried various things to enrich the nutrition even a little. He tried finely slicing the top-grade black truffles or abalone that Liu's parents had sent from Hong Kong, or melting cheese into it.</p>
 
 <p>Every time, Yeehyeon would rush to the bathroom as soon as he put a single spoonful in his mouth. The baby would only permit the standard, basic egg porridge.</p>
 
-<p>"Our Didi is very particular about her tastes, isn't she? I only added a tiny bit — how did she notice? Huh?"</p>
+<p>"Our Didi is very particular about their tastes, aren't they? I only added a tiny bit — how did they notice? Huh?"</p>
 
 <p>Liu would sometimes say that while stroking Yeehyeon's still-flat stomach.</p>
 
 <p>The severe morning sickness vanished as if by magic once he entered the fourth month of pregnancy. Thanks to that, this was the first dinner gathering with friends they'd had in a long time.</p>
 
-<p>Yuni and Michelle, Leo and Leo's parents, Morae, and Yeehan had all come to Ubud, leaving Parang with the babysitter.</p>
+<p>Yuni and Michelle, Leo and Leo's parents, Lim Morae, and Seo Yeehan had all come to Ubud, leaving Parang with the babysitter.</p>
 
-<p>"I honestly thought Yeehyeon's morning sickness would never go away. It was so painful to watch."</p>
+<p>"I honestly thought Yeehyeonie's morning sickness would never go away. It was so painful to watch."</p>
 
 <p>Yuni, who watched Yeehyeon up close every day while working at the gallery, looked at him with pitying eyes — a gaze brimming with affection.</p>
 
@@ -3512,23 +3512,23 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You must have been happy, hyung."</p>
 
-<p>Liu nodded toward Yeehan.</p>
+<p>Liu nodded toward Seo Yeehan.</p>
 
 <p>"I thought I was going to cry."</p>
 
 <p>Baek Yuni finished eating last, wiping her hands on a napkin, and shrugged her shoulders.</p>
 
-<p>"For the Director, there must be some kind of mystery of the human body that makes him feel full just by watching Yeehyeon put something in his mouth."</p>
+<p>"For the Director, there must be some kind of mystery of the human body that makes him feel full just by watching Yeehyeonie put something in his mouth."</p>
 
 <p>Everyone laughed at her words, but at the same time, everyone agreed.</p>
 
-<p>"It's good that Yeehyeon's morning sickness has improved, and it's good to see his face like this."</p>
+<p>"It's good that Yeehyeonie's morning sickness has improved, and it's good to see his face like this."</p>
 
-<p>"Tell me about it. Even though we live only five minutes away, this is the first time I've seen Yeehyeon since the New Year."</p>
+<p>"Tell me about it. Even though we live only five minutes away, this is the first time I've seen Yeehyeonie since the New Year."</p>
 
 <p>Leo's parents, who had grown close by running a nearby restaurant, were also happy that Yeehyeon was free from morning sickness.</p>
 
-<p>Morae smiled at Yeehyeon and brought up something as if she had just remembered.</p>
+<p>Lim Morae smiled at Yeehyeon and brought up something as if she had just remembered.</p>
 
 <p>"Oh, by the way, I noticed your stomach is starting to show a little bit now?"</p>
 
@@ -3542,7 +3542,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The affectionate teasing from his friends rained down on Liu.</p>
 
-<p>Yeehan narrowed his eyes, gazing into the air as he tried to recall something, then tilted his head.</p>
+<p>Seo Yeehan narrowed his eyes, gazing into the air as he tried to recall something, then tilted his head.</p>
 
 <p>"Yeehyeon is only twenty-six, and we haven't even been married six months. Who was it that so firmly said it was too soon to have a baby… who was that again?"</p>
 
@@ -3568,11 +3568,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It happened because Liu overreacted when he found Yeehyeon helping move artwork in the gallery ahead of his solo exhibition.</p>
 
-<p>"That was the first time I'd ever seen the Director act so frighteningly. Yeehyeon isn't a gallery employee; he's an affiliated artist. Why would you make him do that kind of work?"</p>
+<p>"That was the first time I'd ever seen the Director act so frighteningly. Yeehyeonie isn't a gallery employee; he's an affiliated artist. Why would you make him do that kind of work?"</p>
 
 <p>Yuni added, setting down her glass after finishing the last bit of wine.</p>
 
-<p>"It's a good thing we knew Yeehyeon was pregnant; otherwise I really might have quit right then and there."</p>
+<p>"It's a good thing we knew Yeehyeonie was pregnant; otherwise I really might have quit right then and there."</p>
 
 <p>Even without having seen the situation, his friends knew exactly what had happened and chimed in about Liu's overprotectiveness.</p>
 
@@ -3584,7 +3584,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon, the host, and Liu exchanged a meaningful glance. It was time to bring out dessert.</p>
 
-<p>As Yeehyeon stood up first, followed immediately by Liu, Yeehan pointed at Liu as if he had been waiting for this moment.</p>
+<p>As Yeehyeon stood up first, followed immediately by Liu, Seo Yeehan pointed at Liu as if he had been waiting for this moment.</p>
 
 <p>"Look at that, look! See how he scurries right after Yeehyeon as soon as he gets up!"</p>
 
@@ -3592,7 +3592,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm just going to get the dessert. The carrot cake that your wife loves."</p>
 
-<p>"Does only Morae like carrot cake? Everyone here knows that Yeehyeon will wake up even from a dead sleep for Omia's carrot cake."</p>
+<p>"Does only Morae like carrot cake? Everyone here knows that Yeehyeonie will wake up even from a dead sleep for Omia's carrot cake."</p>
 
 <p>That was true. Liu feigned ignorance, shrugged his shoulders, and hurried into the kitchen after Yeehyeon.</p>
 
@@ -3638,11 +3638,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As soon as Leo shouted excitedly, Liu immediately gave advice to the boy's father.</p>
 
-<p>"Be careful, Leo, because you have to pierce it with a pin."</p>
+<p>"You have to pop it with a pin, so make sure Leo's careful."</p>
 
 <p>Led by Leo, the other guests also opened their boxes.</p>
 
-<p>A small balloon inside the paper box and a small pin attached to the box to pop the balloon. Morae and Yeehan were the first to figure out its purpose. After all, they had also thrown a gender reveal party for Parang's surrogate mother.</p>
+<p>A small balloon inside the paper box and a small pin attached to the box to pop the balloon. Morae and Yeehan were the first to figure out its purpose. After all, they had held a gender reveal party themselves before Parang was born.</p>
 
 <p>"You said you weren't doing a separate gender reveal — when did you prepare something like this?"</p>
 
@@ -3666,7 +3666,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Leo's father, who had the boy sitting on his lap, also explained it to Leo, who was showing interest in the balloon.</p>
 
-<p>"Leo, it's about Kun and Yeehyeon's baby. If it's a little sister, purple paper will come out of the balloon, and if it's a little brother, yellow paper will come out."</p>
+<p>"Leo-ya, it's about Kun and Yeehyeon's baby. If it's a little sister, purple paper will come out of the balloon, and if it's a little brother, yellow paper will come out."</p>
 
 <p>Liu, leaning over while gripping the edge of the dining table with both hands, made eye contact with Leo and asked,</p>
 
@@ -3682,7 +3682,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Hearing Leo's answer, Liu and Yeehyeon secretly exchanged glances and smiles that only they could understand.</p>
 
-<p>"Leo, when I say one, two, three, we all pop them together, okay?"</p>
+<p>"Leo-ya, when I say one, two, three, we all pop them together, okay?"</p>
 
 <p>One, two, three.</p>
 
@@ -3694,19 +3694,19 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>What scattered across the table and the floor when the balloons burst was purple confetti.</p>
 
-<p>"Yeehyeon, is it a girl?"</p>
+<p>"Yeehyeon-ah, is it a girl?"</p>
 
-<p>The first to break the silence was Morae's flushed voice. Yeehyeon nodded with a smile.</p>
+<p>The first to break the silence was Lim Morae's flushed voice. Yeehyeon nodded with a smile.</p>
 
 <p>"Yes, nuna. Our Didi is a girl."</p>
 
 <p>"How wonderful. What a beautiful baby she must be!"</p>
 
-<p>Morae rose from her seat and approached Yeehyeon. Not just her, but all the other guests followed suit and stood up. They congratulated and blessed the couple, exchanging hugs or kissing their cheeks.</p>
+<p>Lim Morae rose from her seat and approached Yeehyeon. Not just her, but all the other guests followed suit and stood up. They congratulated and blessed the couple, exchanging hugs or kissing their cheeks.</p>
 
 <p>"Daughter-obsessed Liu Weikun — that's easy to predict, isn't it?"</p>
 
-<p>When Yeehan jokingly nudged Liu's arm, the other guests chimed in with their own comments.</p>
+<p>When Seo Yeehan jokingly nudged Liu's arm, the other guests chimed in with their own comments.</p>
 
 <p>"Are you going to carry her around constantly, never letting her walk on her own two feet?"</p>
 
@@ -3722,13 +3722,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"We've only just had one bite of cake. Are you kicking us out?"</p>
 
-<p>Yeehan held up his fork, looking aggrieved. Yuni scooped a piece of cake onto a plate and took over what Yeehan had started saying.</p>
+<p>Seo Yeehan held up his fork, looking aggrieved. Baek Yuni scooped a piece of cake onto a plate and took over what Seo Yeehan had started saying.</p>
 
-<p>"They say that anything a husband does that disappoints you during pregnancy stays with you forever. But when I asked Yeehyeon, he said he didn't feel even a speck of disappointment."</p>
+<p>"They say that anything a husband does that disappoints you during pregnancy stays with you forever. But when I asked Yeehyeonie, he said he didn't feel even a speck of disappointment."</p>
 
 <p>"It makes sense he wouldn't. He's been so devoted."</p>
 
-<p>"But aren't <em>we</em> disappointed? He's been so cold to us ever since Yeehyeon got pregnant."</p>
+<p>"But aren't <em>we</em> disappointed? He's been so cold to us ever since Yeehyeonie got pregnant."</p>
 
 <p>Moonlight streamed in through the large window next to the dining table. The purple confetti scattered around the table twinkled as if coming to life in the moonlight.</p>
 </div>
@@ -3748,7 +3748,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'll just bring the plates to the kitchen and come in. Seo Yeehyeon should lie down quickly."</p>
 
-<p>Even though the cleaning lady would handle the dishes and tidying up the next day, it was Liu's habit to at least move the plates himself.</p>
+<p>Even though the housekeeper would handle the dishes and tidying up the next day, it was Liu's habit to at least move the plates himself.</p>
 
 <p>"I'll help you too."</p>
 
@@ -3788,7 +3788,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>However, he was certain that he would bet everything — his entire body, heart, and life — on loving Yeehyeon. Just as he had once promised, he would protect Yeehyeon's choices and hopes with everything he had. And now, not just for Yeehyeon, but for Yeehyeon and the baby. For this miraculous being that Yeehyeon was nurturing within his own body through sacrifice and endurance.</p>
 
-<p>Yeehan had been right when he said that having a baby didn't mean the honeymoon was over.</p>
+<p>Seo Yeehan had been right when he said that having a baby didn't mean the honeymoon was over.</p>
 
 <p>Because life with Yeehyeon would be a honeymoon every day.</p>
 

@@ -32,7 +32,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The couple hadn't wanted this wedding to become a social event. They wanted to be surrounded only by people who could genuinely celebrate them and truly cherish them. Once they decided that, finalizing the guest list was simple.</p>
 
-<p>Yeehyeon's father, uncle, and aunt, along with Liu's parents, were the first to be invited. Liu's closest circle included Marcus and Ellen, who were like family, their son Jonas — who had grown up like a brother to Liu in his younger years — and Jonas's fiancée. From among the colleagues at 'The Hands' who had shared everything with Yeehyeon, the closest were Ben and Jun. Baek Yuni and Michelle were invited as well. Lim Morae and Seo Yeehan, who lived in Bali, were there too. And of course Manager Han, Choi Inwu, Shushu, and Kwon Juhan.</p>
+<p>Yeehyeon's father, uncle, and aunt, along with Liu's parents, were the first to be invited. Liu's closest circle included Marcus and Ellen, who were like family, their son Jonas — who had grown up like a brother to Liu in his younger years — and Jonas's fiancée. From among the colleagues at 'The Hands' who had shared everything with Yeehyeon, the closest were Ben and Jun. Baek Yuni and Michelle were invited as well. The married couple Lim Morae and Seo Yeehan, who lived in Bali, were there too. And of course Manager Han, Choi Inwu, Shushu, and Kwon Juhan.</p>
 
 <p>Most guests had traveled specifically to Seoul for this wedding — Hong Kong, Boston, Paris, Bali. Fewer than twenty people, living in different cities, and Liu and Yeehyeon had arranged both plane tickets and accommodations for them.</p>
 
@@ -50,11 +50,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>'Such an incredible family — it would knock your jaw out. Everyone in the neighborhood found out before we did and made a fuss....'</em></p>
 
-<p><em>'I suppose I can wear the clothes Yeehyeon bought for me... but how am I supposed to act around people like that? I worry we'll make you fall out of favor with your in-laws.'</em></p>
+<p><em>'I suppose I can wear the clothes you bought for me, Yeehyeonie... but how am I supposed to act around people like that? I worry we'll make you fall out of favor with your in-laws.'</em></p>
 
 <p>Yeehyeon had tried to calm them patiently.</p>
 
-<p>"They're very polite people too. You just need to be yourselves around them."</p>
+<p>"Uncle, Aunt, you're very polite people too. You just need to be yourselves around them."</p>
 
 <p>"I wonder if people like us — who didn't have much of an education — will even be able to hold a conversation with them..."</p>
 
@@ -74,15 +74,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He had brought up the exact same topic with Yeehyeon during last night's rehearsal.</p>
 
-<p>"Yeehyeon, have you ever eaten fish as sashimi right after catching it on a boat?"</p>
+<p>"Yeehyeon-ah, have you ever eaten fish as sashimi right after catching it on a boat?"</p>
 
 <p>"Yes, once or twice."</p>
 
-<p>"You went with your uncle?"</p>
+<p>"You went with Keun-sadon?"</p>
 
 <p>"That's right."</p>
 
-<p>William called Yeehyeon's uncle <em>Geun-sadon</em> — "Great In-Law" — a title he had proposed at their first family meeting, since the uncle was Yeehyeon's family elder. His uncle and his wife had readily agreed.</p>
+<p>William called Yeehyeon's uncle <em>Keun-sadon</em>. At their first family meeting, he'd suggested adding <em>keun</em> from <em>keunabeoji</em>, Yeehyeon's term for his uncle, to <em>sadon</em>, the term for a member of the family joined to theirs through marriage. Yeehyeon's uncle and aunt had readily agreed.</p>
 
 <p>"When we go to the East Sea this time, Geun-sadon has promised to take us out on his boat. He says flounder is in season. Ah, what was the Korean word for flounder again? Something like <em>doraji</em>... Do... Do..."</p>
 
@@ -90,23 +90,23 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Right, <em>dodari</em>! It's still hard for me to remember the names of fish I don't eat often, in Korean."</p>
 
-<p>William said this with a boyish flush. In moments like that, he faintly resembled Liu.</p>
+<p>Will said this with a boyish flush. In moments like that, he faintly resembled Liu.</p>
 
-<p>"Compared to my English, your Korean is already excellent, sir. I still get nervous whenever I have to speak in English."</p>
+<p>"Compared to my English, your Korean is already excellent, Father. I still get nervous whenever I have to speak in English."</p>
 
-<p>At Yeehyeon's words, William looked as though he had heard something completely absurd. He even set down his glass and replied with full sincerity.</p>
+<p>At Yeehyeon's words, Will looked as though he had heard something completely absurd. He even set down his glass and replied with full sincerity.</p>
 
-<p>"What are you talking about? You speak English and French both. That's truly remarkable. I've tried learning French several times myself, and I still can't manage more than a simple greeting. French pronunciation is especially tricky, you know."</p>
+<p>"What are you talking about? Yeehyeonie, you speak English and French both. That's truly remarkable. I've tried learning French several times myself, and I still can't manage more than a simple greeting. French pronunciation is especially tricky, you know."</p>
 
 <p>William finished in the tone of a suffering student, then looked at Yeehyeon the next moment and smiled warmly.</p>
 
-<p>"But Yeehyeon's French sounds like listening to Alfred de Vigny's poetry."</p>
+<p>"But Yeehyeonie's French sounds like listening to Alfred de Vigny's poetry."</p>
 
 <p>It was a compliment that left Yeehyeon entirely at a loss for words.</p>
 
 <p>William was an energetic, optimistic person who expressed his emotions freely, and he adored Yeehyeon. Sometimes Liu even had to step in and pull his father away, telling him to stop teasing Yeehyeon so much.</p>
 
-<p>But Yeehyeon didn't dislike William's warmth and cheerfulness. He was especially grateful for how kindly and attentively both William and his wife treated him — a debt he felt he could never fully repay.</p>
+<p>But Yeehyeon didn't dislike William's warmth and cheerfulness. He was especially grateful for how kindly and attentively William treated his uncle and aunt — a debt he felt he could never fully repay.</p>
 
 <p>Yeehyeon's uncle and aunt. Liu's father and mother.</p>
 
@@ -118,7 +118,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why are Mom and Dad so excited? Have they been like this since last night?"</p>
 
-<p>Yeehan appeared at Yeehyeon's side, chuckling. He looked quite pleased himself.</p>
+<p>Seo Yeehan appeared at Yeehyeon's side, chuckling. He looked quite pleased himself.</p>
 
 <p>"Are they that happy that Seo Yeehyeon's getting married? They're glowing. Well, I suppose it would move anyone to see that little kid who used to scribble all over the cement yard with crayons finally grow up and get married."</p>
 
@@ -134,25 +134,25 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I remember. We were older then."</p>
 
-<p>It had happened after Yeehyeon started living at his uncle's house in the East Sea. He and Yeehan, who rarely fought even as children, had raised their voices over something trivial. When the argument escalated, the aunt grabbed a broom and went after the both of them.</p>
+<p>It had happened after Yeehyeon started living at his uncle's house in the East Sea. He and Seo Yeehan, who rarely fought even as children, had raised their voices over something trivial. When the argument escalated, the aunt grabbed a broom and went after the both of them.</p>
 
-<p>She hadn't treated Yeehyeon with any special consideration. He was hit on the thigh and backside just the same as Yeehan. And Yeehyeon, who rarely showed emotion, cried so hard the house seemed to shake. Not because he felt wronged. It was quite the opposite.</p>
+<p>She hadn't treated Yeehyeon with any special consideration. He was hit on the thigh and backside just the same as Seo Yeehan. And Yeehyeon, who rarely showed emotion, cried so hard the house seemed to shake. Not because he felt wronged. It was quite the opposite.</p>
 
 <p>He cried because he was relieved. Reassured by the simple fact that there was still someone in the world who cared about him, corrected him when necessary, and looked after him with affection.</p>
 
-<p>"Don't tell Liu about the fight, okay?"</p>
+<p>"Don't tell Liu hyung about the fight, okay?"</p>
 
 <p>"Why?"</p>
 
-<p>"If he finds out you got smacked around back then, I think he'll try to get revenge."</p>
+<p>"If he finds out you got smacked around back then, I think hyung will try to get revenge."</p>
 
 <p>Yeehyeon burst out laughing at the sheer absurdity of it.</p>
 
 <p>"What are you talking about? That was ten years ago."</p>
 
-<p>But Yeehan just clicked his tongue.</p>
+<p>But Seo Yeehan just clicked his tongue.</p>
 
-<p>"You still don't know that man at all."</p>
+<p>"You still don't know hyung at all."</p>
 
 <p>"Don't know him? I'm marrying him today."</p>
 
@@ -162,11 +162,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I mean it's a good thing you're marrying someone like that, you idiot."</p>
 
-<p>Yeehan raised his hand to mess up Yeehyeon's hair but stopped himself. He carefully avoided the perfectly styled hair and instead patted the shoulder of his cousin's tuxedo, then threw an arm over it.</p>
+<p>Seo Yeehan raised his hand to ruffle Yeehyeon's hair but stopped himself. Carefully avoiding the perfectly styled hair, he patted his cousin's tuxedo-clad shoulder instead, then slipped an arm around him.</p>
 
 <p>The two cousins stood shoulder to shoulder, looking toward where Liu's parents and Yeehan's parents were seated.</p>
 
-<p>"My father isn't usually this talkative. He must have really hit it off with Liu's parents."</p>
+<p>"My father isn't usually this talkative. He must have really hit it off with Liu hyung's parents."</p>
 
 <p>"They've traveled together and everything."</p>
 
@@ -176,15 +176,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Well, 'better' is relative. It just means things aren't awkward anymore. For my father-in-law, that's actually a significant change."</p>
 
-<p>Morae's father, who had fiercely opposed the relationship between Morae and Yeehan, had finally relented a few years ago. Thanks to that, the two no longer had to live in hiding. Now they came back to Korea about once a year to see family.</p>
+<p>Morae's father, who had fiercely opposed the relationship between Lim Morae and Seo Yeehan, had finally relented a few years ago. Thanks to that, the two no longer had to live in hiding. Now they came back to Korea about once a year to see family.</p>
 
-<p>What if Morae's father had never opposed them? Yeehyeon suddenly wondered.</p>
+<p>What if Lim Morae's father had never opposed them? Yeehyeon suddenly wondered.</p>
 
-<p>If that were the case, she and Yeehan wouldn't have needed to flee to Seoul on that rainy night.</p>
+<p>If that were the case, Lim Morae and Seo Yeehan wouldn't have needed to flee to Seoul on that rainy night.</p>
 
 <p>And if they had fled, what if they hadn't taken Yeehyeon with them?</p>
 
-<p>What if he hadn't crossed paths with Manager Han during that part-time job at the moving company?</p>
+<p>What if he hadn't met Manager Han again during that part-time job at the moving company?</p>
 
 <p>If even one of those countless connecting threads had snapped, he might never have met Liu. The thought sent a chill through him.</p>
 

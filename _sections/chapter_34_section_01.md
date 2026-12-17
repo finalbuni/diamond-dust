@@ -14,7 +14,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun, Kun! Let's do spelling practice!"</p>
 
-<p>The child ran to Liu, who was grabbing a slice of cake and some milk from the kitchen. Hugging his leg, the boy held a thin notebook in one hand.</p>
+<p>The child ran to Liu, who was grabbing a slice of cake and some milk from the kitchen. Hugging Kun's leg, the boy held a thin notebook in one hand.</p>
 
 <p>"Spelling practice? Sure. Come sit at the table."</p>
 
@@ -54,13 +54,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was then that he heard a small voice begin to whimper and cry.</p>
 
-<p>"Parang woke up!"</p>
+<p>"Parang must have woken up!"</p>
 
 <p>Leo was the first to shout it. Without needing to decide who would go first, both of them got up from their seats.</p>
 
 <p>In the middle of the living room, on the mat and cushions, a small baby lay on his stomach, crying while flailing his arms and legs.</p>
 
-<p>"Parang, did our Parang sleep well?"</p>
+<p>"Parang-ah, did our Parang sleep well?"</p>
 
 <p>Upon hearing Liu's voice, the baby's crying quieted. Liu lowered himself and revealed his face to the baby. Dark, wet eyes blinked as the baby examined him.</p>
 
@@ -72,7 +72,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The baby knew how to roll over but couldn't yet crawl. The sight of him lying on his stomach and waving his limbs around looked to Leo like he was trying to swim.</p>
 
-<p>"No — he wants to crawl forward. He'll be scooting around everywhere soon. Right, Parang?"</p>
+<p>"No — he wants to crawl forward. He'll be scooting around everywhere soon. Right, Parang-ah?"</p>
 
 <p>As the baby's cries grew louder, Liu picked up the small body. Leo spoke in a worried voice.</p>
 
@@ -82,7 +82,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu soothed the baby with practiced ease. Usually the crying would have stopped right away, but this time the fussing didn't subside even with gentle rocking.</p>
 
-<p>"Parang, what's upsetting you after waking up? Huh?"</p>
+<p>"Parang-ssi, what's upsetting you after waking up? Huh?"</p>
 
 <p>While rocking the baby and nuzzling his nose against the fragrant little head, Liu checked the diaper. The yellow star on the outside had turned blue — the baby had peed.</p>
 
@@ -150,7 +150,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Absolutely! When we play together, I'll tell him all about the fun places and the dangerous places he shouldn't go!"</p>
 
-<p>"That's really dependable. Parang is lucky to have a hyung like you."</p>
+<p>"That's really dependable. Parang is lucky to have a hyung like Leo."</p>
 
 <p>"Yep, I'm the hyung, so I have to protect Parang."</p>
 
@@ -248,4 +248,4 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Leo was the first to react happily to the visitor. Liu checked his wristwatch and lifted Parang high.</p>
 
-<p>"Parang, looks like Daddy's here."</p>
+<p>"Parang-ah, looks like Daddy's here."</p>

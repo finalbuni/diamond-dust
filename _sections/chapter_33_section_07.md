@@ -40,7 +40,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Javier's voice called down from the railing above.</p>
 
-<p>Liu had asked him for ten minutes alone with Yeehyeon. Since all the preparations were complete, Javier ushered the waiting staff away and left them to it.</p>
+<p>Liu had asked him for ten minutes alone with Yeehyeon. Since all the preparations were complete, Javi ushered the waiting staff away and left them to it.</p>
 
 <p>Silence settled around them. It felt as if they were the only two people left inside this grand, still space.</p>
 
@@ -178,7 +178,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Tears slipped from beneath Yeehyeon's closed eyelids. It was only a soft kiss, barely more than lips touching and then parting — yet Liu's lips were trembling. He drew Yeehyeon carefully into his arms. Their cheeks and ears pressed together. If it wrinkled the tuxedo, if Javier nagged him later — he didn't care in the slightest.</p>
 
-<p>"Yeehyeon — it's okay even if he can't come."</p>
+<p>"Yeehyeon-ah — it's okay even if he can't come."</p>
 
 <p>Yeehyeon's hands, wrapped around Liu's waist and clutching the back of his jacket, gave a small flinch.</p>
 
@@ -192,23 +192,23 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Only Liu understood what was moving through him.</p>
 
-<p>Yeehyeon didn't ask how he knew. It would have been a foolish question. He simply nodded, swallowed his tears, and tightened his arms. It was then that Yeehan appeared.</p>
+<p>Yeehyeon didn't ask how he knew. It would have been a foolish question. He simply nodded, swallowed his tears, and tightened his arms. It was then that Seo Yeehan appeared.</p>
 
-<p>"Yeehyeon! Seo Yeehyeon! Where is Seo Yeehyeon?"</p>
+<p>"Yeehyeon-ah! Seo Yeehyeon! Where is Seo Yeehyeon?"</p>
 
-<p>The heavy main door burst open, and Yeehan's urgent voice rang out from below. Yeehyeon pulled back from Liu's arms and called down toward the first floor.</p>
+<p>The heavy main door burst open, and Seo Yeehan's urgent voice rang out from below. Yeehyeon pulled back from Liu's arms and called down toward the first floor.</p>
 
 <p>"Yeah, I'm here, hyung."</p>
 
 <p>As he did, Liu quietly wiped the traces of tears from Yeehyeon's face.</p>
 
-<p>"Hey, get down here! Your father is here!"</p>
+<p>"Hey, get down here! Uncle is here!"</p>
 
 <p>Liu and Yeehyeon looked at each other.</p>
 
-<p>Yeehan's uncle was Yeehyeon's father.</p>
+<p>Seo Yeehan's uncle was Yeehyeon's father.</p>
 
-<p>Without a word between them, they ran down the stairs together. Yeehyeon was faster. He burst out through the front door Yeehan held open. The unfiltered April sunlight made him squint for a moment.</p>
+<p>Without a word between them, they ran down the stairs together. Yeehyeon was faster. He burst out through the front door Seo Yeehan held open. The unfiltered April sunlight made him squint for a moment.</p>
 
 <p>The guests who had been in the garden were all gathered at the entrance of 'Phantom.' The uncle and aunt were surrounding someone. Yeehyeon, who had paused just inside the main gate, took a step forward without thinking.</p>
 
@@ -222,7 +222,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Father!"</p>
 
-<p>He ran straight to him without a moment's hesitation.</p>
+<p>He ran straight to his father without a moment's hesitation and threw himself into his arms.</p>
 
 <p>He couldn't even guess how many years it had been since he had last been held by his father. And yet he was surprised by himself — that there had been no hesitation at all.</p>
 

@@ -72,7 +72,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Among the shared accommodations they'd stayed in over forty days, some were managed by professional companies and others had no-contact systems where they never saw the host at all. But every host they did meet in person had been kind. With a few of them, they'd connected well enough to go out for meals together or exchange email addresses.</p>
 
-<p>"Yeehyeon, once you're done with those messages, could you wash the vegetables?"</p>
+<p>"Yeehyeon-ah, once you're done with those messages, could you wash the vegetables?"</p>
 
 <p>"Yes, got it."</p>
 
@@ -104,7 +104,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>In the awkward silence, Liu opened the wine and Yeehyeon put water on to boil the gnocchi dough. Liu, stealing glances at Yeehyeon from the corner of his eye, approached the induction cooktop where he was standing as if unconcerned. Then, as he put the corkscrew away in a drawer, he tossed out the words casually.</p>
 
-<p>"I was just taking my medicine, Yeehyeon."</p>
+<p>"I was just taking my medicine, Yeehyeon-ah."</p>
 
 <p>"...I know."</p>
 
@@ -138,11 +138,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The struggling to get free from his arms gradually stilled. Liu gazed down at Yeehyeon's flushed cheeks and earlobes with quiet contentment. But Yeehyeon, biting his lower lip, murmured in a small, slightly aggrieved voice.</p>
 
-<p>"Awi too..."</p>
+<p>"Liu too..."</p>
 
 <p>"Hmm?"</p>
 
-<p>"Awi is embarrassed right now too."</p>
+<p>"Liu is embarrassed right now too."</p>
 
 <p>"I am."</p>
 
@@ -164,7 +164,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon's lips twitched at the confession. He seemed to be holding back a smile, worried that Liu might be upset if he let it show. From behind, Yeehyeon wrapped his arms around Liu's waist and pulled him into a hug. The situation had reversed from just moments ago.</p>
 
-<p>"That doesn't make Awi seem any less."</p>
+<p>"That doesn't make Kun seem any less."</p>
 
 <p>"You don't think I'm just a guy who only thinks about sex?"</p>
 
@@ -172,7 +172,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"..."</p>
 
-<p>"If you looked like you didn't want to be with me at all... I think I'd hate that even more."</p>
+<p>"If you looked like you were fine without having sex with me... I think I'd hate that even more."</p>
 
 <p>"Ah..."</p>
 

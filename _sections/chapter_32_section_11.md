@@ -156,7 +156,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why run away? No one is chasing us."</p>
 
-<p>Liu chuckled softly against his shoulder.</p>
+<p>Yeehyeon chuckled softly in his arms.</p>
 
 <p>"Just because. I don't want to send you back to Paris."</p>
 

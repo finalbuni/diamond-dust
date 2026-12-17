@@ -12,11 +12,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 ---
 <p>Eumhwa.</p>
 
-<p>The fully developed opening of a mature male Omega.</p>
+<p>The anal opening of a fully manifested male Omega, now mature enough to serve as a sexual organ as well. Known as herma in English, or gunggari in vulgar slang.</p>
 
-<p>The entrance to the eumhwa develops dense peripheral nerves, heightening sensitivity, while the inner walls become soft and highly elastic. In its most receptive state, this area is referred to as the <em>gunggari</em>.</p>
+<p>Nerve endings had developed around its entrance, heightening sexual sensation, while the flesh lining the inner walls had grown fuller and more elastic.</p>
 
-<p>Yeehyeon's lower body was now a complete eumhwa. Moreover, because he was in heat, the <em>gunggari</em> — the sensitive region between his testicles and the entrance — was swollen tight, and the flesh around the opening was soft and cushiony — a sign that his body was ready to bear children.</p>
+<p>Yeehyeon's opening had now fully matured into an eumhwa. With his body in heat, the flesh between his balls and his opening was swollen and raised, and the flesh surrounding the opening was soft and cushiony. It was a sign that his body was ready to conceive.</p>
 
 <p>Rather than brutally thrusting in, submitting to the rut, Liu took his time rubbing around Yeehyeon's eumhwa.</p>
 
@@ -28,7 +28,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hngh!... yes. Ah — haa... ngh... Stop. Please, that..."</p>
 
-<p>Yeehyeon raised his right arm to cover his face. The sensation was driving him out of his mind — Liu's cock sliding up and down against his eumhwa, now swollen and intensely sensitive. The gray towel Liu had placed beneath him was turning dark with the ceaseless flow of slick from his body.</p>
+<p>Yeehyeon raised his right arm to cover his face. Liu's cock rubbing up and down over his eumhwa, which now served as a sexual organ too, was driving him out of his mind. The gray towel Liu had placed beneath him was turning dark with the ceaseless flow of slick from his body.</p>
 
 <p>"Please... Kun, stop! My stomach, my stomach hurts... it hurts..."</p>
 
@@ -42,11 +42,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But how much longer could he hold out?</p>
 
-<p><em>Put your Alpha in — no, ram it in! Shove your cock in and thrust violently.</em> That's what he felt like he was about to blurt out.</p>
+<p><em>Put it in. No, ram it in. My opening's a gunggari now. Shove your Alpha into it and thrust hard.</em> That's what he felt like he was about to blurt out.</p>
 
 <p>"Say it, Seo Yeehyeon. Nothing, what?"</p>
 
-<p>Liu looked down with a mischievous smile, sweat tracing down his temples.</p>
+<p>Liu looked wicked as he grinned and asked the question, sweat running down his temples.</p>
 
 <p>Yeehyeon, who had been looking up at him with resentment, suddenly looked drowsy and unfocused.</p>
 
@@ -66,9 +66,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why won't you say it? Still trying to fight it? Huh?"</p>
 
-<p>"...You want it too, Awi..."</p>
+<p>"...But you too, Awi..."</p>
 
-<p>"Want what?"</p>
+<p>"What about me?"</p>
 
 <p>"...You want me to let you in."</p>
 
@@ -120,7 +120,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Do what you want to do to me. You can. Please do it for me."</p>
 
-<p>Liu embraced and stroked Yeehyeon's back. His mate, whispering seductively while biting here and there, was so maddeningly adorable. And at the same time, he desperately wanted to make Yeehyeon his completely.</p>
+<p>Liu embraced and stroked Yeehyeon's back. His mate, whispering seductively while biting here and there, was so maddeningly adorable. And at the same time, he desperately wanted to get Yeehyeon pregnant.</p>
 
 <p>As he stroked Yeehyeon's hair that was brushing against his jaw, Liu kissed the tip of his nose. Then, keeping their noses touching, he shook his head slightly.</p>
 
@@ -136,7 +136,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon stroked Liu's cheek while subtly undulating his hips. He could almost feel a wave of heat rising from where they were pressed together.</p>
 
-<p>"Did you forget? Even when I was a Beta, I endured your knotting, Awi."</p>
+<p>"Did you forget? Even when I was a Beta, I endured Liu's knotting."</p>
 
 <p>Liu's cock was throbbing with such intensity it felt like it might burst.</p>
 
@@ -158,7 +158,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Finally possessing what he desired, Yeehyeon's eyelids drooped languidly. His thick eyelashes trembled slightly.</p>
 
-<p>"Because I have sex with my husband every night?"</p>
+<p>"Because you have sex with your husband every night?"</p>
 
 <p>Even as he tried to sound nonchalant, Liu's voice trembled with pleasure.</p>
 
@@ -194,7 +194,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How much more beautiful would you be if you were carrying my child?"</p>
 
-<p>"Hah… just give it to me… I-I can't — Awi!"</p>
+<p>"Hah… even though y-you won't do it for me!"</p>
 
 <p>Liu narrowed his brow. He doubted his ears.</p>
 
@@ -276,13 +276,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"K-Kun. Kun..."</p>
 
-<p>"Can I knot inside you? Hmm?"</p>
+<p>"Can I knot inside your gunggari? Hmm?"</p>
 
 <p>"Do it. Only for me. You can't do things like this with other Omegas, Kun."</p>
 
 <p>Yeehyeon's reason blurred along with the pulse of the knotting.</p>
 
-<p>Liu clutched Yeehyeon's neck, burying his lips against the other's as he spoke in a raspy voice.</p>
+<p>As Yeehyeon clung to his neck, Liu rubbed his lips hard against Yeehyeon's and spoke in a raspy voice.</p>
 
 <p>"In my eyes, everyone else is a Beta."</p>
 
@@ -354,7 +354,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You shouldn't take the pills."</p>
 
-<p>Even though he knew Liu had already taken an enormous amount of birth control pills, and that it was too late to prevent conception now, Yeehyeon said that as if he felt a sense of loss.</p>
+<p>Even though he knew Liu had already taken an enormous amount of birth control pills, and that skipping pills now could not result in a pregnancy, Yeehyeon said that as if he felt a sense of loss.</p>
 
 <p>Liu shook his head and flashed a grin at Yeehyeon.</p>
 

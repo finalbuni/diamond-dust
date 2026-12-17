@@ -22,7 +22,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>And yet Yeehyeon often let his guard down in front of Liu Weikun alone.</p>
 
-<p>Through this trip, Yeehyeon was slowly learning — through experience — that sometimes leaning on someone didn't mean burdening them.</p>
+<p>Through this trip, Yeehyeon was slowly learning — through experience — that sometimes leaning on Liu didn't mean burdening him.</p>
 
 <p>Each time that happened, Liu felt an overwhelming surge of affection accompanied by a slight ache in his chest. Yeehyeon was so lovely he didn't know what to do, wanting only to give him everything. He would often be overcome by a passion that made him feel capable of anything, if only it proved his love.</p>
 
@@ -44,9 +44,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That's what he said to Yeehyeon, but Liu was quite startled himself. It was no longer surprising to emit pheromones when he felt sexual desire for Yeehyeon. But the kisses and affection just now had been expressions of love, not sexual caresses. This was the first time he had unconsciously released pheromones while caught up in feelings of love. It was evidence that he was being more strongly affected by the Diamond Dust.</p>
 
-<p>Having spent over a month close to Yeehyeon, they had been exchanging pheromones every day — intense pheromone-driven sex at least four days a week. That must be why. Liu instinctively felt that his pheromones were beginning to bond with Yeehyeon.</p>
+<p>After spending over a month close to Yeehyeon, exchanging pheromones every day and having intense pheromone-driven sex at least four days a week, perhaps it was only natural. Liu instinctively sensed that his pheromones had begun preparing for a bond with Yeehyeon.</p>
 
-<p>He wanted to tell Yeehyeon that he felt their pheromones were starting to form a bond — but Liu smiled while hiding that excitement. He didn't want to burden Yeehyeon with it yet.</p>
+<p>He wanted to tell Yeehyeon that he felt his pheromones were starting to bond with Yeehyeon — but Liu smiled while hiding that excitement. He didn't want to burden Yeehyeon with it yet.</p>
 
 <p>He poured a cup of lukewarm bottled water from the counter, then took out two pale pink pills from a plastic bottle nearby.</p>
 
@@ -60,11 +60,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Both the Paris doctor and Marcus agreed that Yeehyeon did not yet need to take heat suppressants. But because Yeehyeon was not a typical Omega, Liu could not be fully reassured.</p>
 
-<p>In the end, Yeehyeon was taking the suppressants recommended by both specialists.</p>
+<p>In the end, Yeehyeon was taking the suppressants recommended by both professors.</p>
 
 <p>There were mainly two types of suppressants taken by regular Omegas who weren't Goldens: the relatively harsh Sharp, taken only during heat cycles, and Balance, taken daily like a nutritional supplement. Yeehyeon was currently taking the latter. The downside of Balance was that it had to be taken every day, but it was much gentler than Sharp and had almost no side effects.</p>
 
-<p>However, just as the suppressants Liu had once swallowed by the handful had proved useless against Yeehyeon's pheromones, Liu could still sense Yeehyeon's pheromones even while on suppressants. This was because it was the Diamond Dust pheromone — something that acted only on Ghosts and was unrelated to an Omega's pheromones. A pheromone that could only stimulate Liu Weikun, the Ghost, and that only Liu Weikun could savor.</p>
+<p>However, just as the suppressants Liu had once swallowed by the handful had proved useless against Yeehyeon's pheromones, Liu could still sense Yeehyeon's pheromones even while Yeehyeon was taking suppressants. This was because it was the Diamond Dust pheromone — something that acted only on Ghosts and was unrelated to an Omega's pheromones. A pheromone that could only stimulate Liu Weikun, the Ghost, and that only Liu Weikun could savor.</p>
 
 <p>Since the Diamond Dust pheromone could only be detected by Liu Weikun anyway, that was fine. The purpose of the suppressants was to protect Yeehyeon's Omega pheromones from the pheromones of other Alphas. Liu wanted to prepare for every possibility, however remote.</p>
 
@@ -82,7 +82,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon came closer and rested his chin on Liu's shoulder as Liu set the glass in the sink.</p>
 
-<p>"You're still apologizing for that... aren't you?"</p>
+<p>"You're not still feeling sorry about that... are you?"</p>
 
 <p>"Me? No."</p>
 

@@ -16,7 +16,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The world was bright, clear, and ordinary.</p>
 
-<p>A gentle ripple stirred the surface of the swimming pool, and the leaves of the frangipani tree Liu meticulously cared for rustled as they brushed against each other. Cars and motorbikes passed sporadically along the road in front of the gallery, and a group of children chatted merrily in Balinese not far away.</p>
+<p>A gentle ripple stirred the surface of the swimming pool, and the leaves of the frangipani tree Yeehyeon meticulously cared for rustled as they brushed against each other. Cars and motorbikes passed sporadically along the road in front of the gallery, and a group of children chatted merrily in Balinese not far away.</p>
 
 <p>Even when he had experienced things for the first time, he had remained composed — but now, after going through his first rut with Yeehyeon, the world looked different.</p>
 
@@ -52,7 +52,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As soon as Yuni spotted Liu entering the room, she put down the bagel sandwich she was eating onto her plate. Then she jumped up from her seat and approached him quickly.</p>
 
-<p>"Where's Yeehyeon? How is he?"</p>
+<p>"Where's Yeehyeonie? How is he?"</p>
 
 <p>"He's still not doing well."</p>
 
@@ -64,7 +64,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Nothing? Your lips are completely smashed up! Did you get into a fight with someone? Michelle, look at this!"</p>
 
-<p>"It's fine. Keep eating, Michelle. She just gets startled easily when she sees someone hurt."</p>
+<p>"It's fine. Keep eating, Michelle. She gets upset when she sees me hurt."</p>
 
 <p>Liu spoke to Michelle in Korean. Her Korean skills had improved remarkably, making this level of communication entirely possible.</p>
 
@@ -76,7 +76,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Fight whom? Am I the type of person who resorts to fists?"</p>
 
-<p>"If someone bothers Yeehyeon, you'd absolutely do that and more."</p>
+<p>"If someone bothers Yeehyeonie, you'd absolutely do that and more."</p>
 
 <p>"......"</p>
 
@@ -94,7 +94,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I bit them."</p>
 
-<p>"Yeehyeon did that?"</p>
+<p>"Yeehyeonie did that?"</p>
 
 <p>Yuni immediately asked that back, as if it were far more natural that his partner Yeehyeon had bitten him, rather than Liu biting his own lip. Liu let out an involuntary, small laugh. It was an inference he rather liked.</p>
 
@@ -124,11 +124,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Understand what."</p>
 
-<p>"Why Yeehyeon is 'not feeling well' today."</p>
+<p>"Why Yeehyeonie is 'not feeling well' today."</p>
 
 <p>With a look that suggested she had worried for nothing, Yuni went back to the lunch table and sat on the sofa. By then, Liu had already finished half of his mango juice.</p>
 
-<p>"If Yeehyeon were sick enough to miss the atelier, the Director wouldn't be more unconcerned than I am. I'm usually not this kind of person, but I was a little slow to catch on."</p>
+<p>"If Yeehyeonie were sick enough to miss the atelier, the Director wouldn't be more unconcerned than I am. I'm usually not this kind of person, but I was a little slow to catch on."</p>
 
 <p>"Sometimes, it would be nice if you just let things slide."</p>
 
@@ -150,7 +150,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yuni, her expression tightly pinched, slammed the sandwich back onto the plate. Then, covering her ears with both hands, she shook her head vehemently.</p>
 
-<p>"Aargh! Don't say things like that! To me, Seo Yeehyeon is still just a baby bird. Don't defile him!"</p>
+<p>"Aargh! Don't say things like that! To me, Seo Yeehyeon is still just a little honeybee. Don't defile him!"</p>
 
 <p>Then, suddenly stopping her head-shaking, she looked up at Liu with a look of utter disbelief.</p>
 
@@ -178,7 +178,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>These caps were gifts for the friends who helped the gallery and the affiliated artists, and they were also made for promotional use at the Hong Kong Art Fair the following month.</p>
 
-<p>"They turned out better than I thought they would. Take them and show Yeehyeon. He'll be curious."</p>
+<p>"They turned out better than I thought they would. Take them and show Yeehyeonie. He'll be curious."</p>
 
 <p>"I will."</p>
 
@@ -194,7 +194,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The Director speaks as if to say, 'I'll thank you on my husband's behalf for taking care of him. We're one body.' It's kind of annoying when you talk like that, though."</p>
 
-<p>Reliable Michelle, who had completely teamed up with the perpetually sharp-tongued Yuni, was left to manage the gallery. Liu headed out of the lounge area.</p>
+<p>Liu left the gallery in the hands of both the perpetually sharp-tongued Baek Yuni and reliable Michelle, who had completely teamed up with her. Liu headed out of the lounge area.</p>
 
 <p>His steps toward home kept quickening. He was anxious that Yeehyeon might have developed some other symptom while alone. It seemed like the trauma belonged to Liu himself, not Yeehyeon.</p>
 
@@ -240,7 +240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You shouldn't treat your spouse like a baby."</p>
 
-<p>"It's not because you're delicate; it's because you're the person I love."</p>
+<p>"It's not because you're younger; it's because you're the person I love."</p>
 
 <p>"......"</p>
 
@@ -408,7 +408,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Now?"</p>
 
-<p>"Not now. Right after my heat."</p>
+<p>"Not now. I've only just come out of heat."</p>
 
 <p>Yeehyeon, who had only his face peeking out from under the blanket, closed his eyes.</p>
 

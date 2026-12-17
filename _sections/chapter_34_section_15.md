@@ -16,7 +16,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Ding, ding, ding.</p>
 
-<p>Liu's message was mixed in with a few customary greetings sent due to the change in country of residence, and messages from partners involved in this fair.</p>
+<p>Yeehyeon's message was mixed in with a few customary greetings sent due to the change in country of residence, and messages from partners involved in this fair.</p>
 
 <p>『 Did you have a good flight? Give me a quick call when you get off the plane and can talk privately. Nothing to worry about, so don't be alarmed :) 』</p>
 
@@ -30,7 +30,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why? Did you leave something on the plane?"</p>
 
-<p>"No, Yeehyeon asked me to call him."</p>
+<p>"No, Yeehyeonie asked me to call him."</p>
 
 <p>"Got it. I'll wait at baggage claim."</p>
 
@@ -46,7 +46,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah, I just got off the plane and paused on my way to immigration. Is something wrong?"</p>
 
-<p>[What about the others? Yuni or Michelle...?]</p>
+<p>[What about the others? Yuni nuna or Michelle...?]</p>
 
 <p>"I told them to go ahead. I'm alone."</p>
 
@@ -58,7 +58,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu barely registered the word "baby." He only sensed that Yeehyeon's voice was becoming muffled and his breathing ragged.</p>
 
-<p>"Yeehyeon, what's wrong? Are you crying? What happened?"</p>
+<p>"Yeehyeon-ah, what's wrong? Are you crying? What happened?"</p>
 
 <p>To better catch every sound of Yeehyeon's breathing, Liu blocked his other ear and pressed even closer to the window.</p>
 
@@ -66,7 +66,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeah."</p>
 
-<p>[We're... we're parents now.]</p>
+<p>[We're... we're fathers now.]</p>
 
 <p>"......"</p>
 
@@ -76,7 +76,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu had to wrestle with something inside himself just to properly grasp the meaning of what he had just heard. What Yeehyeon had said was a miracle profoundly difficult to accept.</p>
 
-<p>"Yeehyeon? Seo Yeehyeon?"</p>
+<p>"Yeehyeon-ah? Seo Yeehyeon?"</p>
 
 <p>He barely managed to move his lips to call out Yeehyeon's name.</p>
 
@@ -90,11 +90,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>While listening, Liu paced back and forth by the window, sometimes resting his hands on his hips or rubbing his face. He looked like a businessman dealing with an extremely troublesome work call.</p>
 
-<p>[Kun, this is really happening, right? I used five test kits. There's no way they could all be wrong, right? Our baby… our baby is really coming, isn't he?]</p>
+<p>[Kun, this is really happening, right? I used five test kits. There's no way they could all be wrong, right? Our baby… our baby really exists, doesn't it?]</p>
 
 <p>Yeehyeon, who had managed to maintain a fragile composure up to that point, looked to Liu for some kind of reassurance. Only then did Liu snap back to attention.</p>
 
-<p>"Yeehyeon."</p>
+<p>"Yeehyeon-ah."</p>
 
 <p>His tone was steady and firm, as if he were firmly gripping Yeehyeon's shoulders right in front of him and meeting his eyes.</p>
 
@@ -170,7 +170,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon was pregnant, or maybe he was pregnant. His brain hadn't even fully processed the reality yet, but his chest was swelling, laughter bubbled up uncontrollably, and he felt like leaping into the air.</p>
 
-<p>"Seo I-hyeoooon!"</p>
+<p>"Seo Yeehyeoooon!"</p>
 
 <p>Liu shouted Yeehyeon's name as if the whole world needed to hear it. This was the first time in his life that he had ever done anything like this, having been raised with manners and public decency ingrained in him.</p>
 
@@ -196,7 +196,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What are you talking about? Of course I'm happy. It's beyond the simple word 'happy.'"</p>
 
-<p>[It's proof that you actually wanted a baby.]</p>
+<p>[It's proof that Liu actually wanted a baby.]</p>
 
 <p>Only then did Liu realize what Yeehyeon was implying.</p>
 

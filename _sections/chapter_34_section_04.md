@@ -96,7 +96,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Last night, Liu had cooked, and Yeehyeon had been in charge of the dishes.</p>
 
-<p>Liu had approached Yeehyeon from behind as he was rinsing dishes before putting them in the dishwasher. He'd wrapped his arms around Yeehyeon's waist as he stood there wearing an apron. At first, he just held him like that. Yeehyeon tried to push him away, annoyed, but he knew Liu wasn't serious.</p>
+<p>Liu had approached Yeehyeon from behind as he was rinsing dishes before putting them in the dishwasher. He'd wrapped his arms around Yeehyeon's waist as he stood there wearing an apron. At first, he just held him like that. Yeehyeon tried to push him away, annoyed, but Liu knew Yeehyeon wasn't serious.</p>
 
 <p>When Liu rested his chin on Yeehyeon's shoulder and turned his head, there was a long, smooth nape of neck — and Liu lightly kissed that skin. The nape was also one of Yeehyeon's sensitive spots.</p>
 
@@ -146,7 +146,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Realizing he had completely lost control and bitten down too hard, Liu quickly released what was in his mouth.</p>
 
-<p>Pressed down by Liu's weight, Yeehyeon lay sprawled on the bed, gasping for breath. He was sure they had been sitting up just a moment ago. When had things gone this far?</p>
+<p>Pressed down by Liu's weight, Yeehyeon lay sprawled on the bed, gasping for breath. Liu was sure they had been sitting up just a moment ago. When had he pressed Yeehyeon back like this?</p>
 
 <p>Liu's breathing was also completely ragged. He shook his head, trying to regain his composure, and looked down at Yeehyeon lying beneath him.</p>
 
@@ -162,7 +162,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The areolae were swollen higher than usual, as if something were filling them from within, and the nipple at the center was hard and engorged. A slick sheen covered the entire nipple. He looked like an Omega early in pregnancy. It was because of the heat — the heat was altering his body to optimize it for reproduction.</p>
 
-<p>A rounded, bulging softness. It looked like it would instantly release if squeezed between two fingers. It was the kind no Alpha could resist. Yeehyeon's nipples, responding to the heat, were more voluptuous than ever.</p>
+<p>A rounded, bulging softness. It looked like it would instantly release if squeezed between two fingers. It was the kind no Alpha could resist. Yeehyeon's nipples, yearning for pregnancy, were more voluptuous than ever.</p>
 
 <p>Liu, positioned atop Yeehyeon with only his upper body raised, gasped for breath. His mind kept drifting away. His lower body, already hardened past firmness, kept thrusting against Yeehyeon's groin.</p>
 
@@ -182,7 +182,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Aah... yes. Haa... mm."</p>
 
-<p>Yeehyeon pulled Liu's head close and buried his face in the back of it. As he did so, Liu sucked on his nipple to his heart's content, pushing the T-shirt further up until it came off.</p>
+<p>Yeehyeon pulled Liu's head close and ran his fingers through the hair at the back of it. As he did so, Liu sucked on his nipple to his heart's content, pushing the T-shirt further up until it came off.</p>
 
 <p>Having shed their tops, the two embraced and lost themselves in each other. Yeehyeon's thigh rubbed against Liu's side, and Liu repeatedly pressed his arousal against Yeehyeon's crotch. Even so, neither dared to kiss the other on the lips.</p>
 
@@ -192,7 +192,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Me too."</p>
 
-<p>"I want him so much it scares me, and my body hurts."</p>
+<p>"I want you so much it scares me, and my body hurts."</p>
 
 <p>"Where does it hurt?"</p>
 
@@ -204,7 +204,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>An Alpha in rut experiences the same heat in his cock.</p>
 
-<p>Instinctively, one knows that the only way to be freed from that heat is to be inside the Omega, thrusting wildly. It's like a newborn chick instinctively seeking its mother's milk, even without anyone telling it to.</p>
+<p>Instinctively, one knows that the only way to be freed from that heat is to be inside the Omega, thrusting wildly. It's like a newborn animal instinctively seeking its mother's milk, even without anyone telling it to.</p>
 
 <p>Liu pulled Yeehyeon close, embracing him tightly with both arms. He buried his nose and mouth into the fragrant nape of Yeehyeon's neck and bare shoulders, inhaling his mate's pheromones — those powerful heat pheromones that strike the brain and paralyze it.</p>
 
@@ -246,7 +246,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Right here. This is where Awi made me an Omega."</p>
 
-<p><em>Uunh…</em></p>
+<p><em>Uungh…</em></p>
 
 <p>A pained groan escaped Liu's lips.</p>
 

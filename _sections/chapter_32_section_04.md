@@ -28,7 +28,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Fortunately, she readily accepted the kindness. Noticing a French accent in her English, Yeehyeon naturally switched to French.</p>
 
-<p>"Even in familiar places, I sometimes get mixed up myself."</p>
+<p>"I have trouble finding my way around unfamiliar places too."</p>
 
 <p>"You speak French?"</p>
 
@@ -68,7 +68,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Try hard to make him your husband. Don't let a good young man like that get away."</p>
 
-<p>Liu gave an awkward smile and glanced over at Yeehyeon. His face was red again as he scanned their own groceries at the register. He had clearly heard.</p>
+<p>Liu gave an awkward smile and glanced over at Yeehyeon. His face was red again as he scanned their own groceries at the register. Apparently, he had heard.</p>
 
 <p>"Yes, I'm already working hard to be liked."</p>
 
@@ -100,7 +100,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>As they parted ways with her and stepped out of the supermarket, the entrance was filling up with people arriving for their evening shopping.</p>
 
-<p>"Perfect timing. I'm starting to get hungry. Are you hungry too, Yeehyeon?"</p>
+<p>"Perfect timing. I'm starting to get hungry. Are you hungry too, Yeehyeonie?"</p>
 
 <p>"A little. But let me carry some of this too."</p>
 
@@ -122,7 +122,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Not a complaint, but..."</p>
 
-<p>"It's simple. I'm bigger, so I carry the bigger load. When Yeehyeon gets bigger than me, I'll ask Yeehyeon to carry the heavy one."</p>
+<p>"It's simple. I'm bigger, so I carry the bigger load. When Yeehyeonie gets bigger than me, I'll ask Yeehyeonie to carry the heavy one."</p>
 
 <p>Yeehyeon couldn't help but chuckle at the absurdity of it. Liu held out his empty right palm.</p>
 

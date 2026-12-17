@@ -22,7 +22,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It looks just like a restaurant."</p>
 
-<p>Yeehyeon looked at the screen with a satisfied expression, and Liu, standing right beside him, looked at Yeehyeon's profile. Sensing his gaze, Yeehyeon looked up at Liu. Their eyes met at such close range that Liu almost reflexively wanted to kiss him — but he decided that was affection even by his own generous standards. He settled for a brief smile and ruffled Yeehyeon's hair instead.</p>
+<p>Yeehyeon looked at the screen with a satisfied expression, and Liu, standing right beside him, looked at Yeehyeon's profile. Sensing his gaze, Yeehyeon looked up at Liu. Their eyes met at such close range that Liu almost reflexively wanted to kiss him — but even he felt he was expressing affection too often. He settled for a brief smile and ruffled Yeehyeon's hair instead.</p>
 
 <p>"Don't you think both our cooking skills have improved quite a bit on this trip?"</p>
 
@@ -46,7 +46,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh... it's not?"</p>
 
-<p>Seeing Liu's blank expression, Yeehyeon slowed to a stop, quietly revising the end of his sentence. Even as he poured wine into Liu's glass first, Liu's lips remained set in a firm line.</p>
+<p>Seeing Liu's sullen expression, Yeehyeon drew out his words, changing the end of his sentence. Even as Liu poured wine into Yeehyeon's glass first, his mouth remained tight.</p>
 
 <p>"That was a long time ago. Awi and Jun get along fine now."</p>
 
@@ -54,7 +54,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu opened his eyes wide and pointed at his own chest.</p>
 
-<p>"I just thought... whenever you meet up with The Hands members, you two talk quite well together..."</p>
+<p>"I just thought... whenever we get together with the people from The Hands, you two seem to have no trouble talking to each other..."</p>
 
 <p>"I'm much older, so it would look bad if I kept ignoring him. I'm just being sociable for the sake of your reputation."</p>
 
@@ -66,11 +66,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even though he's still hostile toward me, but calms right down the moment you say a word?"</p>
 
-<p>"That's just because he looks up to you like a hyung..."</p>
+<p>"That's just because he looks up to me like a hyung..."</p>
 
 <p>"......"</p>
 
-<p>This time, Yeehyeon's words trailed off and stopped abruptly. Liu had been uncertain whether Yeehyeon was joking or being serious, but watching his expression harden, he felt he knew the answer.</p>
+<p>This time, Yeehyeon's words trailed off and stopped abruptly. Yeehyeon had been uncertain whether Liu was joking or being serious, but watching his expression harden, he felt he knew the answer.</p>
 
 <p>Yeehyeon raised his own glass and smiled brightly.</p>
 
@@ -88,7 +88,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What do you mean?"</p>
 
-<p>"That smile of yours... What is it?"</p>
+<p>"Kun, that knowing smile of yours... What is it?"</p>
 
 <p>"I was just thinking that Seo Yeehyeon has truly become an adult."</p>
 
@@ -118,7 +118,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon grumbling was also a rare sight. Liu leaned his upper body far over the table, eyes gleaming.</p>
 
-<p>"Are you jealous? Jealous of my past?"</p>
+<p>"Are you jealous? Is Seo Yeehyeon jealous of my past too?"</p>
 
 <p>"......"</p>
 
@@ -170,7 +170,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu pulled Yeehyeon's hand slightly, squeezing his grip to ask for eye contact.</p>
 
-<p>"It was only you. The fact that I fell so hard I ran wild, and the fact that I learned what real love was by watching and waiting — it all came from you."</p>
+<p>"It's only ever been you. Falling so hard I lost control, learning what real love was by watching and waiting—it all came through you."</p>
 
 <p>"I know... I didn't say that because I doubted how much Kun loves me."</p>
 
@@ -240,7 +240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"We were talking about Schiele, and suddenly you switch topics?"</p>
 
-<p>"It must be frustrating, but you always wait so patiently for me to finish my thoughts. Watching you like that... made you look lovely."</p>
+<p>"It must be frustrating, but you always wait so patiently for me to finish my thoughts. Kun looked lovely, waiting like that."</p>
 
 <p>"That's because even the silence between your words is part of Seo Yeehyeon's language, to me."</p>
 
@@ -310,7 +310,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Across the table, Liu's gaze deepened and his expression grew serious.</p>
 
-<p><em>He should have cracked some easy joke to lighten the mood, or perhaps whispered something sweet until his ears tingled. That's what Liu expected of himself. Instead, he simply reached across the table and found the hand Yeehyeon had resting near his wine glass, taking it in his own. As if silently asking Yeehyeon to speak — and promising to listen to whatever he said.</em></p>
+<p><em>Yeehyeon had expected him to crack some easy joke to lighten the mood, or perhaps whisper something sweet until his ears tingled. Instead, he simply reached across the table and found the hand Yeehyeon had resting near his wine glass, taking it in his own. As if silently asking Yeehyeon to speak — and promising to listen to whatever he said.</em></p>
 
 <p>Yeehyeon squeezed his hand in return, acknowledging him.</p>
 
@@ -324,7 +324,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"And today... I wrote this on the postcard."</p>
 
-<p>Liu focused intently on Yeehyeon's voice, barely remembering to breathe.</p>
+<p>Liu focused intently on Yeehyeon's voice, even swallowing dryly.</p>
 
 <p>"That I was glad we took this trip. That I had a happy journey with Awi."</p>
 

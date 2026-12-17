@@ -18,7 +18,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't go..."</p>
 
-<p>"I'm not going anywhere. I'll get the medicine. You need to take your medicine first, Yeehyeon."</p>
+<p>"I'm not going anywhere. I'll get the medicine. You need to take your medicine first, Yeehyeon-ah."</p>
 
 <p>Just in case, he had stocked plenty of suppressants and contraceptives at the atelier as well. In his current state, Yeehyeon seemed like he needed to take an extra dose of the strong sharp suppressant in addition to the balance suppressant he took daily. However, Yeehyeon gripped Liu's collar tightly and shook his head.</p>
 
@@ -46,13 +46,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I won't let anything go wrong with you. Do you think I would allow that?"</p>
 
-<p>Tears welled up in the eyes that traced over Yeehyeon's face, lingering here and there. Behind the gaze, which seemed both terrified and confused, a dark, deep desire flickered — like a bare body glimpsed on a bed through the gap in the curtains.</p>
+<p>Tears welled up in the eyes that traced over Liu's face, lingering here and there. Behind the gaze, which seemed both terrified and confused, a dark, deep desire flickered — like a bare body glimpsed on a bed through the gap in the curtains.</p>
 
 <p>Liu was on the verge of losing control as well. Maintaining this much rationality in the face of such potent pheromones was nothing short of a miracle. He was holding himself back without suppressants, driven only by the thought that he couldn't make Yeehyeon — already frightened by his first heat — any more anxious.</p>
 
 <p>Liu gently unclasped Yeehyeon's hand from his collar and pressed a kiss to the palm and inner wrist. As his lips made direct contact with Yeehyeon's skin, Liu's pulse began to race even more violently.</p>
 
-<p>"Take your medicine, and then I'll make things easier for you. You trust me, don't you, Yeehyeon-ah?"</p>
+<p>"Take your medicine, and then I'll make things easier for you. You trust me, don't you, Seo Yeehyeon?"</p>
 
 <p>Yeehyeon, his eyes wide with fear, nodded. Liu managed the gentlest smile he could muster. Even that smile soon froze awkwardly, twitching. He didn't know how much longer he could maintain his rationality.</p>
 

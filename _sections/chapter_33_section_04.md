@@ -10,7 +10,7 @@ section_count: 7
 permalink: /sections/chapter-33/4/
 excerpt_separator: "<!-- section-excerpt-end -->"
 ---
-<p>"Is that true? Liu actually did that? I can't believe it."</p>
+<p>"Is that true? Liu Weikun actually did that? I can't believe it."</p>
 
 <p>Shushu tilted his head, giving a perplexed smile.</p>
 
@@ -24,7 +24,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Manager Han also seemed incredulous. As the audience's doubt persisted, Yuni turned to Yeehyeon.</p>
 
-<p>"Yeehyeon, say something."</p>
+<p>"Yeehyeon-ah, say something."</p>
 
 <p>"Me?"</p>
 
@@ -58,7 +58,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon immediately looked anxious, and Liu looped an arm around his waist and smiled.</p>
 
-<p>"Nothing like that. You know what Javier's like. He just wanted us to check it because he's thorough. Everything is perfect — please relax."</p>
+<p>"Nothing like that. You know what Javi's like. He just wanted us to check it because he's thorough. Everything is perfect — please relax."</p>
 
 <p>Choi Inwu, seated on the sofa diagonally across from where the two stood, was giving Liu a sideways look.</p>
 
@@ -70,9 +70,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Liu Weikun's past dates would faint if they heard that."</p>
 
-<p>"Hmm… did the Director ever even see someone more than ten times? He wasn't exactly generous with his time."</p>
+<p>"Hmm… did Director Liu ever even see someone more than ten times? He wasn't exactly generous with his time."</p>
 
-<p>As Manager Han joined in after Choi Inwu, Liu playfully covered Yeehyeon's ears.</p>
+<p>As Manager Han joined in after Choi Inwu, Liu pretended to cover Yeehyeon's ears.</p>
 
 <p>"Are you going to do this to me too, Manager Han? I'm the groom. What if I get kicked out right after the wedding?"</p>
 
@@ -82,7 +82,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Then he caught Yeehyeon's eye and gestured toward Liu with his chin.</p>
 
-<p>"Yeehyeon, is that man actually Liu Weikun?"</p>
+<p>"Yeehyeon-ssi, is that man actually Liu Weikun?"</p>
 
 <p>Before Yeehyeon could answer, Kwon Juhan cut in.</p>
 
@@ -96,17 +96,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Kwon Juhan urged Yuni onward, and Choi Inwu shrugged.</p>
 
-<p>"What do you think happened? Yeehyeon said yes, so here we all are."</p>
+<p>"What do you think happened? Yeehyeon-ssi said yes, so here we all are."</p>
 
 <p>"No, no — that's not the whole story."</p>
 
 <p>Yuni shook her head, wagging her index finger. Then she looked at Yeehyeon with a meaningful smile.</p>
 
-<p>"Actually, Yeehyeon had also prepared a proposal that day."</p>
+<p>"Actually, Yeehyeonie had also prepared a proposal that day."</p>
 
 <p>A ripple of surprise went through the group. Choi Inwu, who had been lounging loosely against the sofa, straightened up.</p>
 
-<p>"Seo Yeehyeon? Is that story true, Yeehyeon?"</p>
+<p>"Seo Yeehyeon? Is that story true, Yeehyeon-ssi?"</p>
 
 <p>His expression was even more disbelieving than before — bordering on slightly offended.</p>
 
@@ -118,9 +118,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Choi Inwu denied it emphatically.</p>
 
-<p>"Why not? Even if Yeehyeon seems passive, he's the type to act when it counts."</p>
+<p>"Why not? Even if Yeehyeonie seems passive, he's the type to act when it counts."</p>
 
-<p>"That's true, but — what I mean is, Yeehyeon didn't <em>need</em> to propose. After being proposed to, couldn't you have played hard to get for at least a week or two? Awi would have been withering away from anxiety."</p>
+<p>"That's true, but — what I mean is, Yeehyeon-ssi didn't <em>need</em> to propose. Yeehyeon-ssi, after being proposed to, couldn't you have played hard to get for at least a week or two? Awi would have been withering away from anxiety."</p>
 
 <p>"I couldn't wait any longer."</p>
 

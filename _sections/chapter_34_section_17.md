@@ -24,7 +24,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'll just bring the plates to the kitchen and come in. Seo Yeehyeon should lie down quickly."</p>
 
-<p>Even though the cleaning lady would handle the dishes and tidying up the next day, it was Liu's habit to at least move the plates himself.</p>
+<p>Even though the housekeeper would handle the dishes and tidying up the next day, it was Liu's habit to at least move the plates himself.</p>
 
 <p>"I'll help you too."</p>
 
@@ -64,7 +64,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>However, he was certain that he would bet everything — his entire body, heart, and life — on loving Yeehyeon. Just as he had once promised, he would protect Yeehyeon's choices and hopes with everything he had. And now, not just for Yeehyeon, but for Yeehyeon and the baby. For this miraculous being that Yeehyeon was nurturing within his own body through sacrifice and endurance.</p>
 
-<p>Yeehan had been right when he said that having a baby didn't mean the honeymoon was over.</p>
+<p>Seo Yeehan had been right when he said that having a baby didn't mean the honeymoon was over.</p>
 
 <p>Because life with Yeehyeon would be a honeymoon every day.</p>
 

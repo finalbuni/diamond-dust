@@ -42,7 +42,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The first person who came to his mind was Morae.</p>
 
-<p>Should he ask her to buy a pregnancy test kit?</p>
+<p>Should he ask nuna to buy a pregnancy test kit?</p>
 
 <p>But what if he really was pregnant? Though the chances were almost zero to none, what if — what if, what if he really was pregnant?</p>
 
