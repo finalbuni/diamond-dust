@@ -13,3 +13,15 @@ collections:
   chapters:
     output: true
     permalink: /chapters/:name/
+
+exclude:
+  - EDIT_CHAPTERS_HERE
+  - README-HYBRID.md
+  - diamond-dust-git-cheat-sheet.md
+
+defaults:
+  - scope:
+      path: ""
+      type: sections
+    values:
+      sitemap: false
