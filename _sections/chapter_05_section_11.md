@@ -19,7 +19,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't look at the camera. Try to make a dreamy expression."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Any visual record of my appearance had been limited to a few sneak-attack photos saved on Morae's phone — at least for the last few years, that was it. And now someone like me was being told to make a dreamy expression. Unable to bear the embarrassment any longer, I covered my face with my hands.</p>
 
@@ -99,7 +99,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I sat down on the mat — an ethnic pattern reminiscent of Native American designs — and stretched my legs out as he asked.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Before I could even properly settle into position, his two feet suddenly moved inward. His closed-toe leather slippers were planted on the ground on either side of my knees.</p>
 
@@ -163,11 +163,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Is there anyone you like?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Or someone you used to like."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As he glanced down at me, his eyes narrowed slightly and a mischievous smile played on his lips. Strangely, images of myself acting out of character to shock him flashed through my mind — but that wasn't an answer to his question about whether I had someone I liked.</p>
 

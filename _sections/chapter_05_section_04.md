@@ -41,9 +41,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Both of them really loved plants. From relatively easy ones like snake plants, cacti, Chinese money plants, and anthuriums, to large pots like rubber trees, areca palms, and alocasias. Our small balcony used to look like a jungle.</p>
 
-<p>"Well." He slipped his sunglasses into his chest pocket. "Seeing how he keeps Manager Han's place going, at least he won't let them die."</p>
+<p>"Well, seeing how he keeps Manager Han's place, I suppose he won't let them die, at least."</p>
 
-<p>Yuni nuna caught that. "Has it gotten that clean?"</p>
+<p>Folding his sunglasses and slipping them into his chest pocket, he nodded as though conceding the point. His remark caught Yuni nuna's interest.</p>
+
+<p>"Has Manager Han's place gotten that clean?"</p>
 
 <p>A smile spread slowly across his face — faintly mischievous.</p>
 
@@ -63,9 +65,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Taking out the sunglasses he'd tucked into his pocket and putting them on, he tilted his head back to squint at the sky past the edge of the parasol.</p>
 
-<p>"The artworks could have come in tomorrow, but you're the one who wanted them fast, Director," Yuni nuna said, scraping at her ice cream with a plastic spoon.</p>
+<p>"The artworks could have come in tomorrow, but you're the one who wanted to rush things, Director."</p>
 
-<p>At the café next door, he and I had ordered iced americanos; Yuni nuna and Juhan hyung had gone for ice cream. The season had leaned fully into early summer — the kind of weather where cold things were the only reasonable choice.</p>
+<p>Yuni nuna said this as she scraped at her ice cream with a plastic spoon.</p>
+
+<p>At the hanok café next door, he and I had ordered iced americanos; Yuni nuna and Juhan hyung had gone for ice cream. The season had edged further into early summer, bringing weather perfect for enjoying cold drinks and ice cream outdoors.</p>
 
 <p>"Can't help it. Thinking about making money puts me in a good mood."</p>
 
@@ -75,7 +79,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are the new works really that good?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Silence. Only the satisfied smile beneath his sunglasses deepened slightly. That was enough. His talk about money was just talk.</p>
 
@@ -165,7 +169,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How have things been since then?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>But his expression changed when something caught his interest. Just like now. He finally lit the cigarette he'd been holding between his fingers and looked at me with a mischievous gleam.</p>
 
@@ -197,7 +201,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Or — did you lose his interest, now that you're not an Alpha or Omega?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It looked, to me, like the opposite of how it had been before — as if my not being an Omega was now exactly what had caught his interest, in some crooked way. A man who had been furious I wasn't an Omega now seemed curious about it.</p>
 

@@ -35,11 +35,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Do you know what the blog post title is? I looked up Shushu's exhibition and it says: 'Are Artworks by Alphas and Omegas Any Different from Creations Made in a Drug-Induced State?' This is the garbage they're putting out."</p>
 
-<p>The post he indignantly sent me implied that the artistic value of works created by Alphas and Omegas — who could experience the special state of a heat — was no different from works produced in a drug-induced haze, subtly devaluing their creations. It displayed even more blatant hostility toward Golden Alphas and Golden Omegas — who could voluntarily induce a state of intense sexual arousal — questioning who could prove that their creativity hadn't been aided by pheromone exposure.</p>
+<p>The post he indignantly sent me implied that the artistic value of works created by Alphas and Omegas — who could experience the special state of a heat — was no different from works produced in a drug-induced haze, subtly devaluing their creations. </p>
+
+<p>It displayed even more blatant hostility toward Golden Alphas and Golden Omegas — who could voluntarily induce a state of intense sexual arousal — questioning who could prove that their creativity hadn't been aided by pheromone exposure.</p>
 
 <p>"What the hell is wrong with these people? A Beta complex, maybe? Or are they from some rival gallery, trashing things whether it makes sense or not? Seriously, what does sexual arousal have to do with creativity? Do they feel like painting or composing music when they get turned on? Even if that were true, what could a creation born from sexual arousal be other than obscene? Ignorance is bliss, they say. They really have nothing better to do."</p>
 
-<p>The beep of the finished sticker print made Juhan hyung get up abruptly, his chair scraping back.</p>
+<p>At the beep signaling that the stickers had finished printing, Juhan hyung rose from his seat. His chair scraped harshly against the floor, as though reflecting his agitation.</p>
 
 <p>It was true that many successful people across various fields were Alphas or Omegas — not just Golden ones. But that was simply a high proportion of successes <em>within</em> the Alpha and Omega population. In absolute terms, the vast majority of people who achieved anything in their fields were Betas. Given how small a fraction of the population Alphas and Omegas actually made up, that was only natural.</p>
 
@@ -103,7 +105,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>After sticking the address label onto the last envelope and patting it down twice, Juhan hyung answered cheerfully.</p>
 
-<p>The work was done and nuna had suggested food, but I'd grown a little restless.</p>
+<p>With the work finished and nuna having come downstairs to suggest going out for rice noodles, I began to feel a little restless.</p>
 
 <p>Since reading the line in the pamphlet — <em>Before his works, I always feel anguish</em> — I'd been thinking about what kind of work could pull a confession like that from someone like him.</p>
 
@@ -157,7 +159,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"In the work… I don't see the artist."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I didn't look back at him.</p>
 
@@ -167,7 +169,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Not the artist — I see myself."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Looking at it makes me want to paint."</p>
 

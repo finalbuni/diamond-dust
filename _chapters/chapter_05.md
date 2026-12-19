@@ -19,7 +19,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That somehow made it starker. In its natural colors, without any help, the setting was already dark enough, rough enough, bare enough.</p>
 
-<p>Just as he'd looked in Phantom's underground storage that first time, Juhan hyung in the photo — sweater neckline pulled up to his chin, staring straight ahead — looked like a model. His pose, his expression, the atmosphere he built with them: to someone like me, it was indistinguishable from the real thing.</p>
+<p>Just as he'd looked in Phantom's underground storage that first time, Juhan hyung in the photo — sweater neckline pulled up to his chin, staring straight ahead — looked like a model.</p>
+
+<p>His pose, his expression, the atmosphere he built with them: to someone like me, it was indistinguishable from the real thing.</p>
 
 <p>Old Future.</p>
 
@@ -27,7 +29,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The website Yuni nuna and Juhan hyung ran wasn't the casual hobby shop they'd made it sound like.</p>
 
-<p>Beyond the shop itself, the site featured photographs they had taken themselves, pictures of the two of them, moments from travel and daily life — and short pieces of writing that came out of those experiences.</p>
+<p>Given how busy they were with work at Phantom, the site didn't seem to be updated very often. Still, beyond the shop itself, it featured photographs they had taken themselves, pictures of the two of them, moments from travel and daily life — and short pieces of writing capturing the thoughts those experiences had inspired.</p>
 </div>
 {% include scene-break.html %}
 <div id="section-2" class="hybrid-section" data-section="2">
@@ -67,11 +69,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Because I had been thinking that every desire to want something had naturally faded away.</p>
 
-<p>It seemed as if they had simply dried up and withered on their own from some point in the past — like unwatered plants, quietly returning to dust. I never tried to kill them deliberately. It was only my inaction that let them die.</p>
+<p>It seemed as if they had simply dried up and withered on their own from some point in the past — like unwatered plants, quietly returning to dust. </p>
+
+<p>I never tried to kill them deliberately. It was only my inaction that let them die.</p>
 
 <p>So the reactions I'd been having lately — to things around me, to small stimuli — were bewildering before they were anything else. Before welcome, before frightening: just bewildering.</p>
 
-<p>It felt like opening eyes I'd long kept shut, certain they no longer worked — and finding out I could still tell light from dark. Not clearly enough yet to make out the shapes of things. But something in me was beginning to register that the world had light in it, and shadow, and that they created depth.</p>
+<p>It felt like opening eyes I'd long kept shut, certain they no longer worked — and finding out I could still tell light from dark. </p>
+
+<p>Not clearly enough yet to make out the shapes of things. But something in me was beginning to register that the world had light in it, and shadow, and that they created depth.</p>
 
 <p>I wanted to visit Hong Kong. I wanted to smoke cigarettes in those streets in the photographs with nuna and hyung.</p>
 
@@ -291,9 +297,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Both of them really loved plants. From relatively easy ones like snake plants, cacti, Chinese money plants, and anthuriums, to large pots like rubber trees, areca palms, and alocasias. Our small balcony used to look like a jungle.</p>
 
-<p>"Well." He slipped his sunglasses into his chest pocket. "Seeing how he keeps Manager Han's place going, at least he won't let them die."</p>
+<p>"Well, seeing how he keeps Manager Han's place, I suppose he won't let them die, at least."</p>
 
-<p>Yuni nuna caught that. "Has it gotten that clean?"</p>
+<p>Folding his sunglasses and slipping them into his chest pocket, he nodded as though conceding the point. His remark caught Yuni nuna's interest.</p>
+
+<p>"Has Manager Han's place gotten that clean?"</p>
 
 <p>A smile spread slowly across his face — faintly mischievous.</p>
 
@@ -313,9 +321,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Taking out the sunglasses he'd tucked into his pocket and putting them on, he tilted his head back to squint at the sky past the edge of the parasol.</p>
 
-<p>"The artworks could have come in tomorrow, but you're the one who wanted them fast, Director," Yuni nuna said, scraping at her ice cream with a plastic spoon.</p>
+<p>"The artworks could have come in tomorrow, but you're the one who wanted to rush things, Director."</p>
 
-<p>At the café next door, he and I had ordered iced americanos; Yuni nuna and Juhan hyung had gone for ice cream. The season had leaned fully into early summer — the kind of weather where cold things were the only reasonable choice.</p>
+<p>Yuni nuna said this as she scraped at her ice cream with a plastic spoon.</p>
+
+<p>At the hanok café next door, he and I had ordered iced americanos; Yuni nuna and Juhan hyung had gone for ice cream. The season had edged further into early summer, bringing weather perfect for enjoying cold drinks and ice cream outdoors.</p>
 
 <p>"Can't help it. Thinking about making money puts me in a good mood."</p>
 
@@ -325,7 +335,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are the new works really that good?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Silence. Only the satisfied smile beneath his sunglasses deepened slightly. That was enough. His talk about money was just talk.</p>
 
@@ -415,7 +425,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How have things been since then?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>But his expression changed when something caught his interest. Just like now. He finally lit the cigarette he'd been holding between his fingers and looked at me with a mischievous gleam.</p>
 
@@ -447,7 +457,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Or — did you lose his interest, now that you're not an Alpha or Omega?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It looked, to me, like the opposite of how it had been before — as if my not being an Omega was now exactly what had caught his interest, in some crooked way. A man who had been furious I wasn't an Omega now seemed curious about it.</p>
 
@@ -519,11 +529,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Do you know what the blog post title is? I looked up Shushu's exhibition and it says: 'Are Artworks by Alphas and Omegas Any Different from Creations Made in a Drug-Induced State?' This is the garbage they're putting out."</p>
 
-<p>The post he indignantly sent me implied that the artistic value of works created by Alphas and Omegas — who could experience the special state of a heat — was no different from works produced in a drug-induced haze, subtly devaluing their creations. It displayed even more blatant hostility toward Golden Alphas and Golden Omegas — who could voluntarily induce a state of intense sexual arousal — questioning who could prove that their creativity hadn't been aided by pheromone exposure.</p>
+<p>The post he indignantly sent me implied that the artistic value of works created by Alphas and Omegas — who could experience the special state of a heat — was no different from works produced in a drug-induced haze, subtly devaluing their creations. </p>
+
+<p>It displayed even more blatant hostility toward Golden Alphas and Golden Omegas — who could voluntarily induce a state of intense sexual arousal — questioning who could prove that their creativity hadn't been aided by pheromone exposure.</p>
 
 <p>"What the hell is wrong with these people? A Beta complex, maybe? Or are they from some rival gallery, trashing things whether it makes sense or not? Seriously, what does sexual arousal have to do with creativity? Do they feel like painting or composing music when they get turned on? Even if that were true, what could a creation born from sexual arousal be other than obscene? Ignorance is bliss, they say. They really have nothing better to do."</p>
 
-<p>The beep of the finished sticker print made Juhan hyung get up abruptly, his chair scraping back.</p>
+<p>At the beep signaling that the stickers had finished printing, Juhan hyung rose from his seat. His chair scraped harshly against the floor, as though reflecting his agitation.</p>
 
 <p>It was true that many successful people across various fields were Alphas or Omegas — not just Golden ones. But that was simply a high proportion of successes <em>within</em> the Alpha and Omega population. In absolute terms, the vast majority of people who achieved anything in their fields were Betas. Given how small a fraction of the population Alphas and Omegas actually made up, that was only natural.</p>
 
@@ -587,7 +599,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>After sticking the address label onto the last envelope and patting it down twice, Juhan hyung answered cheerfully.</p>
 
-<p>The work was done and nuna had suggested food, but I'd grown a little restless.</p>
+<p>With the work finished and nuna having come downstairs to suggest going out for rice noodles, I began to feel a little restless.</p>
 
 <p>Since reading the line in the pamphlet — <em>Before his works, I always feel anguish</em> — I'd been thinking about what kind of work could pull a confession like that from someone like him.</p>
 
@@ -641,7 +653,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"In the work… I don't see the artist."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I didn't look back at him.</p>
 
@@ -651,7 +663,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Not the artist — I see myself."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Looking at it makes me want to paint."</p>
 
@@ -1079,7 +1091,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm not criticizing the overprotectiveness itself, but stop sacrificing the people around you while coddling only Shushu. When it comes to business, you can think of ten things at once — how can you only see one person?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>At his expression of utter incomprehension, Inwu hyung sighed. I understood that what Inwu hyung was trying to say was for my sake. But I wished he would stop.</p>
 
@@ -1133,7 +1145,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't look at the camera. Try to make a dreamy expression."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Any visual record of my appearance had been limited to a few sneak-attack photos saved on Morae's phone — at least for the last few years, that was it. And now someone like me was being told to make a dreamy expression. Unable to bear the embarrassment any longer, I covered my face with my hands.</p>
 
@@ -1213,7 +1225,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I sat down on the mat — an ethnic pattern reminiscent of Native American designs — and stretched my legs out as he asked.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Before I could even properly settle into position, his two feet suddenly moved inward. His closed-toe leather slippers were planted on the ground on either side of my knees.</p>
 
@@ -1277,11 +1289,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Is there anyone you like?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Or someone you used to like."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As he glanced down at me, his eyes narrowed slightly and a mischievous smile played on his lips. Strangely, images of myself acting out of character to shock him flashed through my mind — but that wasn't an answer to his question about whether I had someone I liked.</p>
 
@@ -1393,7 +1405,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"In that case… no comment."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>The playfulness vanished from nuna's face, and conversely, he burst out laughing. Juhan hyung blew a whistle and tapped the mat.</p>
 
@@ -1409,7 +1421,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The risqué dreams unfolding in your Adult Land, Director."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Before he could react, Juhan hyung — who had taken the camera nuna set down and was pressing the shutter here and there — stepped in.</p>
 
@@ -1557,13 +1569,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The artist who painted this was sixteen at the time. A monster, really."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"What do you see in this painting? I'm curious what Seo Yeehyeon-ssi, whom Choi Inwu praises so highly, sees."</p>
 
 <p>"Alienation."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>I murmured it in a very small voice, as if talking to myself — and then his silence grew heavy.</p>
 
