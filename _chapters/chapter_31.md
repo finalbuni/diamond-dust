@@ -120,7 +120,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hmm… What if I were to purchase three pieces?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu stopped walking and turned to face the man.</p>
 
@@ -254,7 +254,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I almost said hello because I was happy to see him, but he rushed straight through to the gate. From what I saw, his destination was Paris."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Manager Han finished the champagne in her glass and turned to look at Liu.</p>
 
@@ -470,7 +470,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Manager Han."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Whether he understood the gravity of the disturbance he had just caused, Liu smiled awkwardly, took off his shoes, and changed into indoor slippers.</p>
 
@@ -508,7 +508,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Who said anything about sleeping with you? I'm not into a muscle-bound Alpha bigger than me anyway."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"If you have any good wine hidden away, bring it out. Let's drink until morning, just the two of us, for old times' sake."</p>
 
@@ -766,9 +766,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 </div>
 {% include scene-break.html %}
 <div id="section-5" class="hybrid-section" data-section="5">
-<p>Paris.</p>
-
-<p>The 19th arrondissement.</p>
+<p>Paris. The 19th arrondissement.</p>
 
 <p>A seven-hour time difference from Seoul.</p>
 
@@ -828,7 +826,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"They said they bought this house after years of renting when they were newlyweds, and they've lived here for thirty years since then."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu, who had been peering out at the people going in and out of the building across the way by pulling back the thin sheer curtain, turned to the agent.</p>
 
@@ -848,7 +846,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you dream of a day when you'd have a child through me?"</p>
 
-<p>"……"</p>
+<p>「…….」</p>
 
 <p>"Is that why you tried to make me… an Omega?"</p>
 
@@ -904,7 +902,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That would buy him even a little more time to focus on Yeehyeon. Liu was satisfied with his improved stalking environment.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu's brow twitched as he leaned over the steering wheel, watching the main entrance of The Hands.</p>
 
@@ -1242,7 +1240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When he raised his cup to finish the remaining coffee, something flickered into his vision. His gaze inadvertently landed on a white object lying on the floor beneath the chair. He first thought it was a pebble, but it was an eraser.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu picked it up.</p>
 
@@ -1472,7 +1470,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu stopped exactly where Yeehyeon had stood. He felt like an obsessive fan visiting the real location of a favorite movie scene, trying to recreate it exactly.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As if under a spell, Liu slowly pulled down his sunglasses.</p>
 
@@ -1664,7 +1662,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu nodded, gazing into space with narrowed eyes, as if he had just reached a profound realization.</p>
 
-<p>After promising to keep the secret even from the dog Allan, the child rejoined her friends, leaving behind a farewell of "Joyeux Noël!"</p>
+<p>After promising on her honor as a detective to keep the secret even from Allan the dog, the child rejoined her friends, leaving him with a parting "Joyeux Noël!"</p>
 
 <p>The snow that had melted atop the child's red woolen hat sparkled. Liu let out a soft chuckle, thinking the child looked like a little fairy.</p>
 
@@ -1768,11 +1766,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He decided he would wait somewhere for Yeehyeon to return. He knew exactly the perfect spot for that. He huddled his neck against the increasingly chilly weather and hurried his steps. He worried about Yeehyeon, who had left wearing light clothing.</p>
 
-<p>"Bonjour!"</p>
+<p>“Bonjour!”</p>
 
 <p>As he stepped into the shop, a tall waiter recognized Liu, raised one hand, and greeted him warmly.</p>
 
-<p>"Bonjour."</p>
+<p>“Bonjour.”</p>
 
 <p>Liu returned the simple greeting.</p>
 
@@ -1792,7 +1790,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You won't be in Paris for Christmas, then?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Hearing the certainty in the waiter's tone, he lifted his chin to look up at him.</p>
 
@@ -1820,7 +1818,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh, one more thing."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Because you always give such a generous tip, I figured you were definitely not a Parisian."</p>
 
@@ -1924,7 +1922,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The footsteps, which had been growing nearer, stopped abruptly nearby. Liu turned his head toward the corner of the alley he had just turned away from.</p>
 
-<p>……</p>
+<p>“…….”</p>
 
 <p>He froze, like someone who had just encountered an angel in a dead-end street.</p>
 

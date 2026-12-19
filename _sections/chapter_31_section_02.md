@@ -60,7 +60,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hmm… What if I were to purchase three pieces?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu stopped walking and turned to face the man.</p>
 
@@ -194,7 +194,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I almost said hello because I was happy to see him, but he rushed straight through to the gate. From what I saw, his destination was Paris."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Manager Han finished the champagne in her glass and turned to look at Liu.</p>
 

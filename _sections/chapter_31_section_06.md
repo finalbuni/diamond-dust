@@ -34,7 +34,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That would buy him even a little more time to focus on Yeehyeon. Liu was satisfied with his improved stalking environment.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu's brow twitched as he leaned over the steering wheel, watching the main entrance of The Hands.</p>
 
@@ -372,7 +372,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When he raised his cup to finish the remaining coffee, something flickered into his vision. His gaze inadvertently landed on a white object lying on the floor beneath the chair. He first thought it was a pebble, but it was an eraser.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu picked it up.</p>
 

@@ -10,9 +10,7 @@ section_count: 9
 permalink: /sections/chapter-31/5/
 excerpt_separator: "<!-- section-excerpt-end -->"
 ---
-<p>Paris.</p>
-
-<p>The 19th arrondissement.</p>
+<p>Paris. The 19th arrondissement.</p>
 
 <p>A seven-hour time difference from Seoul.</p>
 
@@ -72,7 +70,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"They said they bought this house after years of renting when they were newlyweds, and they've lived here for thirty years since then."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu, who had been peering out at the people going in and out of the building across the way by pulling back the thin sheer curtain, turned to the agent.</p>
 
@@ -92,7 +90,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you dream of a day when you'd have a child through me?"</p>
 
-<p>"……"</p>
+<p>「…….」</p>
 
 <p>"Is that why you tried to make me… an Omega?"</p>
 

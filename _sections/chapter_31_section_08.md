@@ -150,7 +150,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu stopped exactly where Yeehyeon had stood. He felt like an obsessive fan visiting the real location of a favorite movie scene, trying to recreate it exactly.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As if under a spell, Liu slowly pulled down his sunglasses.</p>
 

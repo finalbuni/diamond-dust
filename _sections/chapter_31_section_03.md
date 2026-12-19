@@ -22,7 +22,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Manager Han."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Whether he understood the gravity of the disturbance he had just caused, Liu smiled awkwardly, took off his shoes, and changed into indoor slippers.</p>
 
@@ -60,7 +60,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Who said anything about sleeping with you? I'm not into a muscle-bound Alpha bigger than me anyway."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"If you have any good wine hidden away, bring it out. Let's drink until morning, just the two of us, for old times' sake."</p>
 
