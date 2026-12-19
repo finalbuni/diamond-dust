@@ -154,7 +154,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I misspoke. I apologize. More importantly — I called today because there is something significant I need to discuss with you."</p>
 
-<p>[......]</p>
+<p>[………]</p>
 
 <p>"The necklace Father gave you for your twentieth anniversary — you still have it, don't you?"</p>
 

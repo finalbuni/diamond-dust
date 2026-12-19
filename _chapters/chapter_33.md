@@ -54,7 +54,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon-ssi."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Liu, who had already gone to sit at the table, turned his left wrist to check the time. The car to the airport was scheduled to arrive in fifteen minutes.</p>
 
@@ -114,7 +114,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon, are you not going to look at me?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>"I wanted to see your face at least one more time before I go."</p>
 
@@ -136,7 +136,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your eyes and the tip of your nose are all red... you look exactly like you do after I've really worn you out."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>At the close distance, Yeehyeon's gaze wavered. His pressed lips gave away his embarrassment. Liu leaned in even closer on purpose.</p>
 
@@ -164,7 +164,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm glad you know."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"That I love you that much."</p>
 
@@ -218,7 +218,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why? Were you worried your pheromones might leak out?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon couldn't answer.</p>
 
@@ -238,7 +238,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I like seeing you in my clothes, I like you coming here to stay when I'm away, and I like that you use my things so freely."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Yours, mine. It feels like those boundaries are dissolving."</p>
 
@@ -252,7 +252,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu said this in a voice tinged with reluctance and stood up from his chair. Suddenly, Yeehyeon grabbed the front of his shirt. It was an uncharacteristically urgent movement.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>When Liu looked down, Yeehyeon himself seemed startled and flustered by his own action. He let go of the shirt, hesitated, then stood up from his seat.</p>
 
@@ -318,7 +318,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Shall I depart, sir?"</p>
 
-<p>Liu reluctantly nodded at the driver.</p>
+<p>Liu reluctantly nodded at the driver, who had asked in a stiff voice.</p>
 
 <p>He waved, trying his best to smile as brightly as possible. Yeehyeon took one hand out of his pocket and waved back.</p>
 
@@ -506,7 +506,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I misspoke. I apologize. More importantly — I called today because there is something significant I need to discuss with you."</p>
 
-<p>[......]</p>
+<p>[………]</p>
 
 <p>"The necklace Father gave you for your twentieth anniversary — you still have it, don't you?"</p>
 
@@ -932,7 +932,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I could see you still loved him, and I couldn't understand how you were holding on. But now I think I do."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"From the beginning, neither you nor the Director ever intended for it to end like that. Because you didn't believe it was the end, you held on. With hope."</p>
 
@@ -958,7 +958,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeehyeon-ah. Seo Yeehyeon. You're not... pregnant, are you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Is that why you're rushing the wedding?"</p>
 
@@ -966,7 +966,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know. I know, but..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"It just feels like anything might be possible with the Director."</p>
 
@@ -1082,7 +1082,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun, at the Ritz Hotel, when you gave me this ring, you said..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"...that you wanted to propose in a place where you were certain it wouldn't disappear for a very long time."</p>
 
@@ -1094,7 +1094,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Because the Seine isn't going anywhere, at least not while we're alive."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I wanted to propose to Kun in a place that wouldn't disappear either."</p>
 
@@ -1104,7 +1104,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You asked me to marry you, remember?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"This is my answer."</p>
 
@@ -1240,7 +1240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"A diamond necklace for Yeehyeonie? Shouldn't he be wearing an evening gown or something?"</p>
 
-<p>Kwon Juhan chuckled to himself, apparently picturing it. Yuni, frowning, jabbed him in the ribs with her elbow.</p>
+<p>Apparently imagining Yeehyeon dressed in an evening gown and wearing a 15-carat diamond necklace, Kwon Juhan chuckled to himself. Yuni, frowning, jabbed him in the ribs with her elbow.</p>
 
 <p>"Enough. It wasn't given as an accessory — it's symbolic. The meaning matters."</p>
 
@@ -1372,7 +1372,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Saying it this many times isn't nearly enough for how I feel right now."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon's chin dipped down again, and Liu gently tilted it back up until their eyes met.</p>
 
@@ -1396,7 +1396,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Shall we go up the stairs first — just the two of us?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon looked up at the grand, curved staircase leading to the second floor.</p>
 
@@ -1484,7 +1484,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You painted it in Seoul when you were sixteen. And I, living in Hong Kong, became its owner — without knowing who painted it, or that it was Diamond Dust."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Our story had already begun."</p>
 
@@ -1500,7 +1500,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"After the wedding, we can go to the East Sea together to visit him."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"We can show him the photos of the wedding, take a walk with Father, and visit Mother's columbarium. Okay?"</p>
 

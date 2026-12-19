@@ -56,7 +56,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Saying it this many times isn't nearly enough for how I feel right now."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon's chin dipped down again, and Liu gently tilted it back up until their eyes met.</p>
 
@@ -80,7 +80,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Shall we go up the stairs first — just the two of us?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon looked up at the grand, curved staircase leading to the second floor.</p>
 
@@ -168,7 +168,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You painted it in Seoul when you were sixteen. And I, living in Hong Kong, became its owner — without knowing who painted it, or that it was Diamond Dust."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Our story had already begun."</p>
 
@@ -184,7 +184,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"After the wedding, we can go to the East Sea together to visit him."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"We can show him the photos of the wedding, take a walk with Father, and visit Mother's columbarium. Okay?"</p>
 

@@ -138,7 +138,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"A diamond necklace for Yeehyeonie? Shouldn't he be wearing an evening gown or something?"</p>
 
-<p>Kwon Juhan chuckled to himself, apparently picturing it. Yuni, frowning, jabbed him in the ribs with her elbow.</p>
+<p>Apparently imagining Yeehyeon dressed in an evening gown and wearing a 15-carat diamond necklace, Kwon Juhan chuckled to himself. Yuni, frowning, jabbed him in the ribs with her elbow.</p>
 
 <p>"Enough. It wasn't given as an accessory — it's symbolic. The meaning matters."</p>
 

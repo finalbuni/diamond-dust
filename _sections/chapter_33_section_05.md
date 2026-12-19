@@ -60,7 +60,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I could see you still loved him, and I couldn't understand how you were holding on. But now I think I do."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"From the beginning, neither you nor the Director ever intended for it to end like that. Because you didn't believe it was the end, you held on. With hope."</p>
 
@@ -86,7 +86,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeehyeon-ah. Seo Yeehyeon. You're not... pregnant, are you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Is that why you're rushing the wedding?"</p>
 
@@ -94,7 +94,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know. I know, but..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"It just feels like anything might be possible with the Director."</p>
 
@@ -210,7 +210,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun, at the Ritz Hotel, when you gave me this ring, you said..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"...that you wanted to propose in a place where you were certain it wouldn't disappear for a very long time."</p>
 
@@ -222,7 +222,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Because the Seine isn't going anywhere, at least not while we're alive."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I wanted to propose to Kun in a place that wouldn't disappear either."</p>
 
@@ -232,7 +232,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You asked me to marry you, remember?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"This is my answer."</p>
 

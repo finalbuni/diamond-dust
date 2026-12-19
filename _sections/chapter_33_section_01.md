@@ -56,7 +56,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon-ssi."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Liu, who had already gone to sit at the table, turned his left wrist to check the time. The car to the airport was scheduled to arrive in fifteen minutes.</p>
 
@@ -116,7 +116,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon, are you not going to look at me?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>"I wanted to see your face at least one more time before I go."</p>
 
@@ -138,7 +138,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your eyes and the tip of your nose are all red... you look exactly like you do after I've really worn you out."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>At the close distance, Yeehyeon's gaze wavered. His pressed lips gave away his embarrassment. Liu leaned in even closer on purpose.</p>
 
@@ -166,7 +166,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm glad you know."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"That I love you that much."</p>
 
@@ -220,7 +220,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why? Were you worried your pheromones might leak out?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon couldn't answer.</p>
 
@@ -240,7 +240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I like seeing you in my clothes, I like you coming here to stay when I'm away, and I like that you use my things so freely."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Yours, mine. It feels like those boundaries are dissolving."</p>
 
@@ -254,7 +254,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu said this in a voice tinged with reluctance and stood up from his chair. Suddenly, Yeehyeon grabbed the front of his shirt. It was an uncharacteristically urgent movement.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>When Liu looked down, Yeehyeon himself seemed startled and flustered by his own action. He let go of the shirt, hesitated, then stood up from his seat.</p>
 
@@ -320,7 +320,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Shall I depart, sir?"</p>
 
-<p>Liu reluctantly nodded at the driver.</p>
+<p>Liu reluctantly nodded at the driver, who had asked in a stiff voice.</p>
 
 <p>He waved, trying his best to smile as brightly as possible. Yeehyeon took one hand out of his pocket and waved back.</p>
 
