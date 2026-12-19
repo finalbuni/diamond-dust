@@ -38,7 +38,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You never know. You're special."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"My Diamond Dust."</p>
 
@@ -66,7 +66,39 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Make it hard with your hands."</p>
 
-<p>Yeehyeon, who had been scratching Liu's broad, firm chest, swallowed dryly. Then, hesitating, he let his hand trail further down. Tracing the defined lines of Liu's abs, Yeehyeon reached lower. He felt the heavy, flaccid cock hanging there. Beneath it, he gently closed his hand around the firm, full weight of Liu's balls.</p>
+<p>Yeehyeon, who had been scratching Liu's broad, firm chest, swallowed dryly. Then, hesitating, he let his hand trail downward. As he traced the contours of Liu's sharply defined abs, Yeehyeon spoke, his voice tinged with excitement.</p>
+
+<p>"You've gotten... even more muscular."</p>
+
+<p>"Because I've gone from working out three or four times a week to working out every day?"</p>
+
+<p>The daily workout Liu was referring to was sex.</p>
+
+<p>Even while traveling, he followed a forty-minute routine of high-intensity bodyweight exercises every morning, but he didn't count that as a workout. To him, it was simply a part of everyday life, like eating or showering — just as Yeehyeon always made sure to set aside at least an hour a day to draw, even while traveling.</p>
+
+<p>"W-We didn't do it every day."</p>
+
+<p>"What's wrong with every day? When you're with someone you love this much, it'd be stranger to just go to sleep."</p>
+
+<p>Liu tilted his head and kissed his way down Yeehyeon's neck, from his ear to his collarbone.</p>
+
+<p>"Haa, ugh... ha..."</p>
+
+<p>Yeehyeon's chin lifted, his thoughts dissolving into a haze amid the steam.</p>
+
+<p>They hadn't had penetrative sex every time, but they had touched each other every night for forty days. Even on days when they were so exhausted they fell asleep the moment they lay down, they still shared kisses and caresses, if only in the shower. No matter how tired they were, the moment they saw each other naked and became aware of the person beside them, desire would surprisingly stir even in their exhausted bodies. It was almost enough to make him laugh in disbelief.</p>
+
+<p>Besides, whether or not it involved penetration, sex with Liu was anything but monotonous.</p>
+
+<p>He would lift Yeehyeon into his arms, try different positions and angles, and above all, he never seemed to know how to finish quickly. Once he started, he exerted himself until he was drenched in sweat from head to toe. Even Yeehyeon, who was overwhelmed by pleasure alone, ended up utterly exhausted, so it was no wonder that Liu considered sex a workout.</p>
+
+<p>Yeehyeon kept running his hands over Liu's shoulders, now broader with the growth of his deltoids, and the deep contours of his chest and abs. As though carefully inspecting and admiring their shape.</p>
+
+<p>Yeehyeon's own body had become considerably more toned since they'd first met, but next to Liu, he still looked almost boyish. There was no helping it. Yeehyeon was naturally slender and finely built rather than brawny. He wasn't particularly short, and his limbs, fingers, toes, and even the line of his neck were all long and slender.</p>
+
+<p>And yet, no other tall, well-built man besides Liu had ever caught his eye. Nor had he ever felt sexually attracted to any of them. So why was he so drawn to Liu's physique in particular, craving his body like a boy fixated on his first sexual partner?</p>
+
+<p>Running his left hand over Liu's rounded deltoid, Yeehyeon slid his right hand farther down. He felt the heavy, flaccid cock hanging there. Beneath it, he first gently cupped the full weight of Liu's balls.</p>
 
 <p>"Mmm..."</p>
 
@@ -260,7 +292,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The next moment, Yeehyeon's calves were hanging in the air.</p>
 
-<p>Yeehyeon was an adult man, but Liu didn't struggle either. Like curling a barbell, he flexed and lifted Yeehyeon into the air without a sound.</p>
+<p>Yeehyeon was a grown man, so lifting him wasn't effortless, but Liu wasn't struggling, either. As though lifting a barbell, he gave a little heave and lifted Yeehyeon into the air with a flex of his biceps.</p>
 
 <p>It was a position where Liu held him up by the backs of his knees, facing forward — knees bent, thighs spread wide open, everything exposed. No matter how one described it, it was the position used to hold someone up to pee.</p>
 
@@ -302,9 +334,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>Producing enough slick to overflow from inside him, enough to take an Alpha's huge cock without any lubricant...</em></p>
 
-<p><em>There in the mirror, he could see that this part of his body had taken on another purpose.</em></p>
-
-<p>From behind, Liu pressed his lips close to Yeehyeon's earlobe. He whispered softly, as if sharing a secret.</p>
+<p><em>There in the mirror, he could see that this part of his body had taken on another purpose.</em></p><p>From behind, Liu pressed his lips close to Yeehyeon's earlobe. He whispered softly, as if sharing a secret.</p>
 
 <p>"What happened?"</p>
 

@@ -120,7 +120,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not that..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"I want something else. Something different."</p>
 
@@ -136,7 +136,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"...Knotting."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Liu couldn't believe his ears. Slowly, he raised his head from between Yeehyeon's prone thighs. He was no longer smiling.</p>
 
@@ -164,9 +164,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even lying prone, Liu stroked the dizzying curve of Yeehyeon's hips — tracing the slender waist and the clean ridge of his back upward. He massaged the balanced shoulders, then gently pulled. Following Liu's lead, Yeehyeon smoothly turned over.</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>Yeehyeon, lying on his back now, was clearly intoxicated by pheromones — but he managed to focus his gaze directly on Liu.</p>
 
@@ -238,15 +238,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon looked down at the spot Liu was touching, eyes filling. His lower abdomen — slick and gleaming — pulsed faintly.</p>
 
-<p>"Later... much later... the place where our baby would grow."</p>
+<p>"Later... much later... the womb where our baby would grow."</p>
 
-<p>Liu said it again more simply, then let out an awkward laugh.</p>
+<p>It wasn't that Yeehyeon hadn't been able to respond because he didn't know what a Triangle Zone was, but Liu explained it again in simpler terms. Then he let out an awkward laugh.</p>
 
 <p>"Haha... Of course, only if Yeehyeonie wants it too."</p>
 
 <p>"W-why do you... say it like that?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"Of course I want it too."</p>
 
@@ -260,7 +260,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi's snowball."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Liu's thrusting stopped completely. The smile on his sweat-dampened face vanished along with it.</p>
 
@@ -314,7 +314,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun, look at me."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu lifted his head with difficulty, looking pained. Toward him, Yeehyeon extended his other arm. With a small sigh, Liu leaned his upper body further forward. Yeehyeon wrapped both arms around his neck and pulled him close — chest fully against chest. Stubbornly, Liu's left hand still gripped the base of his cock.</p>
 
@@ -330,7 +330,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon's right hand slid down Liu's side. It slipped between their joined lower bodies and gently took hold of the hand clutching the base of Liu's cock. One by one, Yeehyeon began to uncurl each finger.</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu no longer stopped him. Without a word, he looped his right arm behind Yeehyeon's neck and embraced him around the shoulders.</p>
 

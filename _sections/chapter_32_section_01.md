@@ -90,9 +90,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>After meeting Seo Yeehyeon, countless versions of Liu Weikun had vanished into the past, into a history he wanted to deny.</em></p>
 
-<p><em>Literally a dark history.</em></p>
-
-<p>Muttering this, Liu slowed as he reached the entrance to another exhibition hall.</p>
+<p><em>Literally a dark history.</em></p> <p>Muttering this, Liu slowed as he reached the entrance to another exhibition hall.</p>
 
 <p>The very person who had changed him so much was standing right there.</p>
 
@@ -242,7 +240,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That was why, when Yeehyeon told him he wanted to take this trip together, Liu was speechless for a while. It held a significance too immense for words.</p>
 
-<p>First, he was deeply moved that Yeehyeon had reached a point where he could follow through on a trip his family had planned during happier times.</p>
+<p>First, he was deeply moved by how much Yeehyeon had grown and overcome his past — enough to decide to go through with the trip he'd planned with his family in happier times.</p>
 
 <p>And then — the fact that he himself had been chosen as the companion for that journey stirred a complex wave of emotion within him.</p>
 
@@ -294,7 +292,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Nice to meet you. I'm Yeehyeon."</p>
 
-<p>"Ih — ..."</p>
+<p>"Yeeh— ..."</p>
 
 <p>After shaking Felix's hand, Yeehyeon turned to introduce himself to his wife as well — only to be met with a look of confusion on her face.</p>
 
@@ -364,7 +362,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even when Yeehyeon's work looks strange at first glance, that's never all there is to it. It's imbued with a warm perspective on people and a hopeful expectation that doesn't give up on the future. Schiele and Yeehyeon are artists with entirely different colors."</p>
 
-<p>Liu felt grateful to her. He could have said those words to Yeehyeon himself — but sometimes, one sentence from a near-stranger resonates more deeply than ten from someone very close. Everyone has had that experience.</p>
+<p>Liu felt so grateful to her that he wanted to treat her to a meal. Of course, he could have said those words to Yeehyeon himself — but sometimes, one sentence from a near-stranger resonates more deeply than ten from someone very close. Everyone has moments like that.</p>
 
 <p>"I feel encouraged hearing you say that. Thank you. I'll definitely think of this whenever I feel lost."</p>
 

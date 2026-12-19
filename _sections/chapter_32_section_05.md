@@ -44,7 +44,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Of course. I plan on using up quite a lot of energy tonight."</p>
 
-<p>"......"</p>
+<p>“…..”</p>
 
 <p>At the mention of sex, Yeehyeon immediately clamped his mouth shut. It was his strategy of pretending not to have heard.</p>
 
@@ -132,7 +132,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought maybe you were just like that because you love me so much."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Seo Yeehyeon, unable to deny it, was unbearably endearing.</p>
 
@@ -146,7 +146,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I am."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>A bewildered look came over Yeehyeon's face — the look of someone who'd momentarily lost their words. <em>Why is he admitting it so readily?</em> That was the expression.</p>
 
@@ -154,7 +154,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I suppose I still want to be the perfect man in front of you."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>No reaction. A wave of unease prompted Liu to turn back. Yeehyeon was frowning slightly, as if he didn't quite follow what Liu meant. After watching him for a moment, Liu decided to speak his heart and let out a quiet sigh.</p>
 
@@ -170,7 +170,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi told me something honest, so should I tell you something honest too?"</p>
 
-<p>"..."</p>
+<p>“……”</p>
 
 <p>"If you looked like you were fine without having sex with me... I think I'd hate that even more."</p>
 

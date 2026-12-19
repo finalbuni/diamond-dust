@@ -42,7 +42,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're just teasing me. Everything between you and Jun is fine now..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"Oh... it's not?"</p>
 
@@ -68,7 +68,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's just because he looks up to me like a hyung..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>This time, Yeehyeon's words trailed off and stopped abruptly. Yeehyeon had been uncertain whether Liu was joking or being serious, but watching his expression harden, he felt he knew the answer.</p>
 
@@ -110,7 +110,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I was just thinking you've finally learned how to handle me."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"At first, you seemed like a boy who knew nothing about dating or love. Now you can lift me up and put me down whenever you like."</p>
 
@@ -120,13 +120,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you jealous? Is Seo Yeehyeon jealous of my past too?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Instead of answering, Yeehyeon stared back in silence with a look that said he found Liu annoying. Liu decided not to tease him any further. With a soft laugh, he reached out and took Yeehyeon's hand, which was resting loosely on the table.</p>
 
 <p>"What do I know?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"Don't you know how I lived before I met you?"</p>
 
@@ -226,11 +226,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"There are certainly many aspects of Schiele's private life that I personally can't agree with. But the audacity to choose a potentially uncomfortable theme, or..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"And the way he expressed it..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Even while speaking, Yeehyeon was constantly organizing his thoughts and carefully choosing his words. After worrying over how to finish his sentence, lightly scratching the stem of his wine glass, Yeehyeon suddenly pressed his lips together and fell completely silent. Then he just looked at Liu across the table.</p>
 
@@ -304,7 +304,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I never would have even dared to attempt this trip on my own."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Because the promise that could no longer be kept whole must have felt too heavy.</p>
 
@@ -320,7 +320,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But around the middle of the trip, sending each postcard started to feel more like healing."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"And today... I wrote this on the postcard."</p>
 

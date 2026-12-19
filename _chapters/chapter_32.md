@@ -88,9 +88,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>After meeting Seo Yeehyeon, countless versions of Liu Weikun had vanished into the past, into a history he wanted to deny.</em></p>
 
-<p><em>Literally a dark history.</em></p>
-
-<p>Muttering this, Liu slowed as he reached the entrance to another exhibition hall.</p>
+<p><em>Literally a dark history.</em></p> <p>Muttering this, Liu slowed as he reached the entrance to another exhibition hall.</p>
 
 <p>The very person who had changed him so much was standing right there.</p>
 
@@ -240,7 +238,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That was why, when Yeehyeon told him he wanted to take this trip together, Liu was speechless for a while. It held a significance too immense for words.</p>
 
-<p>First, he was deeply moved that Yeehyeon had reached a point where he could follow through on a trip his family had planned during happier times.</p>
+<p>First, he was deeply moved by how much Yeehyeon had grown and overcome his past — enough to decide to go through with the trip he'd planned with his family in happier times.</p>
 
 <p>And then — the fact that he himself had been chosen as the companion for that journey stirred a complex wave of emotion within him.</p>
 
@@ -292,7 +290,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Nice to meet you. I'm Yeehyeon."</p>
 
-<p>"Ih — ..."</p>
+<p>"Yeeh— ..."</p>
 
 <p>After shaking Felix's hand, Yeehyeon turned to introduce himself to his wife as well — only to be met with a look of confusion on her face.</p>
 
@@ -362,7 +360,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even when Yeehyeon's work looks strange at first glance, that's never all there is to it. It's imbued with a warm perspective on people and a hopeful expectation that doesn't give up on the future. Schiele and Yeehyeon are artists with entirely different colors."</p>
 
-<p>Liu felt grateful to her. He could have said those words to Yeehyeon himself — but sometimes, one sentence from a near-stranger resonates more deeply than ten from someone very close. Everyone has had that experience.</p>
+<p>Liu felt so grateful to her that he wanted to treat her to a meal. Of course, he could have said those words to Yeehyeon himself — but sometimes, one sentence from a near-stranger resonates more deeply than ten from someone very close. Everyone has moments like that.</p>
 
 <p>"I feel encouraged hearing you say that. Thank you. I'll definitely think of this whenever I feel lost."</p>
 
@@ -880,7 +878,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When Liu handed over the shopping bag, now filled with all her items, the woman thanked him again and again.</p>
 
-<p>"Thank you. This would have taken me twice as long on my own."</p>
+<p>"Thank you. It would've taken me several times longer on my own."</p>
 
 <p>"Not at all. It was nothing."</p>
 
@@ -996,7 +994,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Not as good as Seo Yeehyeon's pheromones."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Startled, Yeehyeon quickly pulled the bouquet away as if hiding it — as though he were afraid the flowers might actually smell like his pheromones.</p>
 
@@ -1008,7 +1006,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Didn't know what?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"That even when Seo Yeehyeon says he dislikes something, his pheromones reveal everything honestly?"</p>
 
@@ -1070,7 +1068,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Of course. I plan on using up quite a lot of energy tonight."</p>
 
-<p>"......"</p>
+<p>“…..”</p>
 
 <p>At the mention of sex, Yeehyeon immediately clamped his mouth shut. It was his strategy of pretending not to have heard.</p>
 
@@ -1158,7 +1156,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought maybe you were just like that because you love me so much."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Seo Yeehyeon, unable to deny it, was unbearably endearing.</p>
 
@@ -1172,7 +1170,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I am."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>A bewildered look came over Yeehyeon's face — the look of someone who'd momentarily lost their words. <em>Why is he admitting it so readily?</em> That was the expression.</p>
 
@@ -1180,7 +1178,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I suppose I still want to be the perfect man in front of you."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>No reaction. A wave of unease prompted Liu to turn back. Yeehyeon was frowning slightly, as if he didn't quite follow what Liu meant. After watching him for a moment, Liu decided to speak his heart and let out a quiet sigh.</p>
 
@@ -1196,7 +1194,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi told me something honest, so should I tell you something honest too?"</p>
 
-<p>"..."</p>
+<p>“……”</p>
 
 <p>"If you looked like you were fine without having sex with me... I think I'd hate that even more."</p>
 
@@ -1262,7 +1260,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're just teasing me. Everything between you and Jun is fine now..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"Oh... it's not?"</p>
 
@@ -1288,7 +1286,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's just because he looks up to me like a hyung..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>This time, Yeehyeon's words trailed off and stopped abruptly. Yeehyeon had been uncertain whether Liu was joking or being serious, but watching his expression harden, he felt he knew the answer.</p>
 
@@ -1330,7 +1328,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I was just thinking you've finally learned how to handle me."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"At first, you seemed like a boy who knew nothing about dating or love. Now you can lift me up and put me down whenever you like."</p>
 
@@ -1340,13 +1338,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you jealous? Is Seo Yeehyeon jealous of my past too?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Instead of answering, Yeehyeon stared back in silence with a look that said he found Liu annoying. Liu decided not to tease him any further. With a soft laugh, he reached out and took Yeehyeon's hand, which was resting loosely on the table.</p>
 
 <p>"What do I know?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"Don't you know how I lived before I met you?"</p>
 
@@ -1446,11 +1444,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"There are certainly many aspects of Schiele's private life that I personally can't agree with. But the audacity to choose a potentially uncomfortable theme, or..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"And the way he expressed it..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Even while speaking, Yeehyeon was constantly organizing his thoughts and carefully choosing his words. After worrying over how to finish his sentence, lightly scratching the stem of his wine glass, Yeehyeon suddenly pressed his lips together and fell completely silent. Then he just looked at Liu across the table.</p>
 
@@ -1524,7 +1522,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I never would have even dared to attempt this trip on my own."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Because the promise that could no longer be kept whole must have felt too heavy.</p>
 
@@ -1540,7 +1538,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But around the middle of the trip, sending each postcard started to feel more like healing."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"And today... I wrote this on the postcard."</p>
 
@@ -1598,7 +1596,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun...."</p>
 
-<p>Kissing each other like that, Yeehyeon suddenly grabbed Liu's wrist. Only then did Liu realize his pheromones were leaking out.</p>
+<p>They kissed like two wolves rubbing their muzzles together in affection, until Yeehyeon suddenly grabbed Liu's wrist. Only then did Liu realize his pheromones were leaking out.</p>
 
 <p>"Ah, sorry."</p>
 
@@ -1702,7 +1700,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You never know. You're special."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"My Diamond Dust."</p>
 
@@ -1730,7 +1728,39 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Make it hard with your hands."</p>
 
-<p>Yeehyeon, who had been scratching Liu's broad, firm chest, swallowed dryly. Then, hesitating, he let his hand trail further down. Tracing the defined lines of Liu's abs, Yeehyeon reached lower. He felt the heavy, flaccid cock hanging there. Beneath it, he gently closed his hand around the firm, full weight of Liu's balls.</p>
+<p>Yeehyeon, who had been scratching Liu's broad, firm chest, swallowed dryly. Then, hesitating, he let his hand trail downward. As he traced the contours of Liu's sharply defined abs, Yeehyeon spoke, his voice tinged with excitement.</p>
+
+<p>"You've gotten... even more muscular."</p>
+
+<p>"Because I've gone from working out three or four times a week to working out every day?"</p>
+
+<p>The daily workout Liu was referring to was sex.</p>
+
+<p>Even while traveling, he followed a forty-minute routine of high-intensity bodyweight exercises every morning, but he didn't count that as a workout. To him, it was simply a part of everyday life, like eating or showering — just as Yeehyeon always made sure to set aside at least an hour a day to draw, even while traveling.</p>
+
+<p>"W-We didn't do it every day."</p>
+
+<p>"What's wrong with every day? When you're with someone you love this much, it'd be stranger to just go to sleep."</p>
+
+<p>Liu tilted his head and kissed his way down Yeehyeon's neck, from his ear to his collarbone.</p>
+
+<p>"Haa, ugh... ha..."</p>
+
+<p>Yeehyeon's chin lifted, his thoughts dissolving into a haze amid the steam.</p>
+
+<p>They hadn't had penetrative sex every time, but they had touched each other every night for forty days. Even on days when they were so exhausted they fell asleep the moment they lay down, they still shared kisses and caresses, if only in the shower. No matter how tired they were, the moment they saw each other naked and became aware of the person beside them, desire would surprisingly stir even in their exhausted bodies. It was almost enough to make him laugh in disbelief.</p>
+
+<p>Besides, whether or not it involved penetration, sex with Liu was anything but monotonous.</p>
+
+<p>He would lift Yeehyeon into his arms, try different positions and angles, and above all, he never seemed to know how to finish quickly. Once he started, he exerted himself until he was drenched in sweat from head to toe. Even Yeehyeon, who was overwhelmed by pleasure alone, ended up utterly exhausted, so it was no wonder that Liu considered sex a workout.</p>
+
+<p>Yeehyeon kept running his hands over Liu's shoulders, now broader with the growth of his deltoids, and the deep contours of his chest and abs. As though carefully inspecting and admiring their shape.</p>
+
+<p>Yeehyeon's own body had become considerably more toned since they'd first met, but next to Liu, he still looked almost boyish. There was no helping it. Yeehyeon was naturally slender and finely built rather than brawny. He wasn't particularly short, and his limbs, fingers, toes, and even the line of his neck were all long and slender.</p>
+
+<p>And yet, no other tall, well-built man besides Liu had ever caught his eye. Nor had he ever felt sexually attracted to any of them. So why was he so drawn to Liu's physique in particular, craving his body like a boy fixated on his first sexual partner?</p>
+
+<p>Running his left hand over Liu's rounded deltoid, Yeehyeon slid his right hand farther down. He felt the heavy, flaccid cock hanging there. Beneath it, he first gently cupped the full weight of Liu's balls.</p>
 
 <p>"Mmm..."</p>
 
@@ -1924,7 +1954,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The next moment, Yeehyeon's calves were hanging in the air.</p>
 
-<p>Yeehyeon was an adult man, but Liu didn't struggle either. Like curling a barbell, he flexed and lifted Yeehyeon into the air without a sound.</p>
+<p>Yeehyeon was a grown man, so lifting him wasn't effortless, but Liu wasn't struggling, either. As though lifting a barbell, he gave a little heave and lifted Yeehyeon into the air with a flex of his biceps.</p>
 
 <p>It was a position where Liu held him up by the backs of his knees, facing forward — knees bent, thighs spread wide open, everything exposed. No matter how one described it, it was the position used to hold someone up to pee.</p>
 
@@ -1966,9 +1996,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>Producing enough slick to overflow from inside him, enough to take an Alpha's huge cock without any lubricant...</em></p>
 
-<p><em>There in the mirror, he could see that this part of his body had taken on another purpose.</em></p>
-
-<p>From behind, Liu pressed his lips close to Yeehyeon's earlobe. He whispered softly, as if sharing a secret.</p>
+<p><em>There in the mirror, he could see that this part of his body had taken on another purpose.</em></p><p>From behind, Liu pressed his lips close to Yeehyeon's earlobe. He whispered softly, as if sharing a secret.</p>
 
 <p>"What happened?"</p>
 
@@ -2116,7 +2144,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not that..."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"I want something else. Something different."</p>
 
@@ -2132,7 +2160,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"...Knotting."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Liu couldn't believe his ears. Slowly, he raised his head from between Yeehyeon's prone thighs. He was no longer smiling.</p>
 
@@ -2160,9 +2188,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even lying prone, Liu stroked the dizzying curve of Yeehyeon's hips — tracing the slender waist and the clean ridge of his back upward. He massaged the balanced shoulders, then gently pulled. Following Liu's lead, Yeehyeon smoothly turned over.</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>Yeehyeon, lying on his back now, was clearly intoxicated by pheromones — but he managed to focus his gaze directly on Liu.</p>
 
@@ -2234,15 +2262,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon looked down at the spot Liu was touching, eyes filling. His lower abdomen — slick and gleaming — pulsed faintly.</p>
 
-<p>"Later... much later... the place where our baby would grow."</p>
+<p>"Later... much later... the womb where our baby would grow."</p>
 
-<p>Liu said it again more simply, then let out an awkward laugh.</p>
+<p>It wasn't that Yeehyeon hadn't been able to respond because he didn't know what a Triangle Zone was, but Liu explained it again in simpler terms. Then he let out an awkward laugh.</p>
 
 <p>"Haha... Of course, only if Yeehyeonie wants it too."</p>
 
 <p>"W-why do you... say it like that?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"Of course I want it too."</p>
 
@@ -2256,7 +2284,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi's snowball."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Liu's thrusting stopped completely. The smile on his sweat-dampened face vanished along with it.</p>
 
@@ -2310,7 +2338,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Kun, look at me."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu lifted his head with difficulty, looking pained. Toward him, Yeehyeon extended his other arm. With a small sigh, Liu leaned his upper body further forward. Yeehyeon wrapped both arms around his neck and pulled him close — chest fully against chest. Stubbornly, Liu's left hand still gripped the base of his cock.</p>
 
@@ -2326,7 +2354,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Yeehyeon's right hand slid down Liu's side. It slipped between their joined lower bodies and gently took hold of the hand clutching the base of Liu's cock. One by one, Yeehyeon began to uncurl each finger.</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu no longer stopped him. Without a word, he looped his right arm behind Yeehyeon's neck and embraced him around the shoulders.</p>
 
@@ -2524,7 +2552,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know they went as far as a fake divorce for me — a Ghost — and did everything they could to protect me. Changing you... they might feel like it made all that effort worthless."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I've explained everything — the time we spent, how we chose to love each other again. The whole process. But they still won't change... I don't know what else to do."</p>
 
@@ -2589,6 +2617,10 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <p>Yeehyeon glanced sideways at Liu. Liu wore that confident expression — the face of someone who believed he could make Yeehyeon cry and lose half his mind even without pheromones — as he pursed his lips and moved closer. Yeehyeon pushed those lips away with his palm.</p>
 
 <p>"When I become a Golden, every time Liu acts this annoying, I'll flood you with pheromones so you can't move a muscle."</p>
+
+<p>Unable to kiss him, Liu wrapped his arms around Yeehyeon's waist instead.</p>
+
+<p>"Do you really think that would be a punishment for me? Really?"</p>
 
 <p>"I'll just give you pheromones, but I won't let you touch me."</p>
 
@@ -2660,7 +2692,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"She couldn't tease you for forty days. You'll have to be prepared when we get back."</p>
 
-<p>Yeehyeon agreed with Liu's joking remark. But as he nodded and smiled, he was missing her — Liu could tell. Yeehyeon knew there were precious people in Yeehyeon's life besides him. And Liu was glad to have matured enough to feel gratitude for that, rather than jealousy.</p>
+<p>Yeehyeon agreed with Liu's joking remark. But as he nodded and smiled, Liu could tell that he missed her. Liu knew there were other people dear to Yeehyeon, and he was glad to have grown enough to feel grateful for that rather than jealous.</p>
 
 <p>The train arrived on schedule. The two tossed their empty cups and boarded.</p>
 
@@ -2702,7 +2734,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Nothing. I just wanted to kiss you."</p>
 
-<p>Perhaps taken slightly off guard, Yeehyeon didn't glance around or scold Liu. He just kept laughing, as if he couldn't stop himself. Liu smiled back as Yeehyeon pushed lightly at his chest, and held onto his hand until the very last moment as he walked away — finally letting go with a trace of reluctance. Yeehyeon shook his head, still smiling, and left the cabin.</p>
+<p>Perhaps Liu's kiss, so unexpected and entirely unprompted, had disarmed him. Yeehyeon didn't glance around or scold him. Instead, he kept chuckling as if to say Liu was incorrigible. Liu caught the hand lightly pushing at his chest and smiled back. He held onto Yeehyeon's hand until the very last moment, then reluctantly let go. Still smiling broadly, Yeehyeon shook his head and left the cabin.</p>
 
 <p>The girl had watched the entire exchange. She didn't appear disappointed that Yeehyeon had a partner. Only the quality of her curiosity had shifted slightly.</p>
 
@@ -2730,7 +2762,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I felt bad that you couldn't try one because of me."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I saw them selling them at the shop on the platform."</p>
 
@@ -2756,7 +2788,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Just because. I don't want to send you back to Paris."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yeehyeon was quiet for a moment. Liu knew what this silence meant. Yeehyeon was a person who conveyed his emotions through silence as much as through words. There was the awkward silence, the protesting silence, the blank silence of a mind gone empty, the silence of deep thought — and then the silence for holding complicated emotions back from spilling over. Like now.</p>
 

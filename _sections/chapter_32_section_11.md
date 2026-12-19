@@ -64,7 +64,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"She couldn't tease you for forty days. You'll have to be prepared when we get back."</p>
 
-<p>Yeehyeon agreed with Liu's joking remark. But as he nodded and smiled, he was missing her — Liu could tell. Yeehyeon knew there were precious people in Yeehyeon's life besides him. And Liu was glad to have matured enough to feel gratitude for that, rather than jealousy.</p>
+<p>Yeehyeon agreed with Liu's joking remark. But as he nodded and smiled, Liu could tell that he missed her. Liu knew there were other people dear to Yeehyeon, and he was glad to have grown enough to feel grateful for that rather than jealous.</p>
 
 <p>The train arrived on schedule. The two tossed their empty cups and boarded.</p>
 
@@ -106,7 +106,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Nothing. I just wanted to kiss you."</p>
 
-<p>Perhaps taken slightly off guard, Yeehyeon didn't glance around or scold Liu. He just kept laughing, as if he couldn't stop himself. Liu smiled back as Yeehyeon pushed lightly at his chest, and held onto his hand until the very last moment as he walked away — finally letting go with a trace of reluctance. Yeehyeon shook his head, still smiling, and left the cabin.</p>
+<p>Perhaps Liu's kiss, so unexpected and entirely unprompted, had disarmed him. Yeehyeon didn't glance around or scold him. Instead, he kept chuckling as if to say Liu was incorrigible. Liu caught the hand lightly pushing at his chest and smiled back. He held onto Yeehyeon's hand until the very last moment, then reluctantly let go. Still smiling broadly, Yeehyeon shook his head and left the cabin.</p>
 
 <p>The girl had watched the entire exchange. She didn't appear disappointed that Yeehyeon had a partner. Only the quality of her curiosity had shifted slightly.</p>
 
@@ -134,7 +134,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I felt bad that you couldn't try one because of me."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I saw them selling them at the shop on the platform."</p>
 
@@ -160,7 +160,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Just because. I don't want to send you back to Paris."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yeehyeon was quiet for a moment. Liu knew what this silence meant. Yeehyeon was a person who conveyed his emotions through silence as much as through words. There was the awkward silence, the protesting silence, the blank silence of a mind gone empty, the silence of deep thought — and then the silence for holding complicated emotions back from spilling over. Like now.</p>
 

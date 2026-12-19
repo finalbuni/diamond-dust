@@ -58,7 +58,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When Liu handed over the shopping bag, now filled with all her items, the woman thanked him again and again.</p>
 
-<p>"Thank you. This would have taken me twice as long on my own."</p>
+<p>"Thank you. It would've taken me several times longer on my own."</p>
 
 <p>"Not at all. It was nothing."</p>
 
@@ -174,7 +174,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Not as good as Seo Yeehyeon's pheromones."</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Startled, Yeehyeon quickly pulled the bouquet away as if hiding it — as though he were afraid the flowers might actually smell like his pheromones.</p>
 
@@ -186,7 +186,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Didn't know what?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>"That even when Seo Yeehyeon says he dislikes something, his pheromones reveal everything honestly?"</p>
 
