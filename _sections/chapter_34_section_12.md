@@ -90,7 +90,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Anyway, I hear these days people don't use pheromones much even between married couples. Just in case they get Bonded and then end up divorcing, that would be a big problem..."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yuni's expression, which had been casual up until that point, gradually grew serious. She lowered her voice to a whisper, as if someone might overhear.</p>
 

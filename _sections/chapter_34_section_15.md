@@ -68,7 +68,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[We're... we're fathers now.]</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>Liu was silent for about thirty seconds. It felt longer than thirty minutes.</p>
 
@@ -138,7 +138,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're having our baby."</p>
 
-<p>[...]</p>
+<p>“………”</p>
 
 <p>"Even if I were to gain something else at a time like this while leaving you alone, I… I don't want to live that kind of life. I didn't propose to you to live like that."</p>
 
@@ -208,7 +208,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's right. I actually wanted one."</p>
 
-<p>[......]</p>
+<p>[……]</p>
 
 <p>"Our baby."</p>
 

@@ -82,7 +82,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"See? You were startled."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yeehyeon, who had been staring up at Liu, forgetting even to blink, frowned.</p>
 
@@ -114,6 +114,6 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Our honeymoon for just the two of us only happens once in a lifetime."</p>
 
-<p>"..."</p>
+<p>“……..”</p>
 
 <p>"Can't our honeymoon last a little longer? Hmm?"</p>

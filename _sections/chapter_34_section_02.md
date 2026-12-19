@@ -54,22 +54,6 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Parang was the son Seo Yeehan and Lim Morae had obtained with great difficulty.</p>
 
-<p>The male Beta and female Alpha had almost given up on having a child after trying for so long. It was Liu and Yeehyeon who had introduced Marcus to them. Since Marcus and Ellen, who were in the same situation, had succeeded in having their son Jonas, Liu and Yeehyeon thought they might be able to help.</p>
-
-<p>They soon began tests to see if they could truly have a baby, and the results brought both joy and sorrow.</p>
-
-<p>Fortunately, Morae also had mature eggs, just like Ellen. However, her uterus was not very developed. The doctor recommended retrieving Morae's eggs and using a surrogate as the primary option.</p>
-
-<p>After much deliberation, the two decided to go with that method.</p>
-
-<p>The immense cost of the entire, far-from-simple process was borne by Mr. Lim, Morae's father.</p>
-
-<p>The very person who had long opposed their relationship — the one who had driven them to flee all the way to Bali — was now willing to cover the costs for their future child. It was an outstretched hand of reconciliation.</p>
-
-<p>The surrogacy procedure was performed in Australia, where it was legal and close to Bali. Mr. Lim traveled to Australia himself to hold his grandson immediately after the birth. Now he was an ordinary grandfather, living with the satisfaction of watching his granddaughter by the East Sea and his grandson in Bali grow up — though he still occasionally insisted on things stubbornly, leaving his children stunned.</p>
-
-<p>In any case, Parang was a miraculous baby who had come to the two of them after such a difficult wait.</p>
-
 <p>The baby's name is Parang. Wave.</p>
 
 <p>Ripples and big waves. Waves. It was a naming choice befitting surfer parents.</p>
@@ -137,6 +121,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <p>He added the murmur, "Look how obvious you are," as if to himself, but it was clearly meant to be heard.</p>
 
 <p>"I know too! Kun and Yeehyeon are newlyweds!"</p>
+
+<p>"See? Even Leo knows."</p>
 
 <p>Leo, sitting next to Seo Yeehan, raised his arm and shouted proudly, leaving Liu and Seo Yeehan no choice but to laugh.</p>
 
@@ -226,7 +212,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If it were your own child, wouldn't it be even more beautiful?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Seo Yeehan's voice held a subtle weight — this wasn't a casual remark. Because of that, Liu couldn't just laugh it off. Seo Yeehan looked at Liu, who was only sipping his coffee, and asked as if he had made up his mind.</p>
 
@@ -250,7 +236,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Still, you know Yeehyeonie wants one, right?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu's hands, wiping the dishes dry with a kitchen towel, paused momentarily. Without turning his head, he replied in a casual tone.</p>
 
@@ -278,7 +264,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I guarantee it — when you see Yeehyeonie and the baby sleeping side by side, you might even cry from happiness, hyung."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>This time, Liu couldn't say anything. Seo Yeehan's words had forced him to imagine it.</p>
 
@@ -306,7 +292,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I can see it so clearly — do you really think Yeehyeonie wouldn't know what hyung is thinking?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"Talk to Yeehyeonie properly. I'm saying this because I'm worried hyung might change the subject even if Yeehyeonie tries to bring it up first."</p>
 

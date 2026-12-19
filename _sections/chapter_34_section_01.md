@@ -228,7 +228,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Well, Kun always holds Yeehyeon too, even though he's not a baby."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Liu was momentarily speechless with surprise.</p>
 

@@ -78,7 +78,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If someone bothers Yeehyeonie, you'd absolutely do that and more."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu couldn't refute Yuni's remark. He raised an eyebrow and shrugged, indicating his agreement. Then he walked over to the mirror hanging on the wall and looked at his reflection.</p>
 
@@ -212,6 +212,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I didn't, but… she guessed the reason you're feeling unwell is because of me."</p>
 
+<p>The air conditioning kept the house pleasantly cool, but even the short walk from the gallery had left him warm. Liu set the cake and his hat down on the sofa and took off his polo shirt first.</p>
+
 <p>"Because of Kun?"</p>
 
 <p>"That I was bothering you too much, making you sick."</p>
@@ -242,7 +244,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not because you're younger; it's because you're the person I love."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"I plan to treat you this way even when we're old, so you'll just have to accept that, Seo Yeehyeon."</p>
 
@@ -288,7 +290,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It feels so intense, I wonder if this is what it feels like after giving birth."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu couldn't say anything. He just stared intently at Yeehyeon. Yeehyeon, who subtly averted his gaze, shrugged his shoulders and picked up the hat again. Then, as if he too was embarrassed, he glanced sideways at Liu and said,</p>
 
@@ -396,7 +398,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Later..."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"Let's do it while you're still wearing that cap."</p>
 

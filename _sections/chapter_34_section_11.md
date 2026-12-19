@@ -162,7 +162,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If you mean our driver, he finished loading everything already and is sitting in the driver's seat?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Only then did Liu glance around the interior of the car. Just as Yuni had said, the vehicle was ready to leave.</p>
 

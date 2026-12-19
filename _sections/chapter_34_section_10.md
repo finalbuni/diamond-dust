@@ -144,7 +144,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[Liu Weikun. Keep your composure. If you get anxious, what will happen to Yeehyeonie?]</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>[In my opinion, it's highly likely this was a sudden occurrence because the pheromone exchange between you two increased after you got married. It means the bond between you has become that much closer.]</p>
 

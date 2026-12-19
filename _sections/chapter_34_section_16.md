@@ -98,6 +98,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"And yet, the moment he found out about the pregnancy, his grin stretched from ear to ear..."</p>
 
+<p>"And what about keeping Yeehyeon's pregnancy a secret for a whole month after finding out?"</p>
+
 <p>"Besides, he didn't confess it to us first; we found out by accident."</p>
 
 <p>Liu, who had flown straight from Hong Kong to Bali the moment he heard the news of the pregnancy, did not tell Yuni or the other staff members even after returning to Hong Kong the next day. They only knew that Yeehyeon had been feeling unwell.</p>

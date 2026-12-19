@@ -106,7 +106,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know."</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>"What Kun does to me can never be hurtful."</p>
 

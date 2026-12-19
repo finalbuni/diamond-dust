@@ -70,7 +70,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even pouring water into the cup was difficult. The moment he cursed and set the fallen cup upright, his back felt warm and heavy.</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>It was Yeehyeon's body heat and weight.</p>
 

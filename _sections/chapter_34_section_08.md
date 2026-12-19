@@ -158,7 +158,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You don't like other people looking at my body? Even when I'm wearing clothes?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yeehyeon firmly pressed his lips together. He stared intently at Liu's face in the mirror, where Liu was grinning. Even with his bottom lip slightly swollen, his partner was devastatingly handsome.</p>
 

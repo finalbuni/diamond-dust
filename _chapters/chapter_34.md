@@ -226,7 +226,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Well, Kun always holds Yeehyeon too, even though he's not a baby."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Liu was momentarily speechless with surprise.</p>
 
@@ -293,22 +293,6 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <p>"Did you? Thank you so much. Please continue to look after our Parang for us."</p>
 
 <p>Parang was the son Seo Yeehan and Lim Morae had obtained with great difficulty.</p>
-
-<p>The male Beta and female Alpha had almost given up on having a child after trying for so long. It was Liu and Yeehyeon who had introduced Marcus to them. Since Marcus and Ellen, who were in the same situation, had succeeded in having their son Jonas, Liu and Yeehyeon thought they might be able to help.</p>
-
-<p>They soon began tests to see if they could truly have a baby, and the results brought both joy and sorrow.</p>
-
-<p>Fortunately, Morae also had mature eggs, just like Ellen. However, her uterus was not very developed. The doctor recommended retrieving Morae's eggs and using a surrogate as the primary option.</p>
-
-<p>After much deliberation, the two decided to go with that method.</p>
-
-<p>The immense cost of the entire, far-from-simple process was borne by Mr. Lim, Morae's father.</p>
-
-<p>The very person who had long opposed their relationship — the one who had driven them to flee all the way to Bali — was now willing to cover the costs for their future child. It was an outstretched hand of reconciliation.</p>
-
-<p>The surrogacy procedure was performed in Australia, where it was legal and close to Bali. Mr. Lim traveled to Australia himself to hold his grandson immediately after the birth. Now he was an ordinary grandfather, living with the satisfaction of watching his granddaughter by the East Sea and his grandson in Bali grow up — though he still occasionally insisted on things stubbornly, leaving his children stunned.</p>
-
-<p>In any case, Parang was a miraculous baby who had come to the two of them after such a difficult wait.</p>
 
 <p>The baby's name is Parang. Wave.</p>
 
@@ -377,6 +361,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <p>He added the murmur, "Look how obvious you are," as if to himself, but it was clearly meant to be heard.</p>
 
 <p>"I know too! Kun and Yeehyeon are newlyweds!"</p>
+
+<p>"See? Even Leo knows."</p>
 
 <p>Leo, sitting next to Seo Yeehan, raised his arm and shouted proudly, leaving Liu and Seo Yeehan no choice but to laugh.</p>
 
@@ -466,7 +452,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If it were your own child, wouldn't it be even more beautiful?"</p>
 
-<p>"......"</p>
+<p>“……”</p>
 
 <p>Seo Yeehan's voice held a subtle weight — this wasn't a casual remark. Because of that, Liu couldn't just laugh it off. Seo Yeehan looked at Liu, who was only sipping his coffee, and asked as if he had made up his mind.</p>
 
@@ -490,7 +476,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Still, you know Yeehyeonie wants one, right?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu's hands, wiping the dishes dry with a kitchen towel, paused momentarily. Without turning his head, he replied in a casual tone.</p>
 
@@ -518,7 +504,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I guarantee it — when you see Yeehyeonie and the baby sleeping side by side, you might even cry from happiness, hyung."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>This time, Liu couldn't say anything. Seo Yeehan's words had forced him to imagine it.</p>
 
@@ -546,7 +532,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I can see it so clearly — do you really think Yeehyeonie wouldn't know what hyung is thinking?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"Talk to Yeehyeonie properly. I'm saying this because I'm worried hyung might change the subject even if Yeehyeonie tries to bring it up first."</p>
 
@@ -742,7 +728,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even pouring water into the cup was difficult. The moment he cursed and set the fallen cup upright, his back felt warm and heavy.</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>It was Yeehyeon's body heat and weight.</p>
 
@@ -866,7 +852,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not your fault."</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>"It must be because it's Diamond Dust."</p>
 
@@ -878,7 +864,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You were just tidying up, and suddenly your heat just hit?"</p>
 
-<p>"......"</p>
+<p>“……….”</p>
 
 <p>"Really?"</p>
 
@@ -924,7 +910,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You said you didn't want it, but you actually did, didn't you?"</p>
 
-<p>"......"</p>
+<p>“……….”</p>
 
 <p>"I knew it."</p>
 
@@ -1078,7 +1064,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I think I've officially hit my rut."</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>"You'll take responsibility, right?"</p>
 
@@ -1182,7 +1168,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know."</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>"What Kun does to me can never be hurtful."</p>
 
@@ -1502,7 +1488,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Didn't act like a beast like this?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu looked down at Yeehyeon, who couldn't answer, and gently tapped his wet cheek with his palm.</p>
 
@@ -1850,7 +1836,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"See? You were startled."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yeehyeon, who had been staring up at Liu, forgetting even to blink, frowned.</p>
 
@@ -1882,7 +1868,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Our honeymoon for just the two of us only happens once in a lifetime."</p>
 
-<p>"..."</p>
+<p>“……..”</p>
 
 <p>"Can't our honeymoon last a little longer? Hmm?"</p>
 </div>
@@ -2036,7 +2022,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You don't like other people looking at my body? Even when I'm wearing clothes?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yeehyeon firmly pressed his lips together. He stared intently at Liu's face in the mirror, where Liu was grinning. Even with his bottom lip slightly swollen, his partner was devastatingly handsome.</p>
 
@@ -2140,7 +2126,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If someone bothers Yeehyeonie, you'd absolutely do that and more."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu couldn't refute Yuni's remark. He raised an eyebrow and shrugged, indicating his agreement. Then he walked over to the mirror hanging on the wall and looked at his reflection.</p>
 
@@ -2274,6 +2260,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I didn't, but… she guessed the reason you're feeling unwell is because of me."</p>
 
+<p>The air conditioning kept the house pleasantly cool, but even the short walk from the gallery had left him warm. Liu set the cake and his hat down on the sofa and took off his polo shirt first.</p>
+
 <p>"Because of Kun?"</p>
 
 <p>"That I was bothering you too much, making you sick."</p>
@@ -2304,7 +2292,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not because you're younger; it's because you're the person I love."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"I plan to treat you this way even when we're old, so you'll just have to accept that, Seo Yeehyeon."</p>
 
@@ -2350,7 +2338,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It feels so intense, I wonder if this is what it feels like after giving birth."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu couldn't say anything. He just stared intently at Yeehyeon. Yeehyeon, who subtly averted his gaze, shrugged his shoulders and picked up the hat again. Then, as if he too was embarrassed, he glanced sideways at Liu and said,</p>
 
@@ -2458,7 +2446,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Later..."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>"Let's do it while you're still wearing that cap."</p>
 
@@ -2612,7 +2600,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[Liu Weikun. Keep your composure. If you get anxious, what will happen to Yeehyeonie?]</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>[In my opinion, it's highly likely this was a sudden occurrence because the pheromone exchange between you two increased after you got married. It means the bond between you has become that much closer.]</p>
 
@@ -2822,7 +2810,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If you mean our driver, he finished loading everything already and is sitting in the driver's seat?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Only then did Liu glance around the interior of the car. Just as Yuni had said, the vehicle was ready to leave.</p>
 
@@ -2990,7 +2978,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Anyway, I hear these days people don't use pheromones much even between married couples. Just in case they get Bonded and then end up divorcing, that would be a big problem..."</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Yuni's expression, which had been casual up until that point, gradually grew serious. She lowered her voice to a whisper, as if someone might overhear.</p>
 
@@ -3314,7 +3302,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>[We're... we're fathers now.]</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>Liu was silent for about thirty seconds. It felt longer than thirty minutes.</p>
 
@@ -3384,7 +3372,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're having our baby."</p>
 
-<p>[...]</p>
+<p>“………”</p>
 
 <p>"Even if I were to gain something else at a time like this while leaving you alone, I… I don't want to live that kind of life. I didn't propose to you to live like that."</p>
 
@@ -3454,7 +3442,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's right. I actually wanted one."</p>
 
-<p>[......]</p>
+<p>[……]</p>
 
 <p>"Our baby."</p>
 
@@ -3551,6 +3539,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <p>"Yes, that was me. I did say that."</p>
 
 <p>"And yet, the moment he found out about the pregnancy, his grin stretched from ear to ear..."</p>
+
+<p>"And what about keeping Yeehyeon's pregnancy a secret for a whole month after finding out?"</p>
 
 <p>"Besides, he didn't confess it to us first; we found out by accident."</p>
 

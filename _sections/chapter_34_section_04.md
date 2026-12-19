@@ -56,7 +56,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not your fault."</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>"It must be because it's Diamond Dust."</p>
 
@@ -68,7 +68,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You were just tidying up, and suddenly your heat just hit?"</p>
 
-<p>"......"</p>
+<p>“……….”</p>
 
 <p>"Really?"</p>
 
@@ -114,7 +114,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You said you didn't want it, but you actually did, didn't you?"</p>
 
-<p>"......"</p>
+<p>“……….”</p>
 
 <p>"I knew it."</p>
 
@@ -268,7 +268,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I think I've officially hit my rut."</p>
 
-<p>"......"</p>
+<p>“………”</p>
 
 <p>"You'll take responsibility, right?"</p>
 

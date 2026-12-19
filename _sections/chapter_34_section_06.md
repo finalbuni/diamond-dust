@@ -74,7 +74,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Didn't act like a beast like this?"</p>
 
-<p>"......"</p>
+<p>“……..”</p>
 
 <p>Liu looked down at Yeehyeon, who couldn't answer, and gently tapped his wet cheek with his palm.</p>
 
