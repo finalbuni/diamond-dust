@@ -153,7 +153,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then there's nothing within you preventing you from painting again."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"She asked you to take your time and focus only on whether you want to paint again. Manager Han spoke as though she would leave the decision to Seo Yeehyeon-ssi. But frankly, I won't."</p>
 
@@ -181,7 +181,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Suki Kim."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The boat, which had seemed about to lose its balance, strike a rock, and capsize, stopped. The current stopped. The boat hung motionless with its bow raised, and the droplets that had scattered in every direction froze in midair. I couldn't move, as though fixed in a photograph.</p>
 

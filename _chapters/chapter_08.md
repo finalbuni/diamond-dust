@@ -11,7 +11,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 <div id="section-1" class="hybrid-section" data-section="1">
 <!-- Chapter 8 — The Offer -->
 
-<p>I had assumed this dinner would be just the two of us-Manager Han and me-but parked along the curb of the two-lane road leading to the restaurant entrance was a white SUV with an elegant design reminiscent of a sleek sports car, its hazard lights blinking.</p>
+<p>I had assumed this dinner would be just the two of us — Manager Han and me — but parked along the curb of the two-lane road leading to the restaurant entrance was a white SUV with an elegant design reminiscent of a sleek sports car, its hazard lights blinking. If I remembered correctly, one of the two cars of his I'd seen so far was the same model.</p>
 
 <p>The driver who got out to hand over his keys for valet parking was, unsurprisingly, him. The parking attendant who rushed to the driver's side instinctively looked up, startled by his height, before quickly averting their gaze — realizing they had been rude to a guest.</p>
 
@@ -85,7 +85,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Juhani hyung and Yuni nuna are running late... Should I call them?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The brittle silence that settled over the room made my hand freeze halfway through pulling my phone from my jeans pocket.</p>
 
@@ -113,9 +113,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>At least his expression was no longer as indifferent as it had seemed at first. Still, heat rushed to my face — because sure enough, as had just been pointed out, I'd behaved exactly like a kid.</p>
 
-<p><em>"Do you really want to do that with someone ten years younger than you?"</em></p>
-
-<p>The words he had once said to Inwu hyung surfaced without warning. The implication was clear: someone ten years younger wasn't the sort of person he'd consider in that way. Which meant either I was an exception — or what happened that night had truly been nothing more than emergency first aid. It had to be one or the other.</p>
+<p><em>"Do you really want to do that with someone ten years younger than you?"</em> The words he had once said to Inwu hyung surfaced without warning. The implication was clear: someone ten years younger wasn't the sort of person he'd consider in that way. Which meant either I was an exception — or what happened that night had truly been nothing more than emergency first aid. It had to be one or the other.</p>
 
 <p>How had my thoughts wandered all the way here from the embarrassment of leaving behind the jujubes and ginseng? There was no logic to the path they'd taken.</p>
 
@@ -129,11 +127,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How about painting again?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
-<p>The strength left my hand and the cup slipped. I caught it just before it fell and set it down on the table. Without thinking, my eyes went to Manager Han — no. Teacher.</p>
-
-<p>Teacher clasped my hand gently but firmly, a faint smile on her face. She had known this conversation was coming — more than that, she had known this entire dinner had been arranged for it. Suddenly I understood why nuna and hyung hadn't been invited.</p>
+<p>The strength left my hand and the cup slipped. I caught it just before it fell and set it down on the table. Without thinking, my eyes went to Manager Han — no, Teacher. Teacher clasped my hand gently but firmly, a faint smile on her face. She had known this conversation was coming — more than that, she had known this entire dinner had been arranged for it. Suddenly I understood why nuna and hyung hadn't been invited.</p>
 
 <p>Paint again.</p>
 
@@ -159,9 +155,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's true that Phantom's finances have strengthened considerably over the last year or two — but that's largely down to the success of our flagship artists, Shushu among them. We still haven't found anyone expected to follow in their footsteps, let alone surpass them. That's a serious problem. We've searched everywhere — university graduation shows, small café galleries out in the provinces, social media. Manager Han and I have combed through all of it like maniacs, but finding genuinely interesting artists just isn't easy."</p>
 
-<p><em>Tap, tap.</em></p>
-
-<p>He tapped his index fingers together as though punctuating a brief pause, then looked at me — a gaze that felt like he was pinning me against the wall.</p>
+<p><em>Tap, tap.</em> He tapped his index fingers together as though punctuating a brief pause, then looked at me — a gaze that felt like he was pinning me against the wall.</p>
 
 <p>"I've taken the long way around, but what I'm saying is this: I expect you, Seo Yeehyeon-ssi, to become that kind of artist."</p>
 
@@ -187,7 +181,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Director Liu owns that painting you did years ago, doesn't he? The one that won a prize in the contest."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Slowly, I raised my head and turned toward Teacher.</p>
 
@@ -205,7 +199,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If it takes a portfolio of twenty-plus pieces to judge an artist's talent or potential... then you should give up on making a living as an art dealer."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I know that sounded a little obnoxious, but my point is that one piece was enough. Especially if you painted it when you were sixteen."</p>
 
@@ -227,17 +221,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Just when it seemed he'd decided to exercise a little patience, he spoke again in that prickly tone, drawing a sharp look from Teacher.</p>
 
-<p>His words might have been true in a general sense. I wasn't forty or fifty. I wasn't even twenty-five yet. Maybe I was too young to be calling something "ancient history."</p>
-
-<p>If people knew about me—about how I'd cut away a part of myself that had rotted from being shackled to the past and gone on living without it—they might click their tongues and call me weak-willed. They might say I'd lost my passion far too soon.</p>
+<p>His words might have been true in a general sense. I wasn't forty or fifty. I wasn't even twenty-five yet. Maybe I was too young to be calling something "ancient history." If people knew about me—about how I'd cut away a part of myself that had rotted from being shackled to the past and gone on living without it—they might click their tongues and call me weak-willed. They might say I'd lost my passion far too soon. </p>
 
 <p>But in truth, many of the people around me had cut themselves free from pasts that threatened to destroy a part of who they were, moving forward even as they sacrificed things, even as they bled.</p>
 
-<p>I wanted to find that kind of courage too. I wanted to live in the light of the present.</p>
-
-<p>But everyone moves at their own pace.</p>
-
-<p>What I wanted was to move forward at the pace that suited me, from where I stood now—not to imitate others just so I could look like I was doing the same thing.</p>
+<p>I wanted to find that kind of courage too. I wanted to live in the light of the present. But everyone moves at their own pace. What I wanted was to move forward at the pace that suited me, from where I stood now—not to imitate others just so I could look like I was doing the same thing.</p>
 
 <p>"Yeehyeon-ah, what Director Liu and I want you to focus on is just one thing: whether you still want to paint. If it's not that you lost the desire to paint, but simply that you decided not to... then couldn't that decision change someday? You don't have to answer now. Take all the time you need."</p>
 
@@ -249,23 +237,15 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Neither of them interrupted. They simply waited for me to continue.</p>
 
-<p>"I've been away from it for too long. And while I was letting painting go, my affection for it... my passion for it... those things naturally faded. I've spent all this time thinking I'd probably never paint again, so..."</p>
+<p>"I've been away from it for too long. And while I was letting painting go, my affection for it... my passion for it... those things naturally faded. I've spent all this time thinking I'd probably never paint again, so... I can't even imagine myself painting anymore."</p>
 
-<p>I lowered my eyes.</p>
-
-<p>"I can't even imagine myself painting anymore."</p>
-
-<p>I had never explained my current circumstances—or the path that had led me here—in detail to either Teacher or him. Given that, this was the most honest explanation I could give. Anything more would have required either a lie or a confession, and right now, I wanted neither.</p>
+<p>I had never explained my current circumstances — or the path that had led me here — in detail to either Teacher or him. Given that, this was the most honest explanation I could give. Anything more would have required either a lie or a confession, and right now, I wanted neither.</p>
 
 <p>"Thank you for being so honest with us. We weren't expecting a positive answer today, either. It's a sudden offer. No one's going to change their mind on the spot. Especially not if you've already spent a long time sorting out your feelings about painting in your own way."</p>
 
 <p>Teacher had been gently patting the back of my hand. Now she clasped my hand firmly in both of hers.</p>
 
-<p>"But Yeehyeon-ah... what if you tried painting again? When Director Liu first brought it up..."</p>
-
-<p>She hesitated for a moment.</p>
-
-<p>"To be honest, I felt grateful to Director Liu."</p>
+<p>"But Yeehyeon-ah, when Director Liu suggested that you try painting again... to be honest, I was grateful to him."</p>
 
 <p>A flicker of emotion crossed Teacher's face as she looked at me.</p>
 
@@ -275,9 +255,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I didn't need to hear the details of why Teacher felt grateful to him.  The more grateful she was to him, the more apologetic I felt toward her.</p>
 
-<p>I could no longer object. But agreeing was just as difficult.</p>
-
-<p>Afraid that even the smallest nod might give her hope I didn't mean to offer, I kept my gaze fixed on our joined hands and bit down lightly on my lower lip.</p>
+<p>I could no longer object. But agreeing was just as difficult. Afraid that even the smallest nod might give her hope I didn't mean to offer, I kept my gaze fixed on our joined hands and bit down lightly on my lower lip.</p>
 
 <p>The faint sound of rain had begun to mingle with the steady hum of the air conditioner. As if on cue, all three of us looked out the window almost simultaneously. Outside, rain streaked the window. Before we'd noticed, dusk had deepened into darkness.</p>
 
@@ -495,7 +473,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then there's nothing within you preventing you from painting again."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"She asked you to take your time and focus only on whether you want to paint again. Manager Han spoke as though she would leave the decision to Seo Yeehyeon-ssi. But frankly, I won't."</p>
 
@@ -523,7 +501,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Suki Kim."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The boat, which had seemed about to lose its balance, strike a rock, and capsize, stopped. The current stopped. The boat hung motionless with its bow raised, and the droplets that had scattered in every direction froze in midair. I couldn't move, as though fixed in a photograph.</p>
 
