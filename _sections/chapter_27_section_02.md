@@ -65,9 +65,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Aren't you cold?"</p>
 
-<p>Yeehyeon asked carefully, his nose resting against Liu’s neck. Liu replied firmly, rubbing slow circles over his shoulder.</p>
+<p>"Thanks to someone keeping me warm all night. Not at all."</p>
 
-<p>"Not at all. Thanks to someone keeping me warm all night."</p>
+<p>Yeehyeon had asked carefully, his nose resting against Liu's neck. Liu answered firmly, rubbing slow circles over his shoulder.</p>
 
 <p>"Then why won't you look at me?"</p>
 
@@ -77,7 +77,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Finding it strange that someone like him would say that, Yeehyeon lifted his face and looked up at him with a smile.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Yeehyeon thought he understood what the man before him — possessing a strong, powerful body, more than enough financial and social weight to protect himself — was afraid of, given his reluctance to answer.</p>
 
@@ -87,7 +87,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"We agreed not to hide things anymore."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>His thick eyelashes fluttered rapidly. After blinking a few times, he slowly lifted his eyelids. The one looking back at Yeehyeon was still Liu.</p>
 
@@ -115,11 +115,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I don't know what other people would say if they saw this. But to me… it's so beautiful."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Don't hide it. It's pretty."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"It's like a snowball."</p>
 
@@ -275,7 +275,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm planning to stay here. Didn't we agree to that last night?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>He clearly remembered him murmuring something like that.</p>
 

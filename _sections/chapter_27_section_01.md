@@ -75,7 +75,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Is that… perfume I smell?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>At his cautious question, Yeehyeon pulled back and instinctively raised his arm to smell himself.</p>
 
@@ -129,7 +129,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"For the first few months… I couldn't even go down to the basement."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"I even thought about moving to a hotel or another apartment."</p>
 
@@ -149,7 +149,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm staying in a room on the fourth floor, and there's a friend next door who's from Hong Kong."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"He's shown some interest in me…"</p>
 
@@ -157,7 +157,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I told him I had a boyfriend. I felt like I needed to draw a line."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Did I lie?"</p>
 
@@ -175,7 +175,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>After long abstinence, the one he loved was right before him. That alone was more than enough reason for his entire body to ignite in an instant. His young, healthy body could not be satisfied with simply looking at him and hearing his voice.</p>
 
-<p>The time that had passed hadn't been filled with noble spiritual asceticism. Each day had simply been reality. The way he kissed, the weight pressing against his back and chest, the curves of his body that Yeehyeon's hands had traced, the heavy swing and rigid heat of his erection, the sensation of being forced open inside as he pressed in, the throbbing contraction and expansion of the knot that made his whole body pulse as if holding a large heart within him — he had touched himself thinking of those things more than once.</p>
+<p>All that time. Even when he felt so lost that it seemed he'd lost the will to live itself, he still grew hungry when mealtimes came around, and no matter how long he tossed and turned, he eventually fell asleep. And as his life gradually grew more stable, his sexual desire, like his appetite and need for sleep, returned to its natural rhythm.</p>
+
+<p>The time that had passed hadn't been filled with noble spiritual asceticism. Each day had simply been reality.</p>
+
+<p>The way he kissed, the weight pressing against his back and chest, the curves of his body that Yeehyeon's hands had traced, the heavy swing and rigid heat of his erection, the sensation of being forced open inside as he pressed in, the throbbing contraction and expansion of the knot that made his whole body pulse as if holding a large heart within him — he had touched himself thinking of those things more than once.</p>
 
 <p>He didn't consider that shameful. Feeling desire didn't mean wanting to rub himself against just anyone passing by.</p>
 
@@ -219,7 +223,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How is it?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Am I… still giving off pheromones right now?"</p>
 
@@ -239,7 +243,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I saw it too. The diary."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Liu turned around wearing an expression more stunned than if he had heard it from Choi Inwu or Shushu.</p>
 
@@ -257,7 +261,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Awi, who had believed Yeehyeon had followed him without knowing about Diamond Dust or the pheromones, felt confused. But Yeehyeon had no reason to waver. He didn't want to waver anymore.</p>
 
@@ -295,7 +299,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I told you back then. Even if you didn't accept it, I had no choice but to give myself to you."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Pressed against his chest, feeling the beat of his heart and the warmth of his breath against his ear, Yeehyeon wrapped his arms around Liu's back.</p>
 
@@ -321,7 +325,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"So… that's what you meant."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>This time, Liu added a wry smile over his complicated expression as he stroked Yeehyeon's bare shoulder.</p>
 
@@ -349,7 +353,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Now that I know about pheromones, we won't be able to lie to each other about our desires."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Right now, Awi's… it's really strong."</p>
 
@@ -395,7 +399,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>They wrapped their arms around each other, lower garments hooked over their thighs, twisting and rocking to press even closer. It was in no way elegant. It was the complete opposite of nobility or restraint.</p>
 
-<p>Now he understood why he could speak obscene words he had never even clearly pictured in his own mind, and openly demand hidden desires without being led there. He wanted that liberation again — all the acts people spoke of as forbidden, wrong, or improper, yet couldn't stop being curious about, that some secretly indulged in their own bedrooms. He wanted all of those things with Liu. He wanted every last tremor of his muscles to be his alone.</p>
+<p>Now he understood why he could speak obscene words he had never even clearly pictured in his own mind, and openly demand hidden desires without being led there. </p>
+
+<p>He wanted that liberation again — all the acts people spoke of as forbidden, wrong, or improper, yet couldn't stop being curious about, that some secretly indulged in their own bedrooms. He wanted all of those things with Liu. He wanted every last tremor of his muscles to be his alone.</p>
 
 <p>"Mmm. Ah-hah. Mmm."</p>
 
@@ -565,7 +571,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Am I like that too?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"When Awi stimulates me inside, do my pheromones also go wild?"</p>
 
@@ -595,7 +601,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Liu spread his own thighs wider, settling into a position that supported Yeehyeon's buttocks on either side. Instead of positioning the head at Yeehyeon's opening, he slid his cock between his thighs.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>That friction was stimulating enough in its own way, and Liu's slow, undulating movements sent flutters deep inside, but it wasn't what Yeehyeon had been expecting.</p>
 
@@ -611,7 +617,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Fill me inside."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>He paused his hip movements for a moment, looked down at Yeehyeon, then kissed his ankles and calves several times before sliding against his inner thighs again.</p>
 
@@ -649,7 +655,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The Seo Yeehyeon you love wants this."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>He raised his head and met Yeehyeon's eyes. Yeehyeon now understood — at least theoretically — just how immense and absolute the force Liu, exposed to pheromones he couldn’t block and still resisting them, was fighting against truly was.</p>
 
@@ -671,7 +677,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It was shabby and unimpressive. I was terrified."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"I tried to take you, even at the cost of destroying myself — in some distorted way, by surrendering most miserably to the Alpha instinct I had kept refusing to accept. I don't think that speaks to the depth of love. And I won't hide behind pheromones as an excuse for it either."</p>
 
@@ -737,7 +743,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I did…. Even when I hated you the most, the heat you planted in my body never faded… I resented Awi for it…."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Even while exchanging such disordered confessions, Awi looked at Yeehyeon as if he had never heard a more pure declaration of love. Or perhaps it was an expression of self-reproach, deep in his bones, as if he were personally taking responsibility for every moment of loneliness Yeehyeon had endured in this unfamiliar city.</p>
 
@@ -943,7 +949,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Is it okay if everything comes out? Does that have… no bearing on things?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Only then did Liu, realizing what Yeehyeon was worried about, knit his brow fiercely. He planted his knees and lunged for Yeehyeon's lips.</p>
 
