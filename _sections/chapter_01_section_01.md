@@ -43,7 +43,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The surfer you're admiring right now has seven years of surfing experience, and her swimming experience — well, you can just assume she's been floating in the ocean since she learned to walk. Now what about all of you?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>They were beginners handling a board for the first time today, practicing paddling by lying face-down on styrofoam boards placed on the sand and churning their arms.</p>
 

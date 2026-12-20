@@ -177,7 +177,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then that bastard must not have actually slept with me."</p>
 
-<p>A faint smile lingered at the corners of his lips — the kind that meant he knew he'd won that round, and was quietly pleased about it.</p>
+<p>A smile still lingered at the corners of his lips. There was something less than innocent about it. It was the kind of smile worn by someone who, rather than taking offense at another person's rudeness, was amused to have discovered a weakness.</p>
 
 <p>There were about ten steps between us. I considered going in first and leaving the two of them to their exchange, but he was, after all, the owner of the place I'd come to work at.</p>
 
@@ -451,7 +451,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It came out like a muttered complaint — as though he found it inconvenient.</p>
 
-<p>Since he hadn't made any direct proposition, I couldn't find a reason to react. He didn't seem to expect one, either.</p>
+<p>Ever since I'd seen him at the main entrance, he'd been acting as though — how should I put it? — he was trying to flirt with me. But more than half of it seemed like a joke, and since he hadn't made any direct proposition, I couldn't find any particular reason to react. He didn't seem to expect a reaction from me, either. From the beginning, the man had been doing all the talking and amusing himself.</p>
 
 <p>"I'd like Yeehyeon-ssi to recommend one piece. What do you think would be good? Something relaxing."</p>
 

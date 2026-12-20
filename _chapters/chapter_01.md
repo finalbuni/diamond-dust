@@ -41,7 +41,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The surfer you're admiring right now has seven years of surfing experience, and her swimming experience — well, you can just assume she's been floating in the ocean since she learned to walk. Now what about all of you?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>They were beginners handling a board for the first time today, practicing paddling by lying face-down on styrofoam boards placed on the sand and churning their arms.</p>
 
@@ -247,7 +247,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It's not that I couldn't understand what they felt — wanting her to live a life without a single blemish in the eyes of others.</p>
 
-<p>The problem was that Morae cared more about a life with Yeehan than a flawless reputation.</p>
+<p>The problem was that Morae herself wanted a life with Yeehan more than an uncomplicated life that met everyone else's expectations.</p>
 
 <p>The next problem was that her family was absolutely convinced she would regret her current choice.</p>
 
@@ -477,7 +477,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"No, it's not that… How about working for me instead? You're completely my type."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>I couldn't grasp what she meant and could only move my lips slightly.</p>
 

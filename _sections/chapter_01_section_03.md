@@ -63,7 +63,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It's not that I couldn't understand what they felt — wanting her to live a life without a single blemish in the eyes of others.</p>
 
-<p>The problem was that Morae cared more about a life with Yeehan than a flawless reputation.</p>
+<p>The problem was that Morae herself wanted a life with Yeehan more than an uncomplicated life that met everyone else's expectations.</p>
 
 <p>The next problem was that her family was absolutely convinced she would regret her current choice.</p>
 

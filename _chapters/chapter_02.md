@@ -291,7 +291,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'll handle Artist Yoon from here. Here — the present I brought."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The Teacher positioned me in front of her, placed both hands on my shoulders from behind, and gently pushed me forward a step. The person who suddenly found herself face-to-face with me at close range simply looked up at me without a word. Her expression showed she hadn't grasped the situation. Mine wasn't much different.</p>
 
@@ -465,7 +465,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>Ah, so this was the gallery Director that Juhan-ssi had mentioned. The one who scared Juhan-ssi with rumors about ghosts haunting the basement storage.</em></p>
 
-<p>He was very tall, lean in the way that makes height look effortless rather than heavy. His face suggested a foreigner at first glance, but something faintly Eastern lay beneath it.</p>
+<p>He was exceptionally tall. His physique was impressive too, but his sleek build kept him from looking bulky despite his imposing height and broad shoulders. At first glance, his features made me wonder if he was a foreigner, but up close, there was a subtle East Asian quality to them.</p>
 
 <p>"Why are you only just arriving now?"</p>
 
@@ -577,7 +577,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"We've been barely hanging on by a thread this whole time! And Director, I think the current schedule is quite inhumane, don't you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The man pressed his lips together as if resigned and shrugged his shoulders. Everyone's expectant gaze — everyone's except his — fell on me. Pausing with my bag strap halfway over my shoulder, I looked at each of their faces in turn, unable to find words.</p>
 
@@ -771,7 +771,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then that bastard must not have actually slept with me."</p>
 
-<p>A faint smile lingered at the corners of his lips — the kind that meant he knew he'd won that round, and was quietly pleased about it.</p>
+<p>A smile still lingered at the corners of his lips. There was something less than innocent about it. It was the kind of smile worn by someone who, rather than taking offense at another person's rudeness, was amused to have discovered a weakness.</p>
 
 <p>There were about ten steps between us. I considered going in first and leaving the two of them to their exchange, but he was, after all, the owner of the place I'd come to work at.</p>
 
@@ -1045,7 +1045,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It came out like a muttered complaint — as though he found it inconvenient.</p>
 
-<p>Since he hadn't made any direct proposition, I couldn't find a reason to react. He didn't seem to expect one, either.</p>
+<p>Ever since I'd seen him at the main entrance, he'd been acting as though — how should I put it? — he was trying to flirt with me. But more than half of it seemed like a joke, and since he hadn't made any direct proposition, I couldn't find any particular reason to react. He didn't seem to expect a reaction from me, either. From the beginning, the man had been doing all the talking and amusing himself.</p>
 
 <p>"I'd like Yeehyeon-ssi to recommend one piece. What do you think would be good? Something relaxing."</p>
 

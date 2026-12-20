@@ -119,7 +119,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"No, it's not that… How about working for me instead? You're completely my type."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>I couldn't grasp what she meant and could only move my lips slightly.</p>
 
