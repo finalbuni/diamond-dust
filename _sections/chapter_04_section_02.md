@@ -83,7 +83,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then go ahead and say it. Inwu hyung."</p>
 
-<p>The table wasn't very wide; Inwu hyung’s face, leaning forward from directly across, was quite close. It was a face that wore its eagerness too openly to let down.</p>
+<p>The table wasn't very wide, so the face of Inwu... hyung, leaning forward from directly across from me, was quite close. It was a face that wore its eagerness too openly to disappoint.</p>
 
 <p>"Inwu hyung... you're a doctor by trade, right?"</p>
 
@@ -103,7 +103,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Though a specialist, the Director, Yuni nuna, and Juhani hyung had filled in the rest: a born slacker of a doctor who spent most of his time out enjoying himself, belonging to a small general hospital where his parents served as director and deputy director respectively.</p>
 
-<p>Phantom had aggressively marketed him as a "doctor-painter," and it had worked — his pieces sold out almost as soon as they were hung. Both of his parents were passionate collectors, so he'd grown up surrounded by art. He'd been painting as a hobby for years before the Director suggested he enter the art market. He might not have been a full-time artist, but the fact that he sold his work for money already made him a professional.</p>
+<p>Phantom had aggressively marketed him as a "doctor-painter," and the strategy had made him quite a popular artist — his pieces sold almost as soon as they were hung.</p>
+
+<p>Both of his parents were passionate art collectors, so he'd grown up surrounded by art. He'd been painting as a hobby for years before the Director suggested he enter the art market. He might not have been a full-time artist, but the fact that he sold his work for money already made him a professional.</p>
 
 <p>Remembering that I'd once recommended one of his own paintings back to him at the VIP opening, I felt heat rise to my face. I downed my wine to suppress it, and when my glass was empty for the second or third time, Inwu hyung reached into the steel ice bucket beside the table and refilled it for me.</p>
 
@@ -179,7 +181,8 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Inwu hyung served a dish onto my plate — Iberico pork jowl, slow-cooked at low temperature for a long time.</p>
 
-<p>"Don't let appearances fool you, ssaem. He's got substance. He does part-time work at a moving company," nuna said, chewing on a slice of melon topped with thinly sliced jamón.</p>
+<p>"Ssaem, he's more capable than he looks. He does part-time work at a moving company."</p>
+<p>Nuna said this while chewing on a slice of melon topped with thinly sliced jamón.</p>
 
 <p>Inwu hyung looked at me with wide eyes, as if genuinely surprised, then slowly scanned my upper body above the table.</p>
 
@@ -381,7 +384,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I come up for a moment?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I have some things to pick up from Manager Han's place."</p>
 
@@ -419,7 +422,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Those drawings you used to make — could I see some of them?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Unlike the indifference he'd shown after asking about my height, this question was sincere. I had never expected that the person who had been so consistently cold — almost hostile — toward me would be curious about my work of all things.</p>
 
@@ -453,7 +456,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You haven't dated much, have you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>It was a relief that he'd moved on from the subject of my paintings, but relationships weren't exactly a comfortable topic either.</p>
 
@@ -469,7 +472,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What about you, Director?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He was talking to someone sitting directly across from him — and yet he frowned as though my responding had genuinely caught him off guard.</p>
 
