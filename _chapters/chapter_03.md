@@ -95,7 +95,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How much extra are you willing to pay?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>When he turned around, a small-framed woman was looking up at him. Her jet-black bob, cut sharply as if with a blade, and the sunglasses she wore indoors in the middle of winter were striking. She wasn't particularly tall, but the heels of her lace-up boots brought her lips level with the tip of Juhan's nose.</p>
 
@@ -133,7 +133,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Outing."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>She stared at him in silence for a moment. Then she crossed her arms and asked the next question.</p>
 
@@ -173,7 +173,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It had already been two weeks since I helped with the VIP opening of Phantom's new exhibition.</p>
 
-<p>For a few days afterward, it felt like my feet were barely touching the ground, as if I'd briefly stepped into another world. But as I stayed busy juggling work at the moving company and helping out at the Teacher's house, the sense of unreality slowly settled back into place. Golden Alphas, paintings worth ten million won apiece, champagne parties with delicate finger foods almost too beautiful to eat — even the feeling that such a world truly existed somewhere was growing faint.</p>
+<p>For a few days afterward, it felt like my feet were barely touching the ground, as if I'd briefly stepped into another world. But as I stayed busy juggling work at the moving company and helping out at the Teacher's house, my sense of reality gradually returned.</p>
+
+<p>Golden Alphas, paintings worth ten million won apiece, champagne parties with delicate finger foods almost too beautiful to eat — even the feeling that such a world truly existed somewhere was growing faint.</p>
 
 <p>I had received a message from Yuni nuna through the Teacher on Wednesday. I hadn't expected her invitation to have a beer with her and Juhani hyung on Saturday — but I was glad for it.</p>
 
@@ -229,7 +231,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But as it turned out, Baek Yuni had already left all that gallery suffering behind — that was ancient history. By then she was already pulling a solid salary at Phantom and doing well for herself. She was worked to the bone because they were so short-staffed, but the shoebox goshiwon was long behind her."</p>
 
-<p>Yuni nuna followed Juhani hyung's aggrieved complaint with a teasing grumble: "When Phantom was growing so fast back then, they were desperate for staff — otherwise I probably wouldn't have let you interview there. Funny how things work out...."</p>
+<p>"When Phantom was growing so fast back then, they were desperate for staff — otherwise I probably wouldn't have let you interview there. Ah, timing...."</p>
+
+<p>Yuni nuna's playful grumbling followed Juhani hyung's aggrieved complaint.</p>
 
 <p>In the meantime, other tables had cleared out, and only the owner's acquaintances near the entrance and the three of us remained in the bar. They seemed to be involved in some kind of bet, because a sudden cheer and a disappointed groan erupted at the same moment. The cat must have been startled by the noise — it perked up its ears and burrowed further into hyung's arms.</p>
 
@@ -267,7 +271,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"First of all... I'm really grateful for the offer. It means a lot that you see me that way. But I don't have much experience, so I'm not sure how useful I'd actually be...."</p>
 
-<p>The offer was unexpected — and yet genuinely welcome. But I also doubted whether I could contribute much as an employee in a professional space like a gallery.</p>
+<p>Just as when I'd heard from the Teacher that the two of them wanted to see me outside of work, the offer was unexpected — and yet genuinely welcome. But I also doubted whether I could contribute much as an employee in a professional space like a gallery.</p>
 
 <p>"Actually... Manager Han suggested I try working as a live-in helper."</p>
 
@@ -315,7 +319,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't worry about that at all. That man has had his share of ups and downs in life, so he doesn't trust people easily — but honestly, he's on your side. He's a Golden Alpha, so he trusts his instincts completely. If he disliked you, he wouldn't have let you into Phantom in the first place. And if he really disliked you, why would he have asked Manager Han so many questions about you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Seeing my stiff expression — perhaps mistaking it for displeasure — hyung made an 'oops' face and quickly corrected himself.</p>
 
@@ -351,9 +355,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon!"</p>
 
-<p>I was just entering the alley that led straight from the crosswalk to the apartment when someone called my name. I turned reflexively toward the sound and saw the Teacher smiling at me from the passenger seat of a sleek white SUV. I smiled back instinctively and started walking toward the car — but over the Teacher's shoulder, I caught sight of the person in the driver's seat.</p>
-
-<p>Phantom's Director.</p>
+<p>I was just entering the alley that led straight from the crosswalk to the apartment when someone called my name. I turned reflexively toward the sound and saw the Teacher smiling at me from the passenger seat of a sleek white SUV. I smiled back instinctively and started walking toward the car — but over the Teacher's shoulder, I caught sight of Phantom's Director sitting in the driver's seat.</p>
 
 <p>Even though I hadn't done anything wrong, my chest gave an involuntary jolt.</p>
 
@@ -489,7 +491,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>From over the Teacher's shoulder, the Director set down his cup and stood up from his seat.</p>
 
-<p>"Of course. The real power at Phantom is Manager Han. I’m heading out." He picked up the summer jacket draped over the adjacent chair, checked the wristwatch beneath his rolled-up shirt sleeves, and quickly took another sip of coffee while standing.</p>
+<p>"Of course. The real power at Phantom is Manager Han. I'm heading out."</p>
+
+<p>He picked up the summer jacket draped over the adjacent chair, checked the wristwatch beneath his rolled-up shirt sleeves, and quickly took another sip of coffee while standing.</p>
 
 <p>"Kun, give Yeehyeonie a ride on your way out."</p>
 
@@ -545,7 +549,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'll be honest with you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Even if you had some connection when you were young, it was only brief — and you've both lived separate lives since then. At this point, you're essentially strangers. For someone like that to move into the house and live together... from my perspective, I'm concerned."</p>
 
@@ -673,15 +677,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That was what Morae had said — but even when she turned twenty-four, her parents still could not accept it. They refused to acknowledge what she wanted or what kind of happiness she was seeking, insisting she was still too young to make the right long-term decisions for herself.</p>
 
-<p>Morae had no interest in elite universities or so-called "good jobs" with high salaries. She also had no intention of taking a place in any of her father's various businesses, which generated tens of billions in annual revenue.</p>
+<p>Morae had no interest in elite universities or so-called "good jobs" with high salaries. She also had no intention of taking a position in any of her father's various businesses, which generated billions of won in annual revenue.</p>
 
 <p>What she wanted was peace. A simple life filled with the things she loved — warm laughter, gratitude, staying true to herself day by day.</p>
 
 <p>Waves, warm weather, and Seo Yeehan. A bottle of beer and a surfboard. A paperback of her favorite book. That was all she needed. She was someone who didn't need much to be happy — and that itself was a kind of gift.</p>
 
-<p>Among the things the investigator had reported, one was about home.</p>
-
-<p>"He says he's doing fine, same as always."</p>
+<p>"Apparently, ahjussi is doing fine too, same as always."</p>
 
 <p>"Yeah... thank you."</p>
 

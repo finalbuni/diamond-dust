@@ -27,9 +27,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon!"</p>
 
-<p>I was just entering the alley that led straight from the crosswalk to the apartment when someone called my name. I turned reflexively toward the sound and saw the Teacher smiling at me from the passenger seat of a sleek white SUV. I smiled back instinctively and started walking toward the car — but over the Teacher's shoulder, I caught sight of the person in the driver's seat.</p>
-
-<p>Phantom's Director.</p>
+<p>I was just entering the alley that led straight from the crosswalk to the apartment when someone called my name. I turned reflexively toward the sound and saw the Teacher smiling at me from the passenger seat of a sleek white SUV. I smiled back instinctively and started walking toward the car — but over the Teacher's shoulder, I caught sight of Phantom's Director sitting in the driver's seat.</p>
 
 <p>Even though I hadn't done anything wrong, my chest gave an involuntary jolt.</p>
 
@@ -165,7 +163,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>From over the Teacher's shoulder, the Director set down his cup and stood up from his seat.</p>
 
-<p>"Of course. The real power at Phantom is Manager Han. I’m heading out." He picked up the summer jacket draped over the adjacent chair, checked the wristwatch beneath his rolled-up shirt sleeves, and quickly took another sip of coffee while standing.</p>
+<p>"Of course. The real power at Phantom is Manager Han. I'm heading out."</p>
+
+<p>He picked up the summer jacket draped over the adjacent chair, checked the wristwatch beneath his rolled-up shirt sleeves, and quickly took another sip of coffee while standing.</p>
 
 <p>"Kun, give Yeehyeonie a ride on your way out."</p>
 
@@ -221,7 +221,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'll be honest with you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Even if you had some connection when you were young, it was only brief — and you've both lived separate lives since then. At this point, you're essentially strangers. For someone like that to move into the house and live together... from my perspective, I'm concerned."</p>
 

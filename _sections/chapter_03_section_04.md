@@ -59,15 +59,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>That was what Morae had said — but even when she turned twenty-four, her parents still could not accept it. They refused to acknowledge what she wanted or what kind of happiness she was seeking, insisting she was still too young to make the right long-term decisions for herself.</p>
 
-<p>Morae had no interest in elite universities or so-called "good jobs" with high salaries. She also had no intention of taking a place in any of her father's various businesses, which generated tens of billions in annual revenue.</p>
+<p>Morae had no interest in elite universities or so-called "good jobs" with high salaries. She also had no intention of taking a position in any of her father's various businesses, which generated billions of won in annual revenue.</p>
 
 <p>What she wanted was peace. A simple life filled with the things she loved — warm laughter, gratitude, staying true to herself day by day.</p>
 
 <p>Waves, warm weather, and Seo Yeehan. A bottle of beer and a surfboard. A paperback of her favorite book. That was all she needed. She was someone who didn't need much to be happy — and that itself was a kind of gift.</p>
 
-<p>Among the things the investigator had reported, one was about home.</p>
-
-<p>"He says he's doing fine, same as always."</p>
+<p>"Apparently, ahjussi is doing fine too, same as always."</p>
 
 <p>"Yeah... thank you."</p>
 

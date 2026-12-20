@@ -97,7 +97,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How much extra are you willing to pay?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>When he turned around, a small-framed woman was looking up at him. Her jet-black bob, cut sharply as if with a blade, and the sunglasses she wore indoors in the middle of winter were striking. She wasn't particularly tall, but the heels of her lace-up boots brought her lips level with the tip of Juhan's nose.</p>
 
@@ -135,7 +135,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Outing."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>She stared at him in silence for a moment. Then she crossed her arms and asked the next question.</p>
 
