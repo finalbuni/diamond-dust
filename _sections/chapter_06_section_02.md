@@ -155,7 +155,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You don't have to try so hard to lie when you're not feeling well."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"I won't ask you anything."</p>
 
@@ -185,7 +185,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon-ssi, you don't remember what you were like, do you?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"You know, intellectually, that hyperventilation won't kill you no matter how much pain you're in. Even knowing that — watching someone cling to you desperately, suffering as if they're about to die — honestly, it's not a pleasant experience. If you truly hate being a burden to me, then stay here and rest today so that I can feel at ease."</p>
 
@@ -237,9 +237,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A little while ago, I'd put on a brave face and said I was fine and should be going, but the truth was that I didn't want to be alone, even if only for a little while. Still, I didn't have the courage to say it out loud—to ask him not to leave because I didn't want to be by myself.</p>
 
-<p>"Hmm."</p>
-
-<p>With a troubled expression, he chewed his lower lip for a moment. Then, instead of going to get a blanket, he pulled off the sweatshirt he was wearing and held it out to me.</p>
+<p>"Hmm." With a troubled expression, he chewed his lower lip for a moment. Then, instead of going to get a blanket, he pulled off the sweatshirt he was wearing and held it out to me.</p>
 
 <p>"No, really… I'm not cold."</p>
 
@@ -283,7 +281,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Sleep in this room. I'll take another one."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Though I said nothing, my expression must have shown that I didn't want him to leave. I even wondered whether he was deliberately saying something to tease me, knowing exactly how I felt. Perhaps that wasn't an entirely wrong guess — I heard him chuckle softly above my head.</p>
 
@@ -343,13 +341,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you… like that painting?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Tears welled up again. My temples burned. But these were only mechanical tears. Fortunately, the room was dark and there was enough distance between us that I didn't think he'd notice. I was just about to turn over, pretending to shift in bed, when his voice reached me—quiet, yet clear enough to ripple through the darkness.</p>
 
 <p>"Seo Yeehyeon-ssi."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Do you want me to make you forget everything?"</p>
 
@@ -509,7 +507,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm… wet…"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Had I said something strange? The way he stopped moving entirely unsettled me.</p>
 
@@ -529,7 +527,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"…I'm wet."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>His shoulders stiffened for a moment. Then he let out a low curse and bit at my ear as though he might tear it off. His firm thigh drove upward as though it might slip beneath my buttocks, while he rapidly stimulated me below.</p>
 
@@ -543,7 +541,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Down there… your knees? Or your feet?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Where are you wet that it’s driving you this crazy? Hm? Tell me."</p>
 
@@ -563,7 +561,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But I bet that's not the only place that's wet."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>The hand gripping and twisting my buttocks slipped into the cleft. His middle finger, buried between the soft flesh, found my entrance at once—as though he could see it.</p>
 
