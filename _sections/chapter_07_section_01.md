@@ -67,11 +67,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"More accurately, the elopement plus Seo Yeehyeon?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I didn't mean to sting you. Don't look so down, man."</p>
 
-<p>I knew that wasn't his intention, so I wasn't exactly deflated — but it was true that for the three of us to make it to Seoul as Morae and hyung's elopement, I was the one who had to bow out.</p>
+<p>I knew that wasn't his intention, so I wasn't exactly deflated — but it was true that for our move to Seoul to truly become Morae and hyung's elopement, I would have to step out of the picture.</p>
 
 <p>"That still hasn't been resolved? You still have to be careful?"</p>
 
@@ -93,7 +93,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>If just two more cars had cleared the intersection, there would have been a gap to turn right — but we had to wait for the light one more time. This time, we stopped in front of a charming little bakery.</p>
 
-<p>Juhan hyung looked out at the shops and remarked that this neighborhood had lost all its former quietness. His expression was the same as always, but just because he didn't constantly lament his wounds didn't mean he had overcome them. A wound inflicted by one's parents wouldn't simply disappear just because you left home and stopped seeing them.</p>
+<p>Juhan hyung looked out at the shops and remarked that this neighborhood had lost all its former quietness. His expression was the same as always, but just because he didn't constantly lament his wounds didn't mean he had overcome them. The wound of being rejected by one's parents wouldn't simply disappear just because you left home and stopped seeing them.</p>
 
 <p>The light changed again, and after we made the right turn, it was only a short drive to <em>What Happened in Bali</em>. Hyung leaned his upper body over the steering wheel, scrutinizing the old single-story building where the café was, and spoke.</p>
 
@@ -225,7 +225,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not that I want to go..."</p>
 
-<p>Morae was sensitive to other people's emotions. She responded thoughtfully not only to her own feelings, but to the feelings of those around her. That didn't mean she was impulsive or the kind of person who made major life decisions based solely on whatever emotions she happened to be feeling in the moment.</p>
+<p>Morae was sensitive to my emotions. She responded with sensitivity not only to my feelings, but also to her own and those of the people around her. That didn't mean she was impulsive or the kind of person who made major life decisions based solely on whatever emotions she happened to be feeling in the moment.</p>
 
 <p>"Hey. What are you hiding from me?"</p>
 
