@@ -47,7 +47,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was a field you chose to enter based on the judgment that you had more talent than others, and it was natural to feel wretched when you couldn't produce results there. The process of confirming that you — who had believed yourself special — were actually nothing special was a harsh one.</p>
 
-<p>Practicing and investing time would, of course, improve technique to some extent. But eventually, you would hit a limit that skill alone could not overcome. The realm of the real ones — those who could not be surpassed simply by being "good at painting." The moment you encountered the arena of those who truly spoke through their art and asserted themselves through it, you were forced to face the humiliation of realizing that what you had been painting was not the universe, but merely a corner of it.</p>
+<p>Practicing and investing time would, of course, improve technique to some extent. But eventually, you would hit a limit that skill alone could not overcome. The realm of the "real" artists — a realm that being good at painting alone could never take you into. The moment you encountered those who truly spoke through their paintings and asserted themselves through them, you were forced to face the humiliation of realizing that what you had been painting was not the universe, but merely a corner of it.</p>
 
 <p>To put it rather cruelly, my paintings were nothing more than an "elevated diary" — stopping at the level of personal stories, incapable of moving anyone or drawing out genuine empathy.</p>
 
@@ -121,7 +121,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When I received the painting the child made of me, I confirmed once again that making their language known to the world was my mission.</p>
 
-<p>I already knew the limits of my own talent when it came to painting, and I held no lingering attachment to that. Instead, a different role had been assigned to me — and my top priority was to get him, who was probably lying under his covers at home right now, to speak through art again in front of a canvas.</p>
+<p>I already knew the limits of my own talent when it came to painting, and I held no lingering attachment to that. Instead, a different role had been assigned to me — and my top priority was to help him, who was probably lying under his covers at home right now, stand before a canvas and speak through his paintings again.</p>
 
 <p>"Thank you, our little artist."</p>
 

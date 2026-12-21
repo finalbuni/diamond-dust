@@ -17,7 +17,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I was putting on my shoes when the front door opened from the outside.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The man stood gripping the doorknob, froze when he saw me, and dropped his gaze. His expression said the timing was bad.</p>
 

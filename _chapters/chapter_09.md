@@ -15,7 +15,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I was putting on my shoes when the front door opened from the outside.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The man stood gripping the doorknob, froze when he saw me, and dropped his gaze. His expression said the timing was bad.</p>
 
@@ -83,7 +83,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was a field you chose to enter based on the judgment that you had more talent than others, and it was natural to feel wretched when you couldn't produce results there. The process of confirming that you — who had believed yourself special — were actually nothing special was a harsh one.</p>
 
-<p>Practicing and investing time would, of course, improve technique to some extent. But eventually, you would hit a limit that skill alone could not overcome. The realm of the real ones — those who could not be surpassed simply by being "good at painting." The moment you encountered the arena of those who truly spoke through their art and asserted themselves through it, you were forced to face the humiliation of realizing that what you had been painting was not the universe, but merely a corner of it.</p>
+<p>Practicing and investing time would, of course, improve technique to some extent. But eventually, you would hit a limit that skill alone could not overcome. The realm of the "real" artists — a realm that being good at painting alone could never take you into. The moment you encountered those who truly spoke through their paintings and asserted themselves through them, you were forced to face the humiliation of realizing that what you had been painting was not the universe, but merely a corner of it.</p>
 
 <p>To put it rather cruelly, my paintings were nothing more than an "elevated diary" — stopping at the level of personal stories, incapable of moving anyone or drawing out genuine empathy.</p>
 
@@ -157,7 +157,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When I received the painting the child made of me, I confirmed once again that making their language known to the world was my mission.</p>
 
-<p>I already knew the limits of my own talent when it came to painting, and I held no lingering attachment to that. Instead, a different role had been assigned to me — and my top priority was to get him, who was probably lying under his covers at home right now, to speak through art again in front of a canvas.</p>
+<p>I already knew the limits of my own talent when it came to painting, and I held no lingering attachment to that. Instead, a different role had been assigned to me — and my top priority was to help him, who was probably lying under his covers at home right now, stand before a canvas and speak through his paintings again.</p>
 
 <p>"Thank you, our little artist."</p>
 
@@ -177,7 +177,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was one of those rare occasions when Teacher and I finished work at the same time and headed home together.</p>
 
-<p>After getting out of the underground parking garage, Manager Han suggested a walk by the river, and we each picked out a drink at the convenience store and headed toward the Han River.</p>
+<p>After we parked in the underground garage, Teacher suggested a walk by the river, and we each picked out a drink at the convenience store and headed toward the Han River.</p>
 
 <p>From the apartment to the Han River trail, it was just a short tunnel away. Since the height of summer hadn't officially begun yet, the riverside was comfortably cool after sunset.</p>
 
@@ -225,7 +225,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>For me — who had never even dated, let alone been married, who had never once liked someone — this was a somewhat difficult topic. Even so, I thought I could faintly grasp the suffocating feeling of not being able to read the intentions of someone complicated and hard to figure out.</p>
 
-<p>"Watching that person — for whom painting was as natural as eating three meals a day, who couldn't even imagine a version of himself that didn't paint — gradually fall apart because of painting... that felt like a kind of love, too. Sometimes, love that takes the wrong path ends up corroding both people, doesn't it? Like the love between him and me. His love for painting, unable to expand or develop, burrowed inward, consuming him, and eventually led him to give it up entirely... That was how it ended."</p>
+<p>"As I watched him — someone for whom painting was as natural as eating three meals a day, who couldn't even imagine himself not painting — gradually fall apart because of painting... I realized that what he felt was a kind of love, too. Sometimes, love that takes the wrong path ends up corroding both people, doesn't it? Like the love between him and me. His love for painting, unable to expand or develop, burrowed inward, consuming him, until eventually he gave up painting altogether... That was how it ended."</p>
 
 <p>Love that goes awry and corrodes both the other and oneself. Yet a love so intense that one couldn't endure it without crashing headlong into that object, consuming oneself until all energy was spent.</p>
 
@@ -245,11 +245,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Teacher's face slowly turned toward me as well.</p>
 
-<p>"You can eat, breathe — yes, do all of those things — without painting. You won't die. You know that's not what I'm talking about, Yeehyeon-ah. I just want you to think honestly about whether painting is necessary for you to live — not as just one among countless people, but as the unique Seo Yeehyeon, with your own individuality. Only that. You, at least. Before it gets any later."</p>
+<p>"You can eat, breathe — yes, do all of those things — without painting. You won't die. You know that's not what I'm talking about, Yeehyeon-ah. I just want you to think honestly about whether painting is necessary for you to live — not as just one among countless people, but as the unique Seo Yeehyeon, with your own individuality. Only that. You, at least. Before it's too late."</p>
 
 <p>Looking honestly at oneself.</p>
 
-<p>Perhaps it was because I could no longer be honest with myself that I had stopped painting. Because I had preserved my heart, sealed my mouth, and closed my eyes. There was nothing more to say. No — I didn't want to say anything. I wanted to hide many things instead.</p>
+<p>Perhaps it was because I could no longer be honest with myself that I had stopped painting. Because I had made a lifeless, preserved specimen of my heart, sealed my mouth, and closed my eyes. There was nothing more to say. No — I didn't want to say anything. I wanted to hide many things instead.</p>
 
 <p>As I listened to Teacher, what pressed in around my chest and demanded I make some kind of decision wasn't, strangely enough, painting. It was something bigger, something that included painting. A concept that hadn't quite landed yet — but if I had to put it into words, something like... life.</p>
 
@@ -315,17 +315,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Since hearing Teacher's story a few days ago, thoughts of Morae and hyung had not left my mind.</p>
 
-<p>Even though the three of us weren't a couple, the essence of the bonds people form wasn't fundamentally different. Growing exhausted and cutting someone off to protect yourself wasn't an ending reserved only for lovers. We couldn't drive our relationship to that breaking point where all of us ended up tattered — the way Teacher and her former husband had. I truly didn't want that.</p>
+<p>Even though the three of us weren't a couple, the essence of the bonds people form wasn't fundamentally different. Growing exhausted and cutting someone off to protect yourself wasn't an ending reserved only for lovers. We couldn't drive our relationship to the point where all three of us were worn ragged — the way Teacher and her former husband had been. I truly didn't want that.</p>
 
 <p>"The surfing camp — the conditions were good. Opportunities like that don't come around often."</p>
 
 <p>"Hey, I was just looking into it. Where would I go right now? My deposit is tied up."</p>
 
-<p>Morae relaxed and picked up her chopsticks again, her expression suggesting she thought I was reacting to the graffiti in the practice room.</p>
+<p>Realizing I was bringing this up because of the scribblings in the practice notebook, Morae relaxed and picked up her chopsticks again.</p>
 
 <p>"If you wanted to resolve it, it's not an impossible problem. Not to that extent."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Morae's chopsticks froze once more. This was the first time I had been this insistent with the two of them.</p>
 
@@ -349,7 +349,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Perhaps it was the alcohol. It felt like the floor was undulating beneath me, as if I were on a boat or a surfboard. Even the light filtering through the kitchen window seemed to warp and tremble at the boundary between ceiling and wall. I thought I would fall asleep immediately, but my insides were unsettled — like the night before moving. Anticipation and worry for a new life blended together, keeping my heart floating, unable to touch ground. I tossed and turned for a long time, and then reached for the phone resting by my pillow.</p>
 
-<p>"I'm sorry for contacting you so late. I... as you mentioned last time, can I make my decision after I return from Hong Kong?"</p>
+<p>[I'm sorry for contacting you so late. I... as you mentioned last time, can I make my decision after I return from Hong Kong?]</p>
 
 <p>There was no real need to report my decision right now. It was purely an impulse — half of it spurred on by the light buzz of tipsiness, a kind of drunken bravado — or so I wanted to insist.</p>
 
@@ -393,7 +393,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You must be tired."</p>
 
-<p>[......]</p>
+<p>[…….]</p>
 
 <p>He seemed to be moving away from the group, because the background noise behind his voice gradually faded. Then, as if he had stepped into a soundproofed space, it fell almost entirely silent. There was the click-clatter of a lighter, the crisp sound of it catching, a deep inhale. Listening to it, I felt my heart strangely settle.</p>
 

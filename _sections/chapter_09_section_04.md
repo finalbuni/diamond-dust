@@ -69,17 +69,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Since hearing Teacher's story a few days ago, thoughts of Morae and hyung had not left my mind.</p>
 
-<p>Even though the three of us weren't a couple, the essence of the bonds people form wasn't fundamentally different. Growing exhausted and cutting someone off to protect yourself wasn't an ending reserved only for lovers. We couldn't drive our relationship to that breaking point where all of us ended up tattered — the way Teacher and her former husband had. I truly didn't want that.</p>
+<p>Even though the three of us weren't a couple, the essence of the bonds people form wasn't fundamentally different. Growing exhausted and cutting someone off to protect yourself wasn't an ending reserved only for lovers. We couldn't drive our relationship to the point where all three of us were worn ragged — the way Teacher and her former husband had been. I truly didn't want that.</p>
 
 <p>"The surfing camp — the conditions were good. Opportunities like that don't come around often."</p>
 
 <p>"Hey, I was just looking into it. Where would I go right now? My deposit is tied up."</p>
 
-<p>Morae relaxed and picked up her chopsticks again, her expression suggesting she thought I was reacting to the graffiti in the practice room.</p>
+<p>Realizing I was bringing this up because of the scribblings in the practice notebook, Morae relaxed and picked up her chopsticks again.</p>
 
 <p>"If you wanted to resolve it, it's not an impossible problem. Not to that extent."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Morae's chopsticks froze once more. This was the first time I had been this insistent with the two of them.</p>
 

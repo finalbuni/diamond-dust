@@ -19,7 +19,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was one of those rare occasions when Teacher and I finished work at the same time and headed home together.</p>
 
-<p>After getting out of the underground parking garage, Manager Han suggested a walk by the river, and we each picked out a drink at the convenience store and headed toward the Han River.</p>
+<p>After we parked in the underground garage, Teacher suggested a walk by the river, and we each picked out a drink at the convenience store and headed toward the Han River.</p>
 
 <p>From the apartment to the Han River trail, it was just a short tunnel away. Since the height of summer hadn't officially begun yet, the riverside was comfortably cool after sunset.</p>
 
@@ -67,7 +67,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>For me — who had never even dated, let alone been married, who had never once liked someone — this was a somewhat difficult topic. Even so, I thought I could faintly grasp the suffocating feeling of not being able to read the intentions of someone complicated and hard to figure out.</p>
 
-<p>"Watching that person — for whom painting was as natural as eating three meals a day, who couldn't even imagine a version of himself that didn't paint — gradually fall apart because of painting... that felt like a kind of love, too. Sometimes, love that takes the wrong path ends up corroding both people, doesn't it? Like the love between him and me. His love for painting, unable to expand or develop, burrowed inward, consuming him, and eventually led him to give it up entirely... That was how it ended."</p>
+<p>"As I watched him — someone for whom painting was as natural as eating three meals a day, who couldn't even imagine himself not painting — gradually fall apart because of painting... I realized that what he felt was a kind of love, too. Sometimes, love that takes the wrong path ends up corroding both people, doesn't it? Like the love between him and me. His love for painting, unable to expand or develop, burrowed inward, consuming him, until eventually he gave up painting altogether... That was how it ended."</p>
 
 <p>Love that goes awry and corrodes both the other and oneself. Yet a love so intense that one couldn't endure it without crashing headlong into that object, consuming oneself until all energy was spent.</p>
 
@@ -87,11 +87,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Teacher's face slowly turned toward me as well.</p>
 
-<p>"You can eat, breathe — yes, do all of those things — without painting. You won't die. You know that's not what I'm talking about, Yeehyeon-ah. I just want you to think honestly about whether painting is necessary for you to live — not as just one among countless people, but as the unique Seo Yeehyeon, with your own individuality. Only that. You, at least. Before it gets any later."</p>
+<p>"You can eat, breathe — yes, do all of those things — without painting. You won't die. You know that's not what I'm talking about, Yeehyeon-ah. I just want you to think honestly about whether painting is necessary for you to live — not as just one among countless people, but as the unique Seo Yeehyeon, with your own individuality. Only that. You, at least. Before it's too late."</p>
 
 <p>Looking honestly at oneself.</p>
 
-<p>Perhaps it was because I could no longer be honest with myself that I had stopped painting. Because I had preserved my heart, sealed my mouth, and closed my eyes. There was nothing more to say. No — I didn't want to say anything. I wanted to hide many things instead.</p>
+<p>Perhaps it was because I could no longer be honest with myself that I had stopped painting. Because I had made a lifeless, preserved specimen of my heart, sealed my mouth, and closed my eyes. There was nothing more to say. No — I didn't want to say anything. I wanted to hide many things instead.</p>
 
 <p>As I listened to Teacher, what pressed in around my chest and demanded I make some kind of decision wasn't, strangely enough, painting. It was something bigger, something that included painting. A concept that hadn't quite landed yet — but if I had to put it into words, something like... life.</p>
 
