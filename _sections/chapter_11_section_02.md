@@ -237,7 +237,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon-ssi."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Calling my name while burying his face between my legs — was this torment? Or part of the foreplay?</p>
 
@@ -467,7 +467,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You would've felt uneasy doing this with the others in the same house, wouldn't you?"</p>
 
-<p>"…"</p>
+<p>“…….”</p>
 
 <p>I looked at his face as he whispered, his breath warm. Then, belatedly, a dazed <em>ah…</em> escaped me.</p>
 
@@ -619,13 +619,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Director… you're an Alpha, right?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It was a belated question, but we'd never spoken about it directly, so I asked anyway.</p>
 
 <p>"I'm definitely a Beta. So… you don't need to worry."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"About pregnancy, or anything like that…"</p>
 

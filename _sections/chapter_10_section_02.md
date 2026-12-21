@@ -89,7 +89,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It means Phantom isn't a matter of survival for the Director — it's a matter of self-affirmation."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"The real estate the Director owns isn't even the whole of it. The house and gallery in Seoul are his too, but those don't even register as major assets. As far as we know, he owns mansions in South Kensington in London and the Upper East Side in New York, and there might be even more properties held for investment purposes. That's why he didn't start Phantom just to make a living."</p>
 

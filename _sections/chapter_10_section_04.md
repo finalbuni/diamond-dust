@@ -49,7 +49,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The man looked to be of mixed East Asian and Western heritage. His facial structure and hair had a distinctly East Asian quality, but his eyes were a deep blue. Facing that incongruity, I recalled the shock I had felt the first time I saw him. <em>Perhaps this is what a Golden Alpha looks like…</em></p>
 
-<p>I didn't sense that same imposing presence or unique aura from the man who was casually talking about the painting hanging in front of him while I stood there, but the two did have a few general similarities: both were of mixed heritage and had blue eyes.”</p>
+<p>I didn't sense that same imposing presence or unique aura from the man who was casually talking about the painting hanging in front of him while I stood there, but the two did have a few general similarities: both were of mixed heritage and had blue eyes.</p>
 
 <p>"Our gallery is hosting a party in the Soho area on Sunday. If you're free, would you care to stop by with your other staff members? It would be great if you could make it. It's a chance for the galleries to connect, and if we're lucky, maybe even an opportunity to make some private travel memories…"</p>
 
@@ -85,11 +85,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Before I could even lift my head from nodding in agreement, he had already crumpled the business card in his hand.</p>
 
-<p>Only this man suspected I was an Omega.</p>
+<p>He was the only one who suspected I was an Omega.</p>
 
 <p>"Your meeting with Suki Kim is scheduled for Friday."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Crumpling the card without throwing it away, he slipped it into his inner jacket pocket and spoke quickly.</p>
 

@@ -85,7 +85,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's full of ulterior motives."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"To get Seo Yeehyeon-ssi to pick up a brush."</p>
 
@@ -167,11 +167,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>This was completely different from the feeling I had gotten from Inwu hyung's paintings — that honest exposure of one's own dishonesty. This piece was trying to conceal its dishonesty, and beyond that, was using various techniques and devices to construct a false self, presenting it as though it were the real thing.</p>
 
-<p>Hoping it might offer a hint for appreciating the work, I checked the caption. The title was <em>Lovers on the Bed</em>. A title more naturally suited to a figurative or realistic painting than an abstract one. I looked at the painting again. It was like holding a map while surrounded by fog, unable to see the road. Like a quiz where the answer refuses to come even with a hint.</p>
+<p>Hoping it might offer a hint for appreciating the work, I checked the caption. The title was <em>Lovers on the Bed</em>. A title more naturally suited to a figurative or realistic painting than an abstract one. I looked at the painting again. It was like holding a map while surrounded by fog, unable to see the road. Like a quiz where the correct answer refuses to come to mind even with a hint.</p>
 
 <p>"I… don't really understand it."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>His gaze, demanding a more specific explanation, resembled that of a teacher hoping his favorite student would astonish the world by giving a wise answer to a foolish question. Since I couldn't tell which direction he wanted the answer to lean, I had no choice but to speak honestly.</p>
 
@@ -195,11 +195,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Then he bent his waist slightly to meet my eyes at the same height.</p>
 
-<p>"But… that fortune teller really is something."</p>
+<p>"But… that fortune teller really is uncannily accurate."</p>
 
 <p>His face was still smiling, but for a moment I felt a chilling coldness emanating from him. The blue in his eyes intensified, as if ice flowers were scattering. That chill wasn't directed at me, but the back of my neck still prickled.</p>
 
-<p>That he called me "really something" meant, in other words, that he completely agreed with my assessment of the painting. He was directing a very cold, sharp sarcasm toward that piece — toward <em>Lovers on the Bed</em>.</p>
+<p>That he called me "uncannily accurate" meant, in other words, that he completely agreed with my assessment of the painting. He was directing a very cold, sharp sarcasm toward that piece — toward <em>Lovers on the Bed</em>.</p>
 
 <p>"Are you interested in the artwork? May I help you?"</p>
 
@@ -225,7 +225,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He smiled and placed a hand on my shoulder. The hand that had gripped my shoulder firmly, as if kneading it, then moved to my head, lightly ruffled my hair, and withdrew.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It was physical contact I hadn't anticipated at all. While this kind of casual contact was frequent with Juhani hyung or Yuni nuna, it had never extended to me before.</p>
 

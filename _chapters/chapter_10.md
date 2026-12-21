@@ -53,7 +53,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Wow… ruthless, Baek Yuni."</p>
 
-<p>"The Director is just too uptight about things like that. Enjoy it. It's wonderful that you can give happiness to the babies this way. Inheriting a lot isn't all advantages — if you don't even enjoy the advantages you have, that's a loss."</p>
+<p>"You're too scrupulous about things like that, Director. Just enjoy it. You can give us babies something to enjoy this way, too. Inheriting a lot doesn't come with advantages alone — if you don't even enjoy those advantages, you're losing out."</p>
 
 <p>Juhani hyung stuck his head between the driver's and passenger's seats and joined the conversation.</p>
 
@@ -227,7 +227,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It means Phantom isn't a matter of survival for the Director — it's a matter of self-affirmation."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"The real estate the Director owns isn't even the whole of it. The house and gallery in Seoul are his too, but those don't even register as major assets. As far as we know, he owns mansions in South Kensington in London and the Upper East Side in New York, and there might be even more properties held for investment purposes. That's why he didn't start Phantom just to make a living."</p>
 
@@ -343,7 +343,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's full of ulterior motives."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"To get Seo Yeehyeon-ssi to pick up a brush."</p>
 
@@ -425,11 +425,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>This was completely different from the feeling I had gotten from Inwu hyung's paintings — that honest exposure of one's own dishonesty. This piece was trying to conceal its dishonesty, and beyond that, was using various techniques and devices to construct a false self, presenting it as though it were the real thing.</p>
 
-<p>Hoping it might offer a hint for appreciating the work, I checked the caption. The title was <em>Lovers on the Bed</em>. A title more naturally suited to a figurative or realistic painting than an abstract one. I looked at the painting again. It was like holding a map while surrounded by fog, unable to see the road. Like a quiz where the answer refuses to come even with a hint.</p>
+<p>Hoping it might offer a hint for appreciating the work, I checked the caption. The title was <em>Lovers on the Bed</em>. A title more naturally suited to a figurative or realistic painting than an abstract one. I looked at the painting again. It was like holding a map while surrounded by fog, unable to see the road. Like a quiz where the correct answer refuses to come to mind even with a hint.</p>
 
 <p>"I… don't really understand it."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>His gaze, demanding a more specific explanation, resembled that of a teacher hoping his favorite student would astonish the world by giving a wise answer to a foolish question. Since I couldn't tell which direction he wanted the answer to lean, I had no choice but to speak honestly.</p>
 
@@ -453,11 +453,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Then he bent his waist slightly to meet my eyes at the same height.</p>
 
-<p>"But… that fortune teller really is something."</p>
+<p>"But… that fortune teller really is uncannily accurate."</p>
 
 <p>His face was still smiling, but for a moment I felt a chilling coldness emanating from him. The blue in his eyes intensified, as if ice flowers were scattering. That chill wasn't directed at me, but the back of my neck still prickled.</p>
 
-<p>That he called me "really something" meant, in other words, that he completely agreed with my assessment of the painting. He was directing a very cold, sharp sarcasm toward that piece — toward <em>Lovers on the Bed</em>.</p>
+<p>That he called me "uncannily accurate" meant, in other words, that he completely agreed with my assessment of the painting. He was directing a very cold, sharp sarcasm toward that piece — toward <em>Lovers on the Bed</em>.</p>
 
 <p>"Are you interested in the artwork? May I help you?"</p>
 
@@ -483,7 +483,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He smiled and placed a hand on my shoulder. The hand that had gripped my shoulder firmly, as if kneading it, then moved to my head, lightly ruffled my hair, and withdrew.</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It was physical contact I hadn't anticipated at all. While this kind of casual contact was frequent with Juhani hyung or Yuni nuna, it had never extended to me before.</p>
 
@@ -561,7 +561,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The man looked to be of mixed East Asian and Western heritage. His facial structure and hair had a distinctly East Asian quality, but his eyes were a deep blue. Facing that incongruity, I recalled the shock I had felt the first time I saw him. <em>Perhaps this is what a Golden Alpha looks like…</em></p>
 
-<p>I didn't sense that same imposing presence or unique aura from the man who was casually talking about the painting hanging in front of him while I stood there, but the two did have a few general similarities: both were of mixed heritage and had blue eyes.”</p>
+<p>I didn't sense that same imposing presence or unique aura from the man who was casually talking about the painting hanging in front of him while I stood there, but the two did have a few general similarities: both were of mixed heritage and had blue eyes.</p>
 
 <p>"Our gallery is hosting a party in the Soho area on Sunday. If you're free, would you care to stop by with your other staff members? It would be great if you could make it. It's a chance for the galleries to connect, and if we're lucky, maybe even an opportunity to make some private travel memories…"</p>
 
@@ -597,11 +597,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Before I could even lift my head from nodding in agreement, he had already crumpled the business card in his hand.</p>
 
-<p>Only this man suspected I was an Omega.</p>
+<p>He was the only one who suspected I was an Omega.</p>
 
 <p>"Your meeting with Suki Kim is scheduled for Friday."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Crumpling the card without throwing it away, he slipped it into his inner jacket pocket and spoke quickly.</p>
 
@@ -733,7 +733,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Suki Kim's studio."</p>
 
-<p>"…"</p>
+<p>“…….”</p>
 
 <p>"Sit and wait a moment. She'll be out soon."</p>
 
@@ -795,7 +795,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh my — your marketing is still as aggressive as ever."</p>
 
-<p>This time, Ms. Suki Kim blinked her eyes wide and tilted her head slightly, as if seeking my agreement. I could sense she didn't fully approve of his approach, but she didn't voice any stronger opposition.</p>
+<p>This time, Ms. Suki Kim widened her eyes at me and shook her head slightly, as if seeking my agreement. I could sense she didn't fully approve of his approach, but she didn't voice any stronger opposition.</p>
 
 <p>"We can't just keep standing here… I'm not much of a talker, so I don't have anything particularly good to say. If you're all right with it, would you like to take a slow look around my studio?"</p>
 
@@ -859,7 +859,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Take this painting."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>I was too surprised to react. I stared at Ms. Suki Kim with wide eyes.</p>
 
@@ -871,7 +871,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeehyeon-ssi, you're not very good with words either, are you?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>The question, coming from an unexpected direction, brought my feet to a stop. She wasn't talking about common eloquence or social skills. This was about knowing what language was most comfortable for me — something a person meeting me for the first time wouldn't know.</p>
 
@@ -887,11 +887,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That painting."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"<em>Alienation</em> was a comfort to Awi."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Once, because Ms. Suki Kim remembered <em>Alienation</em>.</p>
 
@@ -917,13 +917,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>These were unbelievable stories. For me, who had already had to endure considerable tension just at the prospect of meeting Ms. Suki Kim… these were beyond what I could handle. Yet I couldn't stop listening.</p>
 
-<p>"Through your emotions, Yeehyeon-ssi, you appealed to the world, and people who spoke the same language understood and responded. Awi isn't a painter, but he is more sensitive to the language within paintings than anyone else. That's probably why he works in the gallery business now — even though he sometimes pretends to judge art only by its economic value."</p>
+<p>"You reached out to the world with your feelings, Yeehyeon-ssi, and people who spoke the same language understood and responded. Awi isn't a painter, but he is more sensitive to the language within paintings than anyone else. That's probably why he works in the gallery business now — even though he sometimes pretends to judge art only by its economic value."</p>
 
 <p>At that point, Ms. Suki Kim let out a faint chuckle. Something about her relaxed smile reminded me of the shape of his mouth.</p>
 
 <p>Her gaze, which had been sweeping diagonally across the floor, returned to me.</p>
 
-<p>"Yeehyeon-ssi's painting functioned, at least for one person, as a language they could understand. It offered a kind of empathy that no one — not even family, not even parents — could provide: the understanding that he wasn't the only one feeling alienation for a non-universal reason… Empathy for <em>alienation</em>."</p>
+<p>"Yeehyeon-ssi's painting spoke a language that at least one person could understand. It offered him a kind of empathy that no one — not even family, not even his parents — could provide: the understanding that he wasn't alone in feeling alienated for reasons most people couldn't relate to… Empathy for <em>alienation</em>."</p>
 
 <p>Empathy for <em>alienation</em>.</p>
 
@@ -939,7 +939,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>There was a bond between them that I could never wedge myself into. And perhaps… that was the most important element in their lives. They spoke the same language, and they were the only two people in the world who spoke it.</p>
 
-<p>No one can understand the alienation felt for such a non-universal reason. That's why I painted it.</p>
+<p>No one understands what it means to feel alienated for reasons most people can't relate to. That's why I painted it.</p>
 
 <p>Through that painting, someone other than Ms. Suki Kim shared those same feelings… and the fact that it was him — Liu Weikun, and no one else — suddenly felt like the final destination waiting at the end of my entire journey.</p>
 
@@ -1057,7 +1057,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Honestly, I like Hong Kong so much I could live here — but I don't find the Cantonese language all that appealing as a language."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"But when the Director speaks Cantonese, it's kind of sexy. Maybe it's because it's a side of him I don't usually see."</p>
 
@@ -1115,7 +1115,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hmm… isn't it a little revealing?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Unconsciously my gaze shifted toward him, and <em>click</em> — the shutter snapped in that instant. Whether it was from shyness at being unfamiliar with cameras, or perhaps because of his remark about it being revealing, my ears instantly grew hot.</p>
 
@@ -1293,7 +1293,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I… I'd like to try smoking too."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>All three of them stopped mid-drag and focused on me. Wondering if I'd said something I shouldn't have, I scanned their expressions one by one. Finally I looked up at his face. He slowly moved the hand that had paused while bringing the cigarette to his lips, and drew on the filter again. The ash-gray ember burned red at the corner of his mouth.</p>
 
@@ -1341,7 +1341,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you saying the pictures I take aren't interesting?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Even knowing he was joking, I didn't want him to misunderstand, and my gaze wavered. He seized the momentary pause to point the lens at me again. The shutter clicked in an instant.</p>
 
@@ -1381,7 +1381,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Excuse me…"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It was the freckled man. My eyes widened involuntarily at the unexpected situation.</p>
 
@@ -1427,7 +1427,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I see the pictures?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As my hand touched the camera, he stiffened. It was a bold move for me — but since I hadn't actually touched him, I hadn't expected such a startled reaction. Normally, I would have backed off at this point, but a slightly mischievous stubbornness surfaced. Sometimes this happened around him, even without the excuse of being tipsy.</p>
 
@@ -1449,7 +1449,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"…Read what?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Our eyes met. I had said it without much thought, but he instantly clamped his mouth shut, like someone whose secret had been exposed. Somehow, I had ended up lunging toward him as if lunging into his arms to snatch the camera, and he had his arm wrapped around my back, pulling me backward to stop me.</p>
 
@@ -1481,7 +1481,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're planning on sending us to a club so you can slip away somewhere nice by yourself, aren't you?"</p>
 
-<p>Wiping the corner of his mouth with the back of his hand, hyung jumped up this time. He scowled and reattached the camera strap around his neck — which he had loosened to keep it out of my reach.</p>
+<p>This time, hyung was the one to jump in, wiping the corner of his mouth with the back of his hand. Liu scowled and slipped the camera strap back around his neck — he'd taken it off to keep the camera out of my reach.</p>
 
 <p>"You weren't sitting still, so I said if you're going to be like that, just go to a club. Is this really something to be suspicious about?"</p>
 
@@ -1499,7 +1499,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>In truth, I had a lot I wanted to say. Since I wasn't very articulate, even if I were given the chance, I probably wouldn't be able to steer the conversation skillfully — but I also had many questions.</p>
 
-<p>What was the source of his alienation — the non-universal kind that had made him empathize with <em>Alienation</em>? When he realized that <em>Alienation</em> was my painting… how had he felt? Was he disappointed, or was it unexpected? Or perhaps, no matter how much he cherished the painting, the artist and the work were entirely separate entities to him — meaning the painting itself had never made him see me differently at all.</p>
+<p>What was his own experience of alienation — felt for reasons most people couldn't relate to — that had made him empathize with <em>Alienation</em>? When he realized that <em>Alienation</em> was my painting… how had he felt? Was he disappointed, or was it unexpected? Or perhaps, no matter how much he cherished the painting, the artist and the work were entirely separate entities to him — meaning the painting itself had never made him see me differently at all.</p>
 
 <p>Such… miscellaneous and trivial thoughts.</p>
 

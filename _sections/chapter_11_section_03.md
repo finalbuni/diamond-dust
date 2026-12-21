@@ -21,7 +21,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I cleared my throat several times as I crawled to the edge of the bed on my elbows, but my voice was hoarse and cracked — truly pitiful.</p>
 
-<p>The caller was a hotel staff member. The staff member said he had requested that I wake up, eat something light, and then perhaps go back to sleep.</p>
+<p>The caller was a member of the hotel staff. Apparently, he'd asked them to wake me and make sure I ate something light, thinking it would be better for me to go back to sleep afterward.</p>
 
 <p>I tried to gauge whether I had an appetite, but I absolutely did not. My mouth was dry and rough, and my stomach churned as if all my internal organs had shifted from their original positions. And down there… there was still a heavy, full sensation, as if he were still inside me.</p>
 

@@ -161,7 +161,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I… I'd like to try smoking too."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>All three of them stopped mid-drag and focused on me. Wondering if I'd said something I shouldn't have, I scanned their expressions one by one. Finally I looked up at his face. He slowly moved the hand that had paused while bringing the cigarette to his lips, and drew on the filter again. The ash-gray ember burned red at the corner of his mouth.</p>
 
@@ -209,7 +209,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you saying the pictures I take aren't interesting?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Even knowing he was joking, I didn't want him to misunderstand, and my gaze wavered. He seized the momentary pause to point the lens at me again. The shutter clicked in an instant.</p>
 
@@ -249,7 +249,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Excuse me…"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It was the freckled man. My eyes widened involuntarily at the unexpected situation.</p>
 
@@ -295,7 +295,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I see the pictures?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As my hand touched the camera, he stiffened. It was a bold move for me — but since I hadn't actually touched him, I hadn't expected such a startled reaction. Normally, I would have backed off at this point, but a slightly mischievous stubbornness surfaced. Sometimes this happened around him, even without the excuse of being tipsy.</p>
 
@@ -317,7 +317,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"…Read what?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Our eyes met. I had said it without much thought, but he instantly clamped his mouth shut, like someone whose secret had been exposed. Somehow, I had ended up lunging toward him as if lunging into his arms to snatch the camera, and he had his arm wrapped around my back, pulling me backward to stop me.</p>
 
@@ -349,7 +349,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're planning on sending us to a club so you can slip away somewhere nice by yourself, aren't you?"</p>
 
-<p>Wiping the corner of his mouth with the back of his hand, hyung jumped up this time. He scowled and reattached the camera strap around his neck — which he had loosened to keep it out of my reach.</p>
+<p>This time, hyung was the one to jump in, wiping the corner of his mouth with the back of his hand. Liu scowled and slipped the camera strap back around his neck — he'd taken it off to keep the camera out of my reach.</p>
 
 <p>"You weren't sitting still, so I said if you're going to be like that, just go to a club. Is this really something to be suspicious about?"</p>
 
@@ -367,7 +367,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>In truth, I had a lot I wanted to say. Since I wasn't very articulate, even if I were given the chance, I probably wouldn't be able to steer the conversation skillfully — but I also had many questions.</p>
 
-<p>What was the source of his alienation — the non-universal kind that had made him empathize with <em>Alienation</em>? When he realized that <em>Alienation</em> was my painting… how had he felt? Was he disappointed, or was it unexpected? Or perhaps, no matter how much he cherished the painting, the artist and the work were entirely separate entities to him — meaning the painting itself had never made him see me differently at all.</p>
+<p>What was his own experience of alienation — felt for reasons most people couldn't relate to — that had made him empathize with <em>Alienation</em>? When he realized that <em>Alienation</em> was my painting… how had he felt? Was he disappointed, or was it unexpected? Or perhaps, no matter how much he cherished the painting, the artist and the work were entirely separate entities to him — meaning the painting itself had never made him see me differently at all.</p>
 
 <p>Such… miscellaneous and trivial thoughts.</p>
 

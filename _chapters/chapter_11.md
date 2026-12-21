@@ -39,7 +39,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You must have been put in a difficult position having to attend so suddenly — of course I had to prepare something for you."</p>
 
-<p>When I returned to the hotel after the final day of the fair, there was a suit hanging in my closet. A hotel employee had come directly to my room to deliver it, saying Mr. Liu had prepared it for me to wear to the party. It was the first suit I had ever worn in my life.</p>
+<p>When I returned to the hotel after the final day of the fair, there was a suit hanging in my closet. A hotel employee had come directly to my room to tell me that Mr. Liu had prepared it for me to wear to the party. It was the first suit I had ever worn in my life.</p>
 
 <p>Juhani hyung had let out an almost envious screech when he recognized the brand — apparently coveted even among the most fashion-conscious — but the design felt too fashionable compared to the ordinary suits I knew, and I lacked the confidence to pull it off. It just felt awkward.</p>
 
@@ -65,7 +65,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh? What's that, Director — did you put on cologne?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Following a few steps behind, I nearly lost my footing on the stairs.</p>
 
@@ -201,7 +201,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You look incredibly bored too."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Before I could react, a hand reached over my shoulder and pushed the man back into his seat.</p>
 
@@ -225,7 +225,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Lucky?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>His voice snapped on that word, cracking sharply. The man seemed to realize he had poked a nerve, and closed his mouth, averting his gaze.</p>
 
@@ -255,9 +255,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>If my hunch was right, I thought I would never understand what satisfaction the man gained from eliciting this kind of reaction from the person he craved. I turned my gaze away from the man, whose face looked carved open despite having been the one to provoke all of it.</p>
 
-<p>"Even among Alphas, a Beta is better than trash like you. Even without the label of Alpha or anything else, anyone in this room would choose him over you."</p>
+<p>"Even if you're an Alpha, a Beta is better than trash like you. Even without the label of Alpha or anything else, I think anyone in this room would choose him over you."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"So don't ever let those cheap pheromones flow toward him again."</p>
 
@@ -269,11 +269,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The higher the ranking of a Golden Alpha, the stronger their reproductive ability — and they could emit powerful pheromones that Omegas found difficult to resist. Conversely, they also possessed excellent resistance to Omega pheromones. They could reliably protect themselves from the sudden acute heats — Ruts — triggered by Omega pheromone stimulation, making it entirely possible to live a life almost indistinguishable from a Beta's, according to their own will.</p>
 
-<p>Not only were their offensive and defensive capabilities regarding pheromones simultaneously high, but they could also sensitively distinguish between the pheromones of Omegas and other Alphas. So it wasn't an exaggeration when Inwu hyung called him an Omega diviner. If he belonged to the very highest echelon among Golden Alphas, distinguishing between Alpha, Omega, and Beta would require about as much effort as telling an apple, a strawberry, and a banana apart by smell.</p>
+<p>Not only were their offensive and defensive capabilities regarding pheromones simultaneously high, but they could also sensitively distinguish between the pheromones of Omegas and other Alphas. So it wasn't an exaggeration when Inwu hyung called him an Omega identifier. If he belonged to the very highest echelon among Golden Alphas, distinguishing between Alpha, Omega, and Beta would require about as much effort as telling an apple, a strawberry, and a banana apart by smell.</p>
 
 <p>Knowing how strict he was about pheromones, I could gauge the extent of his displeasure caused by that man.</p>
 
-<p>No — even setting aside his fastidiousness, the man had provoked him with excessive rudeness. If anything, I thought he had shown considerable patience. I didn't want to blame him, thinking his final retort was unnecessarily cruel.</p>
+<p>No — even setting aside his fastidiousness, the man had provoked him with excessive rudeness. If anything, I thought he had shown considerable patience. I didn't want to accuse him of being unnecessarily cruel in his final retort.</p>
 
 <p>Moreover, the reason he — who had tried to avoid conflict by leaving — ultimately reacted was, <em>probably</em>, because of me.</p>
 
@@ -417,7 +417,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I had a feeling… that might have been your first kiss, too."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Something deflated at the thought that he considered me the kind of person who hadn't even kissed anyone by this age, and a sudden urge to deny it rose up — even though his guess was correct.</p>
 
@@ -433,7 +433,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How much of that day do you remember?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Up until now, I had taken his behavior since that day as an unspoken message that we should treat the entire incident as if it had never happened.</p>
 
@@ -479,7 +479,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Shall we go to the hotel?"</p>
 
-<p>Already enveloped in his scent, I tilted my head toward the nape of his neck. The fragrance inhaled directly from his skin was like a drug. Greedily, I took one deep breath after another.</p>
+<p>Already enveloped in his scent, I tilted my head toward the nape of his neck. The scent I inhaled with my nose pressed against his skin was like a drug. Greedily, I took one deep breath after another.</p>
 
 <p>Looking down at me, he muttered a low curse and tried to quickly stand up.</p>
 
@@ -489,7 +489,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What's wrong? I know you’re eager, but we still need to move. I have no intention of stopping within the limits of what's possible here, you know?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Rather than confessing out loud that I was hard, it felt like it would be easier to simply open my shirt and show him my nipples. I resented my erection, swollen to the point of bursting from nothing but a kiss.</p>
 
@@ -609,7 +609,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Don't just say no… Tell me how mine was. You were staring so intently."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"Look up."</p>
 
@@ -657,7 +657,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What do you know about sex."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>As if angered by the careless words of someone who didn't even know what sex was, his breathing grew ragged. He turned his head and bit my ear, then began to lightly scratch around my entrance. At the primal itch — as if he were scratching my internal organs — I did the unbelievable: still clutching his neck, I shook my hips impatiently as if urging him on.</p>
 
@@ -679,7 +679,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A moan escaped me at his pleading, impatient whisper. When my lips parted, he tilted his head and sucked in my lower lip. At the same time, he slid his hand — slick with my pre-cum — between my cheeks and rubbed circles over my opening.</p>
 
-<p>"Will you let me find that sweet spot inside you... and rub against it with mine?</p>
+<p>"Will you let me find that sweet spot inside you... and rub against it with mine?"</p>
 
 <p>"S-stop…"</p>
 
@@ -923,7 +923,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon-ssi."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Calling my name while burying his face between my legs — was this torment? Or part of the foreplay?</p>
 
@@ -1153,7 +1153,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You would've felt uneasy doing this with the others in the same house, wouldn't you?"</p>
 
-<p>"…"</p>
+<p>“…….”</p>
 
 <p>I looked at his face as he whispered, his breath warm. Then, belatedly, a dazed <em>ah…</em> escaped me.</p>
 
@@ -1305,13 +1305,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Director… you're an Alpha, right?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>It was a belated question, but we'd never spoken about it directly, so I asked anyway.</p>
 
 <p>"I'm definitely a Beta. So… you don't need to worry."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"About pregnancy, or anything like that…"</p>
 
@@ -1353,7 +1353,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I cleared my throat several times as I crawled to the edge of the bed on my elbows, but my voice was hoarse and cracked — truly pitiful.</p>
 
-<p>The caller was a hotel staff member. The staff member said he had requested that I wake up, eat something light, and then perhaps go back to sleep.</p>
+<p>The caller was a member of the hotel staff. Apparently, he'd asked them to wake me and make sure I ate something light, thinking it would be better for me to go back to sleep afterward.</p>
 
 <p>I tried to gauge whether I had an appetite, but I absolutely did not. My mouth was dry and rough, and my stomach churned as if all my internal organs had shifted from their original positions. And down there… there was still a heavy, full sensation, as if he were still inside me.</p>
 
@@ -1543,13 +1543,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I added that almost to myself, looking out at the Hong Kong cityscape receding in the opposite direction from when I'd arrived.</p>
 
-<p>The experiences and emotions that filled me — in different colors and textures — were things I never could have anticipated when I first encountered the city while listening to Prince's <em>Kiss</em> in the Phantom vehicle, as Yuni nuna and Juhani hyung had been so wild about.</p>
+<p>The experiences and emotions that filled me, each with a different color and texture, were ones I could never have anticipated when I first encountered the city, listening to Prince's <em>Kiss</em> in the Phantom that Yuni nuna and Juhani hyung had been so excited about.</p>
 
 <p>Looking back, ever since meeting him, it had been a relentless series of variables I couldn't foresee or prepare for. Not just the events — the feelings I had facing him as well.</p>
 
 <p>I recalled myself just a few days ago, thinking the meeting with Ms. Suki Kim was the biggest event of this trip to Hong Kong, feeling a shy excitement from just a single glance meeting mine in the rearview mirror. To put it kindly, I had been naive; to put it bluntly, I had been emotionally naked — without even a thin layer of fabric to protect myself from danger.</p>
 
-<p>I hadn't expected anything.</p>
+<p>I hadn't expected anything…</p>
 
 <p>I couldn't claim I hadn't held any expectation that last night's incident might become the catalyst for a change in our relationship, in his stance toward me. That was why I was ashamed of the hope that only I knew about.</p>
 
@@ -1581,7 +1581,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Suddenly, I remembered something he had said when he was absentmindedly eating the nuts Juhani hyung had brought to the VIP Preview. It had been an insignificant comment, tossed out casually as he passed by.</p>
 
-<p>"Someone take these away. I don't even like these, but if they're in front of me, I just keep eating them."</p>
+<p>"Someone please clear this away. I don't even like these, but if they're in front of me, I keep eating them."</p>
 
 <p>If our first time together had been emergency first aid for him, perhaps last night's sex was just an incident that occurred on the same principle as reaching absentmindedly for a snack.</p>
 
@@ -1593,7 +1593,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I hope this business trip turns into a good opportunity for you."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>I turned to look at him, but his face remained fixed on the dark, unlit screen — entirely blank.</p>
 
@@ -1617,7 +1617,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>There wasn't a distinct starting point from which this had begun. At least, I couldn't identify that point now.</p>
 
-<p>I had been bothered by the way he treated me, sometimes felt rebellious toward him, and had hoped that he, too, would feel provoked by me — that his expression would change, that he would see me again.</p>
+<p>I had been bothered by the way he treated me, sometimes felt rebellious toward him, and had hoped that he, too, would feel provoked by me — that his expression would change, that he would see me in a new light.</p>
 
 <p>Perhaps the feelings had begun to take root much earlier than I had expected.</p>
 

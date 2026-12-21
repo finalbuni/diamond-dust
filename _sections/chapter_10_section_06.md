@@ -65,7 +65,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Honestly, I like Hong Kong so much I could live here — but I don't find the Cantonese language all that appealing as a language."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"But when the Director speaks Cantonese, it's kind of sexy. Maybe it's because it's a side of him I don't usually see."</p>
 
@@ -123,7 +123,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hmm… isn't it a little revealing?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Unconsciously my gaze shifted toward him, and <em>click</em> — the shutter snapped in that instant. Whether it was from shyness at being unfamiliar with cameras, or perhaps because of his remark about it being revealing, my ears instantly grew hot.</p>
 

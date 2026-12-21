@@ -105,7 +105,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Suki Kim's studio."</p>
 
-<p>"…"</p>
+<p>“…….”</p>
 
 <p>"Sit and wait a moment. She'll be out soon."</p>
 
@@ -167,7 +167,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh my — your marketing is still as aggressive as ever."</p>
 
-<p>This time, Ms. Suki Kim blinked her eyes wide and tilted her head slightly, as if seeking my agreement. I could sense she didn't fully approve of his approach, but she didn't voice any stronger opposition.</p>
+<p>This time, Ms. Suki Kim widened her eyes at me and shook her head slightly, as if seeking my agreement. I could sense she didn't fully approve of his approach, but she didn't voice any stronger opposition.</p>
 
 <p>"We can't just keep standing here… I'm not much of a talker, so I don't have anything particularly good to say. If you're all right with it, would you like to take a slow look around my studio?"</p>
 
@@ -231,7 +231,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Take this painting."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>I was too surprised to react. I stared at Ms. Suki Kim with wide eyes.</p>
 
@@ -243,7 +243,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeehyeon-ssi, you're not very good with words either, are you?"</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>The question, coming from an unexpected direction, brought my feet to a stop. She wasn't talking about common eloquence or social skills. This was about knowing what language was most comfortable for me — something a person meeting me for the first time wouldn't know.</p>
 
@@ -259,11 +259,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That painting."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>"<em>Alienation</em> was a comfort to Awi."</p>
 
-<p>"……"</p>
+<p>“…….”</p>
 
 <p>Once, because Ms. Suki Kim remembered <em>Alienation</em>.</p>
 
@@ -289,13 +289,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>These were unbelievable stories. For me, who had already had to endure considerable tension just at the prospect of meeting Ms. Suki Kim… these were beyond what I could handle. Yet I couldn't stop listening.</p>
 
-<p>"Through your emotions, Yeehyeon-ssi, you appealed to the world, and people who spoke the same language understood and responded. Awi isn't a painter, but he is more sensitive to the language within paintings than anyone else. That's probably why he works in the gallery business now — even though he sometimes pretends to judge art only by its economic value."</p>
+<p>"You reached out to the world with your feelings, Yeehyeon-ssi, and people who spoke the same language understood and responded. Awi isn't a painter, but he is more sensitive to the language within paintings than anyone else. That's probably why he works in the gallery business now — even though he sometimes pretends to judge art only by its economic value."</p>
 
 <p>At that point, Ms. Suki Kim let out a faint chuckle. Something about her relaxed smile reminded me of the shape of his mouth.</p>
 
 <p>Her gaze, which had been sweeping diagonally across the floor, returned to me.</p>
 
-<p>"Yeehyeon-ssi's painting functioned, at least for one person, as a language they could understand. It offered a kind of empathy that no one — not even family, not even parents — could provide: the understanding that he wasn't the only one feeling alienation for a non-universal reason… Empathy for <em>alienation</em>."</p>
+<p>"Yeehyeon-ssi's painting spoke a language that at least one person could understand. It offered him a kind of empathy that no one — not even family, not even his parents — could provide: the understanding that he wasn't alone in feeling alienated for reasons most people couldn't relate to… Empathy for <em>alienation</em>."</p>
 
 <p>Empathy for <em>alienation</em>.</p>
 
@@ -311,7 +311,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>There was a bond between them that I could never wedge myself into. And perhaps… that was the most important element in their lives. They spoke the same language, and they were the only two people in the world who spoke it.</p>
 
-<p>No one can understand the alienation felt for such a non-universal reason. That's why I painted it.</p>
+<p>No one understands what it means to feel alienated for reasons most people can't relate to. That's why I painted it.</p>
 
 <p>Through that painting, someone other than Ms. Suki Kim shared those same feelings… and the fact that it was him — Liu Weikun, and no one else — suddenly felt like the final destination waiting at the end of my entire journey.</p>
 

@@ -55,7 +55,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Wow… ruthless, Baek Yuni."</p>
 
-<p>"The Director is just too uptight about things like that. Enjoy it. It's wonderful that you can give happiness to the babies this way. Inheriting a lot isn't all advantages — if you don't even enjoy the advantages you have, that's a loss."</p>
+<p>"You're too scrupulous about things like that, Director. Just enjoy it. You can give us babies something to enjoy this way, too. Inheriting a lot doesn't come with advantages alone — if you don't even enjoy those advantages, you're losing out."</p>
 
 <p>Juhani hyung stuck his head between the driver's and passenger's seats and joined the conversation.</p>
 
