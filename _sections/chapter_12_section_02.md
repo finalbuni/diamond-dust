@@ -51,7 +51,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>If nuna hadn't told me early on that the two of them were always like Tom and Jerry and I should just leave them be, I might have taken it as a genuine, emotionally charged confrontation — and regretted bringing up the subject.</p>
 
-<p>This was the first Friday after the Hong Kong trip, and we were finally having a late wrap-up dinner to catch up on the work that had piled up in the meantime.</p>
+<p>It was the first Friday after the Hong Kong trip, and only now, after dealing with the work that had piled up in the meantime, were we finally having our belated wrap-up dinner.</p>
 
 <p>When he told us to reserve wherever we wanted to eat, nuna chose a Chinese restaurant specializing in hot pot and dim sum. I'd tried dim sum in Hong Kong, but this was my first time having hot pot.</p>
 
@@ -75,7 +75,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Manager Han will stay behind."</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>The room fell silent at his unexpected declaration. The only sounds were the halved hot pot bubbling and the low murmur of noise seeping in from outside the private room.</p>
 
@@ -105,7 +105,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Actually, Manager Han suggested it. You practically commanded this entire art fair and were responsible for the venue — she thought you were ready to take on something bigger."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Nuna fell silent.</p>
 
@@ -119,7 +119,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Manager Han spoke, looking up at nuna sitting some distance away across the table. Instead of letting her emotions burst out, nuna composed herself, pulled it all together, and managed a smile.</p>
 
-<p>"Of course. I've been waiting for this moment for three years — I've learned everything just by being around, like the saying goes."</p>
+<p>"Of course. I've spent three years as the village school dog, waiting for this very moment."</p>
 
 <p>"Who called you a village school dog?"</p>
 
@@ -149,7 +149,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then, during the Chicago business trip... Yeehyeon-ssi will be all alone, won't you?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>"Why would Yeehyeonie be alone? Manager Han is here, and so am I."</p>
 
@@ -169,7 +169,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>At Juhani hyung's answer, everyone looked at me and laughed.</p>
 
-<p>It was moments like this when I was reminded that I was Phantom's youngest. I was the stoic maknae with no talent whatsoever for making people laugh with cute expressions or actions, but Yuni nuna, Juhan hyung, and Manager Han would sometimes look at me fondly just because I was younger.</p>
+<p>It was moments like this when I was reminded that I was Phantom's youngest. I was the stoic maknae with no talent whatsoever for making people laugh with cute expressions or actions, but Yuni nuna, Juhani hyung, and Manager Han would sometimes look at me fondly just because I was younger.</p>
 
 <p>And he was like that too.</p>
 
@@ -177,7 +177,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>So in moments like this, I wouldn't let myself get discouraged just because he didn't join the others in looking at me fondly.</p>
 
-<p>Expecting him to respond to my feelings the way others did would lead nowhere. Steadily suppressing expectations and learning to let go of hope was the best way to keep things from getting any worse. Probably.</p>
+<p>Nothing good would come of expecting him to reciprocate my feelings. Steadily suppressing expectations and learning to let go of hope was the best way to keep things from getting any worse. Probably.</p>
 
 <p>"Huh? Then Yeehyeon-ssi isn't coming to the second round?"</p>
 
@@ -189,7 +189,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Hyung said that with a subtle emphasis, and glanced sidelong at the man sitting across from him. It was probably an overthought, but sometimes hyung seemed like someone who knew things he hadn't been told, which was unsettling.</p>
 
-<p>"Aish, what's this. No fun. After all, you came here because of someone."</p>
+<p>"Aw, come on. That's no fun. Who do you think I came here for?"</p>
 
 <p>With that, Inwu hyung lightly bit the inside of my wrist before releasing it and letting go.</p>
 
@@ -205,7 +205,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The joy he'd expressed in Hong Kong about escaping the rainy season for a few days had amounted to nothing — Seoul was still deep in the monsoon. The rain that had kept everyone worrying about the humidity in the underground storage and exhibition hall all week was peaking today.</p>
 
-<p>"Inwu ssaem and Manager Han will need to call designated drivers... Director Liu, you didn't drink, right? Could you drop Yeehyeonie off on your way? It's raining so hard."</p>
+<p>"Inwu ssaem and Manager Han will need to call designated drivers... Director, you didn't drink, right? Could you drop Yeehyeonie off on your way? It's raining so hard."</p>
 
 <p>He had slipped his arms into a deep navy summer jacket and turned toward me at nuna's words.</p>
 
