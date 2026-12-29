@@ -3841,3 +3841,13 @@ a:hover {
 @media (max-width: 640px) {
   #site-update-banner .reader-survey__inner { gap: 12px; flex-wrap: wrap; }
 }
+
+/* Give tablet-sized reading columns proportional side gutters.
+   The 760px limit keeps the established wide-screen layout. */
+@media (min-width: 600px) {
+    .chapter-body .chapter,
+    .chapter-body .chapter-navigation,
+    .chapter-body .footer-utility .footer-contact {
+        width: min(760px, 84vw);
+    }
+}
