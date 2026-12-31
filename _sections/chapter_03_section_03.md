@@ -233,7 +233,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He rested both hands on the upper part of the steering wheel, leaning his upper body forward slightly, and turned to look at me. I held his gaze without looking away. The cigarette in his left hand looked as though it might brush against my hair.</p>
 
-<p>"Quietly. Peacefully. I hope your life here stays that way. Do we understand each other, Seo Yeehyeon-ssi?"</p>
+<p>"Without incident. Peacefully. I hope you'll live safely here. Do we understand each other, Seo Yeehyeon-ssi?"</p>
 
 <p>In that moment, the man who had seemed like the very symbol of a refined, elegant world — a Golden Alpha who looked as though he had never once touched dirt or dust — suddenly looked like someone from the underworld, someone who wouldn't hesitate to resort to threats or backroom schemes to get what he wanted. More convincing, even, than the private investigation agency director who had helped us get burner phones and find a place to rent.</p>
 

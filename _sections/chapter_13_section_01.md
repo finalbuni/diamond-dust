@@ -57,7 +57,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His presence, undeniably clear and free of any uncertainty, held me. The solidity and warmth of his chest and shoulders, pulling me away from the coldness at my back, spoke of his strength — different from mine, the condensation of his solitary time spent forging himself.</p>
 
-<p>While he opened the garage door with the remote and asked the designated driver to park the car, nestled in his arms, I repeatedly mumbled that I wanted to paint, that I needed his help. Like an unknown actor who enters an audition with only a single line prepared, filled only with desperation and no talent.</p>
+<p>As he opened the garage door with the remote and asked the designated driver to park the car, I stayed in his arms, mumbling over and over that I would paint, that I needed his help. Like an unknown actor who enters an audition with only a single line prepared, filled only with desperation and no talent.</p>
 
 <p>He tightened his jacket around me several times, holding me even more securely. His arms, wrapped around my waist and across my back to hold my shoulders, felt like a taut rope cinching around me, preventing me from sinking further into unproductive self-loathing and sentimental self-pity.</p>
 
@@ -83,7 +83,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's okay. It really is okay now."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Even though my whole body was soaked, my voice sounded dry and raspy.</p>
 
@@ -129,7 +129,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What's the big deal now..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Feeling my earlobes heat up at his amused tone, I took the mug he offered. It was warmed milk.</p>
 
@@ -193,17 +193,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The person I was getting to know through direct experience wasn't like that, yet he judged himself to be quite cold-blooded.</p>
 
-<p>"I'm glad you want to paint, but... I didn't expect you to show up looking like someone being chased by a ghost and expect me to listen to you surrender like that."</p>
+<p>"I'm glad you've decided to paint, but... I didn't want you to come here looking like someone being chased by a ghost and tell me as though you were surrendering."</p>
 
 <p>He set the glass down on the small table next to the chair. His gaze, which had been angled toward my shoulder, slowly traced upward until it met my eyes.</p>
 
 <p>"You asked for help, didn't you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"How can I help you? Tell me what kind of assistance you're looking for."</p>
 
-<p>That's what I had clearly said at the front gate. That I wanted to paint, that I needed his help. Though the words had slipped out unconsciously, I knew why I had said them.</p>
+<p>That's what I had clearly said at the front gate. That I would paint, that I needed his help. Though the words had slipped out unconsciously, I knew why I had said them.</p>
 
 <p>He watched me fuss with the teacup and repeatedly purse my lips, unable to open them, and let out a slight sigh.</p>
 
@@ -217,7 +217,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm being chased. I have to stay hidden."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His eyes flickered, narrowing slowly, as if he hadn't expected me to bring that up.</p>
 
@@ -229,7 +229,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Perhaps he wasn't asking about my reaction to <em>Alienation</em> for a similar reason.</p>
 
-<p>It was clear he didn't want to bring up certain difficult topics concerning others, and he wouldn't, even if he held genuine interest, let alone mere shallow curiosity.</p>
+<p>He didn't readily touch on the painful parts of other people's lives that they clearly didn't want to reveal. Not out of idle curiosity, of course, and probably not even out of genuine interest.</p>
 
 <p>If I wanted him to know about myself, if I needed him to, I had to open my mouth myself.</p>
 
@@ -237,7 +237,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I realized today... that everything could just end."</p>
 
-<p>In the dark shadow of the umbrella, the moment I recognized my father's older brother standing stock-still like a phantom, I intuitively knew that everything up to now had just been child's play on the palm of their hands — at least on Morae's father's.</p>
+<p>In the dark shadow of the umbrella, the moment I recognized my uncle standing stock-still like a phantom, I intuitively knew that all this time we'd been playing house in the palm of their hands — or at least in Morae's father's.</p>
 
 <p>Morae's prediction was correct.</p>
 
@@ -265,7 +265,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>My uncle hadn't come to us because he desired to steer his life in a preferred direction; he had come out of sheer necessity just to ensure their minimum daily survival.</p>
 
-<p>"As long as the debt remains, our family cannot be free from his house. And as for being able to live without debt... your uncle's situation is not good."</p>
+<p>"As long as we're in debt, our family can't be free of that household. And your uncle... isn't well-off enough to live without borrowing."</p>
 
 <p>As he mumbled this while looking down at the third glass he had poured but hadn't dared to touch, I sensed no resentment or anger toward Morae or hyung from my uncle. Instead, his face looked pained, as if he had been forced to participate in something he disagreed with. I could easily surmise the tense exchanges he must have had with Morae's father before coming to see us, the hours he spent agonizing over his own helplessness, unable to sleep, and tilting back soju glasses.</p>
 
@@ -299,7 +299,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But his point was correct. That was the essence of it.</p>
 
-<p>Morae's father had begun to make his move, so the priority was to send the couple away to a safe place as quickly as possible. I felt sorry for my uncle, but securing that extra day ultimately depended on that very situation.</p>
+<p>Morae's father had begun to make his move, so the priority was to get the couple somewhere safe as quickly as possible. I felt sorry for my uncle, but that was ultimately why I'd bought myself another day.</p>
 
 <p>"I don't... want anyone to get hurt."</p>
 
@@ -309,11 +309,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why? Do you think I'll solve things by hurting someone?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His faintly smiling face seemed to convey that it wasn't that he couldn't do such things, but rather that he chose not to — that he could easily approach the problem that way if he only decided to.</p>
 
-<p>It was the same look he had when he warned me about life with Manager Han, saying, "I hope life will be safe, peaceful, and secure, right? Seo Yeehyeon-ssi."</p>
+<p>It was the same look he had when he warned me about life with Manager Han, saying, "Without incident. Peacefully. I hope you'll live safely here. Do we understand each other, Seo Yeehyeon-ssi?"</p>
 
 <p>"Well, yes. In any case, money will be needed."</p>
 
@@ -321,7 +321,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"<em>I'm going to paint. Help me.</em> So that's what you meant."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>My resolution to try painting again had solidified a little earlier than this, but his interpretation of my reasons wasn't entirely off.</p>
 
@@ -379,7 +379,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What I want is an environment where Seo Yeehyeon-ssi can fully concentrate on his art without any further distractions. Moving the family elsewhere might be too much to ask, but at the very least, the debt needs to be settled for that to be possible."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I couldn't deny it.</p>
 
@@ -425,7 +425,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Perhaps he simply didn't know the terror of love.</p>
 
-<p>When one of two people who loved each other deeply disappears. When they can no longer be together due to outside interference. The consequences that follow are not limited to mere sentimental sadness or a few days spent weeping while drunk.</p>
+<p>When one of two people who loved each other deeply disappears. When they can no longer be together due to outside interference. The consequences that follow are not limited to mere sentimental sadness or a few days spent in a drunken haze.</p>
 
 <p>Their humanity would be destroyed and corrupted, rendering them incapable of existing as themselves any longer.</p>
 
@@ -435,7 +435,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The reason I fear those I love is probably because their lives can directly affect me as well. If they start to suffer, then seeing them in that state will cause me pain too."</p>
 
-<p>Even knowing how ridiculous this might sound, I couldn't help but be honest: perhaps for him, love was nothing more than a fleeting feeling that rose briefly to the surface of his emotions before fading away with time.</p>
+<p>If love, to him, was nothing more than something fleeting that rose briefly to the surface of his emotions before fading with time, I knew what I was saying might sound ridiculous. Even so, I couldn't help being honest.</p>
 
 <p>This was not only the story of my mother and father, Morae and hyung, but also my own story as I hesitated before this feeling that had just begun for him.</p>
 

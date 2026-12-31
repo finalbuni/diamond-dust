@@ -15,7 +15,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p><em>GHOST</em></p>
 
-<p>A phantom, a spirit. An existence so faint one can barely tell if it's even there. Terrifying, eerie, dreadful. Everyone claims to fear it — yet it drifts, alienated from our lives, nothing more than a hazy curiosity.</p>
+<p>A phantom, a spirit. A trace so slight one can barely tell whether it's there at all. Terrifying, eerie, dreadful. Everyone claims to fear it — yet it drifts vaguely, <em>alienated</em> from our lives, at times nothing more than a curiosity.</p>
 
 <p>The room was heavy with the damp weight of the day's relentless monsoon rain.</p>
 
@@ -51,7 +51,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Of course there was someone else. Do you think I'd call it a Changing just because I knotted and ejaculated alone?"</p>
 
-<p>Brow furrowed, eyes shut, fingers pressed to his temple, the man replied with barely concealed irritation. He regretted it almost immediately and apologized politely.</p>
+<p>Brow furrowed, eyes shut, fingers pressed to his temple, the man replied with a trace of irritation. Almost immediately, he regretted taking his frustration out on the other person and apologized politely.</p>
 
 <p>"The first problem is... it wasn't something I did of my own will. Nor did I have the other person's consent."</p>
 
@@ -79,25 +79,25 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But it hadn't taken long to conclude that he — someone who had learned painting from Manager Han so long ago — was not a person worth being wary of.</p>
 
-<p>What first caught his attention was the quiet diligence with which he fulfilled his duties, never causing a fuss. The simple movements were aesthetic enough to hold the eye: fingers slipping a pamphlet into an envelope, the slight upward tilt of his profile as he hung or removed a piece in the exhibition hall.</p>
+<p>What first caught his attention was the quiet diligence with which he fulfilled his duties, never causing a fuss. The simple movements were aesthetic enough to hold the eye: fingers slipping a pamphlet into an envelope and sealing it, the slight upward tilt of his profile as he hung or removed a piece in the exhibition hall.</p>
 
 <p>From his features, to the lines of his body in motion, to his gaze and voice — he seemed as though he had just been washed clean, still dripping, perpetually hesitating at the boundary between boyhood and youth.</p>
 
 <p>He wasn't particularly sociable and appeared shy around strangers, but he never put up walls or turned hostile. The calm way he endured Choi Inwu's relentless advances was proof enough of that. The fact that he was neither intimidated nor rattled spoke of something upright in him.</p>
 
-<p>"I'm... not an Omega either."</p>
+<p>"Um... I'm not an Omega... either."</p>
 
 <p>His face wore a look of mild difficulty, and his eyes were so transparent they seemed to hide nothing, fabricate nothing.</p>
 
 <p>From the moment he declared he was a Beta — neither Alpha nor Omega — he became more than just an object of observation and curiosity for the man. He became an unsettling, subtly compelling unknown territory.</p>
 
-<p>"But he seemed absolutely certain he was a Beta. Here, anyone capable of pregnancy is exempt from military service. I confirmed through his documents that he completed his mandatory service normally — which means that at least before enlisting, no Omega manifestation had occurred. If he had manifested in the military, a normal discharge would have been impossible. That leads to the conclusion that he hadn't manifested as an Omega even recently."</p>
+<p>"But he seemed absolutely certain he was a Beta. Here, anyone capable of pregnancy is exempt from military service. I confirmed through his documents that he'd been discharged after serving on active duty — which means that at least before enlisting, no Omega manifestation had occurred. If he had manifested in the military, a normal discharge would have been impossible. That leads to the conclusion that he hadn't manifested as an Omega even recently."</p>
 
 <p>He remembered the direct gaze that had met his own, the one insisting that even if he were an Omega, he wouldn't have hidden it. Those dark eyes — not yet fully mature but never vague — had felt like a distilled essence of the pure, unspoiled time everyone carries within them.</p>
 
 <p>"I released a small amount of pheromones just to see how he'd react. There was no question he was an Omega, yet he was claiming to be a Beta. I couldn't believe it."</p>
 
-<p>He could barely remember how long it had been since he last released his pheromones. To think he had done it simply to confirm whether or not someone wasn't truly an Omega. No matter how many times he replayed it, it was an unbecoming thing to have done.</p>
+<p>He could barely remember how long it had been since he'd last released his pheromones. To think he'd done so simply to find out whether someone really wasn't an Omega. No matter how many times he replayed it, it was decidedly unlike him.</p>
 
 <p>"The first few times it felt like hitting a wall, but soon he started to react. He began responding to my pheromones with his own — open, receptive. I thought he must be some more complex, lesser-known type of Omega. He could sense my pheromones and react to them, yet he thought they were... the scent of cologne."</p>
 
@@ -107,11 +107,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The man shook his head slowly but without hesitation at the interpretation offered from the other end of the line.</p>
 
-<p>"No... He's not someone who would be calculating about something like that. If he had known what pheromones were and was acting, I would have noticed. Surely I'm capable of seeing through the act of someone ten years younger than me..."</p>
+<p>"No... He's not someone who would be calculating about something like that. If he'd known they were pheromones and had only been pretending, I would have noticed. Surely I wouldn't fail to see through an act put on by someone ten years younger than me... would... I?"</p>
 
 <p>The recognition that he had, in fact, used pheromones to seduce that very person — ten years his junior — to the point of losing his mind, three times, made the man fall briefly silent, embarrassed by himself.</p>
 
-<p>He could only hope Choi Inwu didn't remember the time he had scolded him for having feelings for someone that much younger. But until now, someone that much younger simply hadn't been his type. He had never once considered a partner ten years younger — not as a romantic prospect, not even as someone to take to bed.</p>
+<p>He could only hope Choi Inwu didn't remember the time he had scolded him for having feelings for someone that much younger. But until now, younger partners simply hadn't been his type. He had never once considered a partner ten years younger — not as a romantic prospect, not even as someone to take to bed.</p>
 
 <p>"Anyway... he had some trouble, and though it's a method I absolutely do not prefer... I used pheromones to sleep with him, to calm him down. He reacted clearly. More intensely than anything before — and he released his own pheromones, strong ones. I was convinced he really was an Omega, but..."</p>
 
@@ -135,9 +135,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Perhaps a reassuring answer had come from the other end; the man cleared his throat and continued.</p>
 
-<p>"Areas with developed sweat glands, places with strong body odor, the inner walls and bodily fluids — all of it registering more intensely there matched the characteristics of pheromones. He also reacted more sensitively to my pheromones than before, becoming honest about desire in a way that was completely unimaginable given his usual personality. When I pushed inside... we were both already entirely dominated by pheromones, not in our right minds, and when I came back to myself... I had already knotted and attempted a Changing. I couldn't... control anything. Couldn't defend against any of it."</p>
+<p>"Areas with developed sweat glands, places with strong body odor, mucous membranes and bodily fluids — all of it registering more intensely there matched the characteristics of pheromones. He also reacted more sensitively to my pheromones than before, becoming honest about desire in a way that was completely unimaginable given his usual personality. When I pushed inside... we were both already entirely dominated by pheromones, not in our right minds, and when I came back to myself... I had already knotted and attempted a Changing. I couldn't... control anything. Couldn't defend against any of it."</p>
 
-<p>The man's voice lost its strength as he went on, growing hollow and distant. He cast a blank gaze into nowhere, like someone stripped of even the most basic human right — the right to govern oneself — insufficient even for self-reproach.</p>
+<p>The man's voice grew weaker and more distant as he went on. What he felt went beyond self-reproach. He stared vacantly into nothing, like someone who had been stripped of even his last right as a human being — the right to govern himself as he wished.</p>
 
 <p>Narrowing his eyes as if reaching for the faint outline of a barely remembered dream, the man slowly shook his head.</p>
 
@@ -145,9 +145,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The man emptied what remained in his glass in a single swallow. He wiped his lips roughly with the back of his hand — blue veins tracing down to his fingers — then hunched forward and dragged his hands through his hair.</p>
 
-<p>"I know. A change doesn't come from one or two attempts at Changing. But... a defensive wall that had never once been breached was broken through so easily. And by the most vulnerable opponent I never could have imagined. Do you understand what I'm saying?"</p>
+<p>"I know. A change doesn't come from one or two attempts at Changing. But... a defensive wall that had never once been breached was broken through so easily. And it fell to the weakest enemy imaginable, one I'd never even considered. Do you understand what I'm saying?"</p>
 
-<p>His bare shoulders and chest seemed to swell tighter with the force of it.</p>
+<p>His bare shoulders and chest seemed to swell tighter with the intensity of his emotions.</p>
 
 <p>"What's even more astonishing is that after knotting and ejaculating inside him, his body was completely unharmed."</p>
 
@@ -169,9 +169,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Through education, the man knew what kind of instinct produced that sort of rage and desire — the kind that seemed to lift the entire body off the ground.</p>
 
-<p>The protective instinct an Alpha develops for his Omega when he has kept a steady bond with that one Omega over a long period of time. At least, it was probably the closest sensation to that.</p>
+<p>The protective instinct an Alpha develops toward his Omega after maintaining an ongoing relationship with that one Omega alone for a long time. At least, that was probably the closest thing to what he had felt.</p>
 
-<p>Though the physical circumstances that gave rise to such devotion had largely vanished in the modern era, he also knew about the Alpha trait — rare now, but documented — where an Alpha who remains faithful to a single Omega will not hesitate to lay down his life for that Omega.</p>
+<p>Though such circumstances had largely disappeared in the modern era, making it a rare occurrence, he also knew of the Alpha trait whereby an Alpha who remained faithful to a single Omega would not hesitate to lay down his life for that Omega.</p>
 
 <p>The sex education teacher at the time had explained it matter-of-factly: because of the biological imperatives of Alphas and Omegas, which prioritize reproduction, the safety of the Omega who can become pregnant is placed first. That detached explanation had made the boy deeply uncomfortable, as if it reduced him to nothing more than a vessel for breeding.</p>
 
@@ -181,7 +181,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He found no displeasure in that uncharacteristic spirit of sacrifice. But he couldn't understand it either.</p>
 
-<p>For one thing, this person was not an Omega he had spent years building a bond with. More than that — setting aside whether he was his Omega or not — he wasn't even an Omega. How could his Alpha instincts possibly be stirred by someone whose very existence was uncertain?</p>
+<p>For one thing, this person was not an Omega he had been in a relationship with for years. More than that — setting aside whether he was his Omega or not — he wasn't even an Omega. How could his Alpha instincts possibly be stirred by someone whose very existence was uncertain?</p>
 
 <p>"The second time, I was completely dominated by his pheromones, pulled along until I knotted again — and performed another Changing. After the first mistake, I fought to hold onto myself, to stay conscious, but it was useless. His pheromones were like he was deliberately provoking and urging me to knot him, to Change him. It's no longer just a matter of my pheromones drawing out his..."</p>
 

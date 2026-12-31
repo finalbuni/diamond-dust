@@ -47,9 +47,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His eyes, fixed on me as if he had been certain I would come, showed no disturbance. His presence felt so expectant that I could only conclude he had been waiting for me, as if my arrival was not my own will but due to some supernatural summons from him.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The question of why I was there, the tempting words saying I wanted to sleep with him — all of it was omitted. Those words felt like accessories that were not even pretty, just cumbersome.</p>
 
@@ -69,7 +69,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm fine with it..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"When I sleep with Seo Yeehyeon-ssi, I feel like I can't control myself very well."</p>
 
@@ -95,7 +95,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Aren't you uncomfortable with having sex with an Alpha?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Startled by the unexpected question, I turned my head to face him. I slowly shook my head no. His hand, which had been stroking my cheek, moved deeper and traced my earlobe.</p>
 
@@ -171,7 +171,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If anyone saw, they'd know exactly what Seo Yeehyeon-ssi did all night. Don't you care?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>While his lips softly met and parted above, whispering in a low, sweet voice, his hands below — behind me — were circling and rubbing around my hole, sometimes gripping my hips tightly as if he couldn't bear it, explicitly signaling his desire. Because of his actions, I had absolutely no room to think of a witty or suitably sexy response for the situation.</p>
 
@@ -181,7 +181,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Just... whatever you were doing, Director...."</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>For a moment, he frowned and his eyes flashed from between his narrowed eyelids.</p>
 
@@ -231,7 +231,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Anyone would look at you and think you've been kissing all night. You plan to walk around looking like that?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Why are you so lewd, Seo Yeehyeon-ssi?"</p>
 
@@ -259,7 +259,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He cupped my hips with both hands, rubbing them in a circular motion from the outside in, gathering the flesh toward the center... as he gazed at me with eyes that seemed to boil.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Meeting his gaze, I slowly began to crawl upward. Sensing what I wanted, he smiled slyly and, in the opposite direction from me, slid his body, which had been half-reclining against the pillow, downward.</p>
 
@@ -451,7 +451,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Is my smell like that too?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I felt as if he had seen right through me. It wasn't a profound statement, but for a moment, I couldn't breathe. It felt like he had discovered every dirty thought I had about his scent.</p>
 
@@ -485,7 +485,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"No, put your hips over here."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Though I hesitated, it was only for a moment. Dazed by the vibrating scent, I swayed as if I had lost my sense of direction and shifted my position on his stomach, just as he told me to.</p>
 
@@ -545,7 +545,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Its thickness, length, color, and smell. No matter how I looked at it, it never appeared safe.</p>
 
-<p>But I hadn't come to this room to protect myself anyway. Just before climbing onto the bed, hadn't I told him I wanted to "change"?</p>
+<p>But I hadn't come to this room to protect myself anyway. Just before climbing onto the bed, hadn't I told him I wanted to "change completely"?</p>
 
 <p>I immersed myself in savoring every part of his shaft with a devotion beyond what I had felt for sweet ice cream in childhood. Just as when I kissed him and swallowed his saliva, I felt that his pre-come, which lubricated and dripped from his cock, was mixed with an essence that condensed his very scent. It didn't matter if it was just a feeling. This sensation alone, like swallowing the pure extract of his fragrance, was enough.</p>
 
@@ -663,7 +663,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're a model student."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I soon understood the reason for his sudden remark. Before I knew it, the coarse hair of his pubic mound was brushing against the entrance of my hole.</p>
 
@@ -845,7 +845,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What you did last time..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Do that for me. Knotting... do that again."</p>
 
