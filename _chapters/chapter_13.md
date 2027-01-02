@@ -397,7 +397,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know."</p>
 
-<p>"Are you alright with being so complicatedly entangled with me?"</p>
+<p><em>Are you sure you're all right with getting so entangled with me?</em></p>
 
 <p>"Honestly, I'm terrified whether I can actually repay such a large sum... But if it doesn't work out with the paintings, I promise I will repay you by doing other work."</p>
 

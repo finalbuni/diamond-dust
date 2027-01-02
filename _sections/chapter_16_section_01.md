@@ -59,7 +59,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>But that scene had no reality to it now. Not a genuine memory of time spent with my family, but something that felt like a video staged to perform happiness. And then, as if the signal had been scrambled, the screen crackled and went dark. Like our plans — none of the options had ever materialized.</p>
 
-<p>The moment I sensed I had dug up too much, I felt a safety catch click at the back of my neck, deep inside my chest. A signal to stop.</p>
+<p>The moment I sensed I'd dug up too much, it felt as though a safety mechanism deep inside my chest had suddenly grabbed me by the back of the neck. A signal to stop.</p>
 
 <p>I pulled my gaze away from the girl flipping through a travel guide covered in colorful tape tabs and sticky notes marking important pages, and stood up.</p>
 
@@ -95,7 +95,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>On the contrary, he looked as though he hadn't expected me to be this surprised.</p>
 
-<p>Honestly, it wasn't surprise so much as relief. I was so glad to see him that I didn't know how to manage my expression. It was only after seeing Morae and hyung off safely that I'd realized just how frayed my heart had been over the past few days — as though someone had squeezed it mercilessly — and so his completely unexpected appearance was a joy. Just seeing him felt like the beginning of healing.</p>
+<p>Honestly, I was more glad to see him than surprised. So glad that I didn't know how to manage my expression. It was only after seeing Morae and hyung off safely that I'd realized just how frayed my heart had been over the past few days — as though someone had squeezed it mercilessly — and so his completely unexpected appearance was a joy. Just seeing him felt like the beginning of healing.</p>
 
 <p>He was already exerting the influence he held over me as someone I liked.</p>
 

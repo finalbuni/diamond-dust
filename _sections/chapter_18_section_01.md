@@ -129,7 +129,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Hyung looked at me for a moment, shrugged, and looked back down at the sheet music.</p>
 
-<p>"It's a story without much meaning. Something I could tell a stranger on the street. I have a loose mouth."</p>
+<p>"It's nothing particularly meaningful. I could tell the same story to some stranger on the street. You know I'm not exactly tight-lipped."</p>
 
 <p>Maybe so.</p>
 
@@ -173,9 +173,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Whatever his own assessment of himself, to me, hyung — who could confide these stories so honestly, without embellishment — still seemed brilliant.</p>
 
-<p>Hyung’s long, thin fingers moved quickly and precisely along the fingerboard, pressing down the strings. To my eyes, his hands were the most beautiful, but hyung’s hands were also so thin that the movement of the bones was visible beneath the skin on the back of them — and there was another kind of charm in that.</p>
+<p>Hyung's long, thin fingers moved quickly and precisely along the fingerboard, pressing down the strings to produce each note. To me, his hands were still the most beautiful, but there was a different kind of charm to hyung's hands, so thin that I could see the bones moving beneath the skin.</p>
 
-<p>They looked dry and cold, but moved with delicate precision, a fragility that seemed to quietly plead for connection... something like that.</p>
+<p>They looked dry and cold, yet moved so delicately, with a fragility that seemed to cry out in loneliness... something like that.</p>
 
 <p>Perhaps it's not only art but music too that is closer to poetry than to a novel. Even as an outsider with no way to explain it logically, listening to hyung’s playing, I knew. Hyung wasn't a shallow, lucky person with nothing underneath, the way he described himself.</p>
 
@@ -219,7 +219,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Lucky you, Seo Yeehyeon."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He said it like he knew something. I didn't know how to react and just stood there biting my lip. Hyung turned to face me with an even more bewildered expression.</p>
 
@@ -251,7 +251,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But I never thought you would even consider someone like Director as a romantic prospect. I'm genuinely surprised."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I asked the reason silently through my expression as hyung turned back toward the mirror.</p>
 
@@ -297,7 +297,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"From your perspective, do Baek Yuni and I seem very close to Director?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Hyung gulped the beer like someone drinking to numb themselves and wiped his mouth roughly with the back of his hand.</p>
 
@@ -307,7 +307,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Hyung's assessment was partly right and partly off.</p>
 
-<p>If it were the old me, I might have agreed with hyung’s read of him. But if the version of him hyung was describing — unwilling to clearly define or take responsibility for a relationship — was laziness, then I hadn't been much different from that myself, all the way up until now.</p>
+<p>If it were the old me, I might have agreed with hyung's assessment of him. But if what hyung was describing was a kind of complacency — an unwillingness to clearly define a relationship or take responsibility for it — then I hadn't been much different myself, all the way up until now.</p>
 
 <p>On the bed, he had prioritized my pleasure over his own desires, and through prolonged, attentive caresses, he awakened not just my cock but every corner of my body to pleasure. Afterward, the aftercare was so careful it was more embarrassing than the sex itself, and his kisses were sweet enough to make me delusional.</p>
 
@@ -321,7 +321,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Every time hyung lifted the beer can to his lips, the metal of his piercing clinked against it. I thought about asking for a can myself. I even wanted to smoke, for the first time in a while. But I didn't ask for either. I just kept fiddling with the phone in my hand.</p>
 
-<p>"I live the way I live — meeting older men, keeping things purely physical — Director knows all of it. But he never touches it. He might say he'd stop Baek Yuni if she tried to go abroad, but when the actual moment came, he wouldn't say a word about what she should or shouldn't do. What I mean is, he has a pathological aversion to interfering in other people's lives. Director is kind and warm, and I'm genuinely grateful for that. But... he never tries to get into someone's real depths, and he doesn't let anyone into his own. That's Liu Weikun-ssi."</p>
+<p>"Director knows all about the way I live — meeting older men, keeping things purely physical. But he never interferes. He might talk as though he'd stop Baek Yuni from going abroad to study, but if that moment actually came, he wouldn't say a word about what she should or shouldn't do. What I mean is, he has a pathological aversion to interfering in other people's lives. Director is kind and warm, and I'm genuinely grateful for that. But... he never tries to reach the deepest parts of another person, and he doesn't let anyone reach his own. That's Liu Weikun-ssi."</p>
 
 <p>As he drained the last of his beer in one go, hyung's profile looked less like he was talking about my feelings and more like he was voicing his own. It seemed like a complaint about Liu Weikun — how he never tried to enter the real depths of others, and never let anyone enter his.</p>
 
@@ -339,7 +339,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hyung."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"For the next sketch... could you do it... nude?"</p>
 
@@ -453,7 +453,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Tired? You're quiet."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He leaned forward slightly, resting his arms on his crossed legs, and reached out with his left hand to toy with my hair.</p>
 
@@ -495,7 +495,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>With an expression like he was forcibly containing a smile that wanted to burst out, he raised our joined hands and kissed my fingers. He didn't pull his lips away immediately, holding my gaze for a moment.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Then he reached out with his other hand and pinched my lower lip. Our own form of physical affection — a substitute for a kiss.</p>
 

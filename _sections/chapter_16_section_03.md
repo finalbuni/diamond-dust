@@ -69,7 +69,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"...Thank you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He stopped mid-motion and looked down at me with surprised eyes, then slowly lowered his arms and transferred the cigarette from his mouth to his fingers.</p>
 

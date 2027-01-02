@@ -25,7 +25,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Once the staff member who had taken our order left, Morae leaned her arms on the table, tilted her upper body forward, and asked with a playful lilt. Her usual tone made me wonder if I'd somehow misread why we were meeting.</p>
 
-<p>Around noon, he had called to say it would be best if hyung and Morae moved out of their place immediately — he had a temporary residence ready. He'd also suggested holding the meeting with my father's older brother there, since the security was tight. He added that if the two of them were mentally prepared, he could have everything arranged for them to leave Seoul tomorrow, or even tonight.</p>
+<p>Around noon, he had called to say it would be best if hyung and Morae moved out of their place immediately — he had a temporary residence ready. He'd also suggested holding the meeting with my uncle there, since the security was tight. He added that if the two of them were mentally prepared, he could have everything arranged for them to leave Seoul tomorrow, or even tonight.</p>
 
 <p>I had been sunk in a sleep that felt like death, and with my mind still dulled, I couldn't keep up with his pace. I'd expected his work to be efficient rather than slow or clumsy, but I couldn't help being surprised by how much faster and more meticulous he was than I'd imagined.</p>
 
@@ -91,13 +91,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"We're going to stay together. Until we ourselves decide we no longer want to be."</p>
 
-<p>From under the deep brim of his cap, my uncle watched them both in silence for a moment. Then he let out a low, wounded groan — the sound of something carrying far more than words — and looked away.</p>
+<p>From under the deep brim of his cap, my uncle watched them both in silence for a moment. Then he let out a deep groan like a wounded animal, as though it carried a world of unspoken words, and looked away.</p>
 
 <p>A group of four or five elegant middle-aged women passed by us, exchanging cheerful pleasantries on their way out. When the surrounding noise died down and only Schumann's piano trio remained, low in the background, my uncle spoke again, heavier than before.</p>
 
 <p>"If I were to... kneel here and beg you... is there truly no way you'd come back?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Everyone at the table went silent.</p>
 
@@ -113,7 +113,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Because he had only said "coffee," my uncle's coffee had been served hot. But it probably wouldn't have mattered what kind it was. As if unable to feel the heat or the taste, he lifted the cup — which looked impossibly small against his thick hands and fingers — took a sip of the hot coffee, set it down, and spoke.</p>
 
-<p>"I'm an uneducated man, so I don't understand the things you talk about — freedom of choice, the self, all of that. Honestly, I do think this is just youthful passion, emotions running hot, a kind of childish game. I understand how you feel right now, like you'll die if you're apart, like you can't live without each other... I'm not entirely unaware of how you kids feel."</p>
+<p>"I'm an uneducated man, so I don't understand the things you talk about — freedom of choice, the self, all of that. Honestly, I do think you're just playing house without knowing any better, intoxicated by your emotions and youthful passion. I understand how you feel right now, like you'll die if you're apart, like you can't live without each other... I'm not entirely unaware of how you kids feel."</p>
 
 <p>While listening to my uncle speak, I had to clench my own hands on my lap. His words made me more anxious than back when he used to simply shout without trying to listen. Empathy is more effective at persuading people than coercion or pressure — and the two of them were already struggling under guilt as it was.</p>
 
@@ -137,9 +137,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Morae, who had been staring at a fixed point on the table, opened her mouth in a voice stripped of all emotion, dry and tight.</p>
 
-<p>"As you say — I won't die without Seo Yeehan."</p>
+<p>"As you say, ahjussi — I won't die without Seo Yeehan."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>My anxious gaze shifted naturally toward Morae. The grip on my uncle's arm loosened.</p>
 
@@ -177,7 +177,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>When she slowly turned her gaze back to the table, her face had returned to its earlier state — no emotional openings, no visible vulnerability. Yet it didn't seem unfeeling. Instead, a pain radiated from her, like someone holding a mouthful of something intensely bitter.</p>
 
-<p>With an expression that looked completely steady on the surface, hollow of feeling, she said:</p>
+<p>With a seemingly hollow expression and voice that betrayed no outward wavering, she said:</p>
 
 <p>"When you truly feel it can't go on like this anymore, please tell my father. Tell him that his monstrous daughter, his female Alpha... is grateful he raised her. That he doesn't need to live in fear anymore. That he should just... live in peace."</p>
 
@@ -209,7 +209,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Having said the word love out loud, or perhaps simply amused that he had attempted to define it at all, my uncle shrugged his shoulders and let out a small laugh.</p>
 
-<p>"Wherever you go... don't tell anyone. Not even me. If I find out, I might break under your father's threats and let something slip. Just... go, without saying a word to anyone."</p>
+<p>"Wherever you go... don't tell anyone. Not even me. If I find out, I might break under your father's threats and let something slip. Just... live your lives without telling anyone."</p>
 
 <p>My uncle said it evenly, then exhaled the last drag of his cigarette in an unusually long breath that came out like a sigh.</p>
 
@@ -245,7 +245,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm... painting again."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Someone who thought highly of my old work offered me good terms to start again... It's not strange or dangerous money, so please don't worry. Just pay off the debt first."</p>
 
@@ -253,13 +253,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>My parents were the sort of people who were satisfied as long as they could keep painting while maintaining a minimal livelihood, so there had never been anything in our household you could call savings or real assets. I wasn't too young to understand that taking on my father and me in that state must have been a significant burden. And unless some major change came over my father, he would likely never leave that place. Paying off this debt gave my uncle no reason at all to feel indebted to me. If anything, I was the one who should have been apologizing.</p>
 
-<p>I watched my uncle's back as he removed the plastic from the automatic umbrella dispenser and was about to open it. After a moment's hesitation, I finally spoke.</p>
+<p>I watched my uncle from behind as he slipped the plastic sleeve off his umbrella and was about to open it. After a moment's hesitation, I finally spoke.</p>
 
-<p>I hadn't wanted to ask — it felt like a defiance no one would even acknowledge, a pointless one. But I couldn't not ask. Something in my blood pulled at me, and a helpless surge of injustice rose up.</p>
+<p>Out of a pointless defiance that no one would even recognize, I'd wanted to refrain from asking. Yet I couldn't bring myself not to ask, and I felt a sudden, bitter sense of injustice at the pull of blood ties.</p>
 
 <p>"How is Father...?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>My uncle turned back and simply pressed his lips together once, without a real answer. I managed a weak smile — as if to say I understood — and rubbed the back of my neck.</p>
 
@@ -277,7 +277,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The people here, dressed in expensive clothes and carrying themselves with a quiet, unhurried confidence, seemed like the standard of normalcy — as if most people in the world must live this way, as though everyone here shared the same refined air. Like the fishermen at the co-op auction who all resembled each other as they haggled over the saury caught at dawn.</p>
 
-<p>Now that even my uncle was gone, I was the only one here — in my worn Converse and old jeans — that didn't fit.</p>
+<p>Now that even my uncle was gone, I was the only one here — in my Converse sneakers and worn jeans — whose color didn't belong.</p>
 
 <p>I felt a faint, uncomfortable distance in the thought. And yet, it was somewhat absurd: I, too, had arrived here in a nice car.</p>
 
@@ -297,7 +297,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Morae had calmed down. Far from looking embarrassed or awkward about her earlier tears, she smiled at me the way she always did while holding hyung's hand, and I simply smiled back.</p>
 
-<p>Everyone around them — the surf camp owner included — had always told hyung, half-jokingly and half-seriously, that he really needed to treat Morae well, that she was worth a hundred times more. And honestly, somewhere along the way I had unknowingly come to hold the same thought.</p>
+<p>Everyone around them — the surf camp owner included — had always told hyung, half-jokingly and half-seriously, that he really needed to treat Morae well, that she was far too good for him. And honestly, somewhere along the way I had unknowingly come to hold the same thought.</p>
 
 <p>But watching the two of them today, holding each other's hands tightly in a way they usually didn't, I understood that view had only ever been a surface reading of their relationship.</p>
 
@@ -307,7 +307,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>On the surface it had seemed like hyung was the one who couldn't do without Morae. But watching them today, I understood the reverse was just as true. It struck me freshly.</p>
 
-<p>Rudely to both of them — for the first time — I felt relieved that hyung was there beside Morae.</p>
+<p>It was unfair to both Morae and hyung, but for the first time, I found myself glad that hyung was there beside her.</p>
 
 <p>Morae hooked her free arm over my shoulder and said, casually:</p>
 
@@ -343,7 +343,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Back then, waiting in a hotel room for his call before going to meet Ms. Suki Kim. Now, standing at the window of the penthouse he had arranged for Morae and hyung. Both of those moments had been made by his goodwill.</p>
 
-<p><em>Is it truly all right for you to become so entangled with me?</em></p>
+<p><em>Are you sure you're all right with getting so entangled with me?</em></p>
 
 <p>I had answered his question by saying I would repay the debt, even if it meant taking other work, but in truth I was afraid. Not afraid of some third-rate movie scenario — of being caught at a disadvantage, of being used.</p>
 
@@ -357,7 +357,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yes?"</p>
 
-<p>[......]</p>
+<p>[…….]</p>
 
 <p>As if he hadn't expected me to pick up. A beat of silence from the other end. Then a deep sigh, the kind that might be suppressing anger — or might be profound relief.</p>
 
@@ -393,7 +393,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A low resonance, like something vibrating deep metal from the base of his throat — a pleasant laugh and a pleasant voice.</p>
 
-<p>Hearing his voice over the phone made me feel as if all the blood in my veins had drained away at once. I bit my lower lip and closed my eyes, a dim sense of dismay settling over me at the realization that this was more serious than I'd expected.</p>
+<p>Hearing his voice over the phone made me feel as though all the blood in my veins had turned sweet. I bit my lower lip and closed my eyes, a sense of dismay settling over me as I realized this was more serious than I'd expected.</p>
 
 <p>He wasn't making his voice especially sweet. I was simply receiving everything about him that way.</p>
 
@@ -423,9 +423,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I pulled my forehead from the glass and looked forward. My own face, reflected in the black window that mirrored the nighttime city, was burning red.</p>
 
-<p>"Because I... cleaned up right away... it was much better than last time."</p>
+<p>"Maybe because... everything was cleaned up right away... it was much better than last time."</p>
 
-<p>[......]</p>
+<p>[…….]</p>
 
 <p>His silence made my face heat further. I had wanted to say it casually, naturally — and I didn't think I had succeeded.</p>
 
@@ -449,7 +449,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Thank you so much for all of this... I wouldn't have known how to solve it on my own. There would have been no answer."</p>
 
-<p>He was quiet for a moment. Not the kind of silence that gauges the weight of words or probes for weakness — the kind that leaves space empty, patiently waiting for something to settle into it. The kind I didn't want to break.</p>
+<p>He was quiet for a moment. Not the kind of silence in which someone weighs the meaning of the other person's words, searching for a way to avoid losing anything — but one that leaves time empty, quietly waiting for emotions to pool in it. The kind I didn't want to break.</p>
 
 <p>[So... you'll wear it, won't you? The sexy lingerie.]</p>
 
@@ -575,7 +575,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Morae had stayed by my side since that vague, bewildering time when I didn't know how to handle my own existence.</p>
 
-<p>Whether it was his experience or his innate intuition, the fact that his words had understood me just as well as hers did — that still felt astonishing, even now, thinking back on it.</p>
+<p>Whether it was his experience or his innate intuition, his words showed that he understood me just as well as Morae did — and even now, thinking back on them, I still found that astonishing.</p>
 
 <p>"Isn't that why your Director helped us? To build an environment where you can paint without worrying. Whether that's because he's personally a fan of your work or because he has a gallery owner's instinct, either way — he must have judged that you're worth that investment. So just focus on your painting. Oh, and please keep it a secret from the Director that I initially suspected he might be in cahoots with my father."</p>
 
@@ -597,7 +597,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was as nerve-wracking as confessing directly to him, my heart lodged somewhere in my throat. But I already knew it was ultimately pointless. What could I possibly confirm by asking someone who wasn't the person involved?</p>
 
-<p>"I'm like that too, actually. I'm also... afraid of becoming someone's person. Of sharing everything with them."</p>
+<p>"I'm like that too, actually. I'm also... afraid of forming a special relationship with just one person... of sharing everything with them."</p>
 
 <p>That was why the thought of Morae and hyung breaking up frightened me too. The deeper the empathy when two people are together, the more destructive the severance. I had experienced that force hitting the very center of my existence. Both the impulse to leap toward someone and the impulse to flee — ultimately, those all trace back to things that have already happened.</p>
 
@@ -607,7 +607,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You keep being drawn to that person — that's why you're asking. Isn't it."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Morae's face as she asked was calm. I hadn't said I was drawn to anyone — but she was asking with complete certainty. There seemed no point in denying it. I managed a nod, my face burning.</p>
 
@@ -619,11 +619,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Morae's voice had dropped suddenly, as if she'd become conscious of someone overhearing. I looked at her face, unsure if I'd misheard, but she seemed completely absorbed in thought and didn't notice my gaze.</p>
 
-<p>"Earlier I spoke as if I had the confidence not to be swayed by mere whims of the heart — but as he said, hearts can change, and no one can be certain about the future. Whatever ending awaits, I won't regret the act of choosing it myself — but that doesn't mean I'm not at all afraid of the pain that choice might bring. Whether it's the loss of parting from Seo Yeehan, or guilt toward my family...."</p>
+<p>"Earlier I spoke as if I had the confidence not to be swayed by mere whims of the heart — but as ahjussi said, hearts can change, and no one can be certain about the future. Whatever ending awaits, I won't regret the act of choosing it myself — but that doesn't mean I'm not at all afraid of the pain that choice might bring. Whether it's the loss of parting from Seo Yeehan, or guilt toward my family...."</p>
 
 <p>Morae took a few more sips of beer and looked down at the scattered printed documents on the table — the materials he had sent — then continued.</p>
 
-<p>"In the end, I think what matters is figuring out what causes you more pain. For me, making a choice without fully examining what I want and handing it to someone else — that itself is painful. But for someone else, the vagueness of having no guarantee of safety might be more painful. Even if there are general measures, the actual sensation of happiness or pain differs from person to person. It might not be that you're not afraid — it might be that this is a choice made to avoid something even more terrifying."</p>
+<p>"In the end, I think what matters is figuring out what causes you more pain. For me, the very act of handing the choice over to someone else without fully examining my own desires is painful. But for someone else, the uncertainty of having no guarantee of safety might be more painful. Even if there are general measures, the actual sensation of happiness or pain differs from person to person. It might not be that you're not afraid — it might be that this is a choice made to avoid something even more terrifying."</p>
 
 <p>She finished speaking calmly, then suddenly turned to look at me, narrowing her eyes into a smile.</p>
 
