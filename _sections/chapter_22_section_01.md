@@ -25,7 +25,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Travel by bus and chartered plane.</p>
 
-<p>He explained that domestic flights in the U.S. often lack proper business-class seating, let alone first class, which is why he usually charters a plane when traveling within the country. He tried to reassure me by saying that chartering in the U.S. was quite common — like rental car companies stationed at every airport, in his words — and wasn't "as expensive as people think." His reasoning was that he would have chartered a plane even without me, and since the cost was the same whether there was one passenger or two within the standard limit, it wasn't an extra expense on my account. Still, I couldn't quite feel comfortable with the situation.</p>
+<p>He explained that domestic flights in the U.S. often lack proper business-class seating, let alone first class, which is why he usually charters a plane when traveling within the country.</p>
+
+<p>He tried to reassure me by saying that chartering in the U.S. was quite common — like rental car companies stationed at every airport, in his words — and wasn't "as expensive as people think." His reasoning was that he would have chartered a plane even without me, and since the cost was the same whether there was one passenger or two within the standard limit, it wasn't an extra expense on my account. Still, I couldn't quite feel comfortable with the situation.</p>
 
 <p>Upon arriving at the airport, we took a taxi straight to the neighborhood called Beacon Hill. That was where he had lived while being homeschooled from age thirteen to fifteen — the home of the person who had guided him toward becoming the near-perfect Golden Alpha he was today.</p>
 
@@ -33,7 +35,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Marcus and Ellen were kind and warm — as much as I had imagined, and then more. Their welcome wasn't courtesy or social obligation; it was genuine. The words that might have carried resentment for years of absence instead spoke of their joy at seeing his face again after so long.</p>
 
-<p>They extended the same warmth to me, introduced as his partner. Just as Jane, who had heard him describe me as "my precious person," had offered me a tender smile, as if I were her son.</p>
+<p>They extended the same warmth to me when he introduced me as his partner. Just as Jane had offered me a tender smile, as if I were her son, after hearing him say that I was someone precious to him.</p>
 
 <p>Our accommodations in Boston weren't a suite at a five-star hotel, but Marcus and Ellen's house — the room at the very end of the second floor, overlooking the alley in front, preserved exactly as it had been when he was a teenage boy.</p>
 
@@ -75,11 +77,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How about getting something for hyung and nuna too?"</p>
 
-<p>"We already bought a T-shirt, mugs, notebooks... and pencils," I said, pointing to the already overflowing basket he was carrying.</p>
+<p>"We already bought a T-shirt, mugs, notebooks... and pencils."</p>
+
+<p>I answered, pointing to the already overflowing basket he was carrying.</p>
 
 <p>"No, Bali."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>My gaze dropped without meaning to. I was on this trip because of his generosity and consideration, and it wasn't as though I felt no guilt or burden alongside the gratitude. Even setting me aside, he was generous to the people around him — especially those younger than himself — but what he gave me far surpassed ordinary generosity, favor, or kindness. Even accounting for the fact that we were together.</p>
 
@@ -99,7 +103,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That measly hundred million won — you'll clear it in no time."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"And then you'll be free of me."</p>
 
@@ -113,7 +117,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your reaction to this is better than when I brought up marriage, which is unsettling."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He laughed, stepped back, and hung the keychain in its place.</p>
 
@@ -161,7 +165,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm not planning to move there permanently right away — but for the preparation, staying there would be far more efficient than going back and forth."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Think of it as a slightly longer trip... I'd like you to come with me. We can visit overflowing museums and galleries. You can work part-time, paint... You can decide whether to move there permanently after the gallery is up and running."</p>
 
@@ -191,7 +195,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Maybe I'm overthinking this..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"...Is rushing the New York branch opening perhaps... because of me?"</p>
 
@@ -205,9 +209,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I watched him in profile as he slowly ran his tongue along the inside of his cheek, pushed away from the wall, and took a drink of beer. Then I spoke in a solemn voice.</p>
 
-<p>"Yuni nuna and Juhan hyung both rely on you and look up to you, Director, both as their boss and as someone older. And… they feel they owe you a lot."</p>
+<p>"Yuni nuna and Juhan hyung both rely on you and respect you, Director, as their boss and as someone older. And... they regard you as their benefactor."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"You probably… already know that, though."</p>
 
@@ -235,7 +239,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But no matter how much I've felt that way... it seems like there's been nothing for me to sacrifice for you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Money, time, affection. If you pour those kinds of things into someone and no loss comes of it — people don't call that a sacrifice, do they?"</p>
 
@@ -251,19 +255,19 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He slid his long, straight fingers down the side of the bottle. His gaze followed his hand downward, and the delicate shadow of his lashes fell across his cheek.</p>
 
-<p>"In Chicago, I told you that you had plenty of time to think things over at your own pace. But the truth is, I never had any intention of going to New York without you — and even when it seemed like you were being included in the decision, the real motive behind it was selfish and calculating."</p>
+<p>"In Chicago, I pretended to be relaxed about it and told you there was plenty of time to think... but the truth is, I never had any intention of going to New York without you. Even when I take you into account in making a decision, my ultimate motive is actually calculating and selfish."</p>
 
 <p>He laughed, a sound like the click of his tongue, then released the bottle and looked at me directly.</p>
 
 <p>"So, Seo Yeehyeon-ssi."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"‘I’ll come to New York with you.’ That’s the only answer I want."</p>
 
 <p>His eyes seemed certain and confident, but held a plea so strong that it looked like certainty and confidence.</p>
 
-<p>I, for my part, had no real attachment to life in Korea or Seoul. My work wasn't there, and neither was anything I'd built. Morae and hyung had already left. If there was anything precious to name, it was only the few relationships tied to Phantom.</p>
+<p>I, for my part, had no real attachment to life in Korea or Seoul. It wasn't as though I'd invested my passion there, built a career there, or had anything to show for my efforts. Morae and hyung had already left. If there was anything precious to name, it was only the few relationships tied to Phantom.</p>
 
 <p>If his home was to shift to another city, and he wanted me with him, I had no intention of refusing and staying behind in Seoul. I was only worried about the motive — why he was abandoning his principles and rushing the New York opening, just as Yuni nuna had said.</p>
 

@@ -83,7 +83,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought it was surprising that you'd be interested in someone as quintessentially American as Edward Hopper... but then again, maybe not."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"It was Hopper's belief that great art is the perfect expression of the artist's inner life."</p>
 
@@ -127,7 +127,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought... at the very least, I should devote the same number of hours to painting each day as a regular office worker spends at work."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Because now... I'm a full-time artist."</p>
 
@@ -139,7 +139,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm thinking of opening a U.S. branch of Phantom."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His tone was calm — he was trying to deliver it as if it weren't a big deal — but he couldn't entirely hide a sense of gravity or caution. I, too, widened my eyes and felt my shoulders stiffen at the sudden announcement.</p>
 
@@ -171,7 +171,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not a simple matter, and a concrete outline won't emerge until next year at the earliest. If I move to New York... will you come with me?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>My reaction was subtle. It was sudden, but if my instinct wasn't wrong — if it wasn't just self-consciousness — it seemed like he was pushing himself for my sake. While opening an overseas branch might indeed have been his long-held dream, I sensed he was rushing it, at least partly because of me.</p>
 
@@ -205,7 +205,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're so understanding and thoughtful — you're perfect... so why do I keep wanting to see the needy side of you, the Seo Yeehyeon who throws tantrums?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"The one who wishes I didn't have to go to parties and could just stay together. The one who wishes this was a trip for the two of us instead of a business trip. That Seo Yeehyeon who sulks and won't let go of me."</p>
 
@@ -375,7 +375,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The couple and nuna exchanged brief greetings first, and then he introduced me as a new artist joining Phantom — someone he was very excited about.</p>
 
-<p>"Conner and I enjoy buying good work from lesser-known artists. Honestly, the pieces by already famous artists are just outrageously expensive," Jane exclaimed as if protesting, but it was immediately clear that the couple wasn't refraining from buying famous artists' works for financial reasons.</p>
+<p>"Conner and I enjoy buying good work from lesser-known artists. Honestly, the pieces by already famous artists are just outrageously expensive."</p>
+
+<p>Jane exclaimed as if protesting, but it was immediately clear that the couple wasn't refraining from buying famous artists' works for financial reasons.</p>
 
 <p>"I saw Yeehyeon’s nude painting at the gallery and immediately told Awi I wanted to buy it, but he refused, saying it wasn't available for sale yet."</p>
 
@@ -397,7 +399,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Oh my god. What is happening? It's R.R.!"</p>
 
-<p>Whether she recognized the man who reminded me of Juhan hyung or not, nuna quickly pulled her cocktail glass from her lips and started jabbing me sharply in the side. In stark contrast to her excitement, he merely gazed impassively at the man approaching them.</p>
+<p>Nuna, who seemed to know who the man reminding me of Juhani hyung was, quickly pulled her cocktail glass from her lips and began jabbing me in the side. In stark contrast to her excitement, he merely gazed impassively at the man approaching us.</p>
 
 <p>"Jane, Conner! Thank you so much for inviting me."</p>
 
@@ -627,7 +629,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"This certainly sounds like more than just a one-off exhibition. I think a lot of people will be interested."</p>
 
-<p>After saying that, Kent immediately introduced several people to him right there on the spot. The area around two standing tables quickly became crowded with people showing both personal and professional interest in the gallery that the son of The Face Gallery’s founder and Suki Kim were opening in New York.</p>
+<p>After saying that, Kent introduced him to three or four people on the spot. The area around the two standing tables quickly became crowded with people showing both personal and professional interest in the New York gallery being opened by the son of The Face Gallery's founder and Suki Kim.</p>
 
 <p>A few people standing around the tables shared brief impressions, mentioning they had seen my work at the gallery earlier that day. Others inquired about the other artists represented by his gallery, while still others tried to build rapport by indirectly expressing interest in his parents and showing their goodwill toward him.</p>
 
@@ -723,7 +725,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I am not attached to current fame and such. With an Omega like this... I feel like I could reserve everything he plans to paint for the next two or three years. When he's this captivating... So what if he only drew a single line on a blank canvas?"</p>
 
-<p>"......!"</p>
+<p>“……!”</p>
 
 <p>A large palm clenched around the man's face, which had been subtly leaning toward me.</p>
 
@@ -775,7 +777,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yeehyeon is the Omega you’re involved with, right?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Although she was tentative, she was asking with conviction.</p>
 
@@ -787,7 +789,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"......It isn't?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Doubt crept into her certainty.</p>
 
@@ -811,7 +813,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"He is... someone precious to me. That much is true."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Jane and I both turned our attention to him.</p>
 
@@ -851,7 +853,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You might not believe me, but... that was the first time I've ever hit anyone."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I did learn a few martial arts for self-defense from a very young age, but that's ultimately a last-resort defensive measure... You can't resort to violence every time someone gets on your nerves. I also studied, in parallel, the dangers of physical force and the value of the mind and reason required to control it. Well... after witnessing this scene, I suppose you wouldn't trust that, but...."</p>
 
@@ -881,7 +883,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm not scared. Everyone else said it was a situation that warranted it. It's natural to be angry. And — thank you for being angry. To be honest, I was... very angry too."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I'm not trying to endorse violence, but... you can't always make perfectly rational and balanced judgments in every situation. Because we're human...."</p>
 
@@ -909,7 +911,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"When an Omega becomes your lover, Director, do you become... like a different person — willing to go through fire and water for that person?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Without lifting his lips from my finger, he looked up at me. He moved his eyes, carefully scrutinizing every feature of my face for a moment before shaking his head decisively, as if reaching a conclusion.</p>
 
@@ -973,7 +975,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It seemed like... nuna was really shocked."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I think perhaps more than anything else... she was flustered from learning too many things at once. I'm not sure if I should say this, but... you'll talk things through, right?"</p>
 
@@ -989,7 +991,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'll go out first, so stay here for five — no, ten more minutes before you come out."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Seo Yeehyeon's face right now..."</p>
 
@@ -1051,7 +1053,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why the sudden rush?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>She waited a moment for an opening, but she couldn't get an answer to that question.</p>
 
@@ -1067,7 +1069,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I've known you for years, Director. Do you really think I'd believe that?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He leaned back in his seat and stubbed out his cigarette in the car's ashtray.</p>
 
@@ -1123,7 +1125,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was a sharp question from nuna. That didn't mean it was a malicious question — not like waiting for an opening and immediately plunging a knife in.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He didn't deny it, and nuna let out a sigh. Then she reached out and casually placed her hand on my shoulder.</p>
 
@@ -1157,7 +1159,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Should we sleep separately tonight?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>"It's quite late now... and you have to head out in the morning for the official opening tomorrow."</p>
 
@@ -1167,17 +1169,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you genuinely worried about me? Or are you indirectly expressing that you want to sleep separately?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>I knew he regretted his words even before he finished speaking them. He clamped his mouth shut, let out a heavy breath through his nose, and ran a hand over his face as if trying to smooth it out.</p>
 
 <p>"I'm sorry. That last comment was just a stupid outburst. I'm sorry... I think I'm just on edge because so much happened today... So, let's just sleep separately tonight, as you suggested."</p>
 
-<p>Just like nuna, he also forced a smile. <em>Thank you for enduring such a hard day well. Sleep well.</em> He gave me a careful goodnight kiss, but I couldn't sleep properly. He was probably the same. <em>If I'd known it would be like this, I should have just slept together, tracing each other's bare skin and body heat to soothe the fatigue and anxiety.</em> I tossed and turned for a long time, regretting it.</p>
+<p>Just like nuna, he also forced a smile. <em>Thank you for getting through such a difficult day. Sleep well.</em> He gave me a tender goodnight kiss, but I couldn't sleep properly. He was probably the same. <em>If I'd known it would be like this, we should have just fallen asleep together, soothing our fatigue and anxiety with the touch and warmth of each other's skin.</em> I tossed and turned for a long time, regretting it.</p>
 </div>
 {% include scene-break.html %}
 <div id="section-4" class="hybrid-section" data-section="4">
-<p>When they had researched beforehand in Seoul, they were told that it rains in Chicago about once every four days in September. We encountered rain on the morning of the second day.</p>
+<p>From what we'd looked up in Seoul beforehand, it rained in Chicago about once every four days in September. We encountered rain on the morning of the second day.</p>
 
 <p>The scenery — a mix of low-hanging slate-gray clouds and fog swirling among Chicago's grand, distinctive architecture — possessed enough atmosphere to make one want to stroll the streets all day with an umbrella hooked over one shoulder, but it inevitably caused disruptions to the event schedule.</p>
 
@@ -1271,7 +1273,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Unlike the second floor, which was crowded all the way to the stairs, the lower level was significantly quieter. Following the stylish typography on the wall that pointed toward the exhibition hall, I walked further inside. As I moved away from the noise of the entrance and the upper floor, the calm, slightly hazy lounge music playing inside began to register in my ears.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Turning the corner of the concrete wall, I felt my toes twitch inside my Converse sneakers the moment I saw the painting hanging under the soft, indirect lighting. Heat rushed to my face. I could feel the tops of my ears burning bright red.</p>
 
@@ -1297,7 +1299,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was the first time I had encountered, in person, the meaning of a painting not as a means of self-expression, but as something viewers interpreted, felt, and accepted entirely according to their own will.</p>
 
-<p>The initial shame began to fade. What was displayed there was no longer my own dirty secret.</p>
+<p>The initial shame began to fade. What hung there was no longer a part of myself I wanted to hide.</p>
 
 <p>It was fodder for light conversation among all the viewers present, including the long-haired man; it was an unremarkable part of daily life, like a streetlight or a shop window that one passes by; or perhaps it was the viewers' own secrets they were projecting onto the canvas.</p>
 
@@ -1317,7 +1319,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A couple who had walked past me while I was sitting on the bench earlier stopped in front of <em>Alienation</em> and were talking with serious expressions. I watched them a bit longer before leaving the gallery with a step that showed no lingering regret.</p>
 
-<p>The second floor was still noisy as if a party was in full swing, but fortunately I was able to offer my congratulations to Shushu directly. In the midst of his busyness, Director briefly left his spot and escorted me all the way to the gallery entrance.</p>
+<p>The second floor was still buzzing as though a party were in full swing, but fortunately I was able to congratulate Shushu in person. Despite being so busy, he stepped away briefly and saw me all the way to the gallery entrance.</p>
 
 <p>"I tried not to do it unless necessary, worried you'd complain about being overprotected... But it's an unfamiliar city and it's raining — why don't you just move around by car?"</p>
 
@@ -1389,7 +1391,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"...Is Liu Weikun-ssi here?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>After a brief pause, the voice outside the door continued, and it wasn’t nuna.</p>
 
@@ -1449,7 +1451,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hyung, you're amazing. You really surprised me. You finally tracked down the artist behind <em>Alienation</em>, didn't you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He seemed like someone poking around everywhere, trying to find some hidden weakness the other might have. Yet, for someone targeting another's vulnerability, the man himself looked cornered.</p>
 
@@ -1465,7 +1467,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know him from way back... He's an artist. I don't know why he came all the way to Chicago, but I think I need to hear him out first."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"As you can see... this isn't the kind of situation we can just brush off..."</p>
 
@@ -1479,7 +1481,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If I stay here... will it bother you?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He paused for a moment, perhaps surprised by my question, before quickly shaking his head several times.</p>
 
@@ -1491,7 +1493,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"By any chance, in the past..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His face, which had come close as if to kiss me, stopped. I shook my head and nudged the chest before me lightly. I felt unfamiliar with myself for trying to ask this question. Although I was aware we were dating, I still needed more time to adjust to myself acting like a lover.</p>
 
@@ -1501,7 +1503,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you asking if I dated him before?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Well?"</p>
 
@@ -1563,7 +1565,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I only just found out today that the artist behind <em>Alienation</em> is you, Yeehyeon-ssi."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"That bastard Awi — even though he's involved in the art world, he usually doesn't display many paintings in his home. But he always hung that specific piece in a prominent spot every time he moved."</p>
 
@@ -1617,13 +1619,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why are... you... here..."</p>
 
-<p>"Oh... Well, I'm looking into opening a solo exhibition in Seoul this time, and since someone at a gallery here said they knew a good place, I came specifically, and... it's Weikun hyung."</p>
+<p>"Oh... Well, I'm looking into holding a solo exhibition in Seoul, and my gallery said they could introduce me to a good place, so I came all this way, and... it turned out to be Weikun hyung."</p>
 
 <p>The man walked hesitantly down the hallway to the entrance of the living room, offered an awkward smile, and rubbed the back of his neck. Then, with a complicated look in his eyes, he cautiously addressed Shushu.</p>
 
 <p>"Have you been well? Your work... it's gotten even better."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"How's your ankle...?"</p>
 
@@ -1715,17 +1717,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hong Seon-yu... was Shushu's lover, and the person responsible for the decisive accident that forced Shushu to quit dancing."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"And, even before that, he was a man I dated."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Upon hearing that last addition, I inhaled without realizing it, then held my breath. I knew my wide, round eyes were revealing all my shock to him, yet I couldn't compose myself.</p>
 
 <p>He watched my reaction, yet his own expression remained calm. It was the look of someone who had either anticipated or steeled himself for this kind of response.</p>
 
-<p>"It was hardly what you'd call a relationship... like all my other connections before that, it was just a meaningless physical arrangement that didn't even last six months... but regardless, we did have something. This was after I finished the H.M.I.S. program in Hong Kong and moved to London for university. I was in my final year at my British university, and Hong Seon-yu was a first-year at the Royal College of Art. His entire family had moved to London when he was in middle school for his father's business, and everything was going so well that he was incredibly self-assured and arrogant. He was young, too. I was young back then as well, and I guess I found that attractive for a while."</p>
+<p>"It was hardly what you'd call a relationship... like all my other relationships before that, it was purely physical, without any emotional attachment, and didn't even last six months... but regardless, we did have something. This was after I finished the H.M.I.S. program in Hong Kong and moved to London for university. I was in my final year at my British university, and Hong Seon-yu was a first-year at the Royal College of Art. His entire family had moved to London when he was in middle school for his father's business, and everything was going so well that he was incredibly self-assured and arrogant. He was young, too. I was young back then as well, and I guess I found that attractive for a while."</p>
 
 <p>He gave a short, cynical sneer, lifting one corner of his mouth as if mocking his younger self from those days.</p>
 
@@ -1833,7 +1835,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm sorry..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Although it was a very small voice, he didn't miss it. I felt his gaze on my face but couldn't meet his eyes, so I answered the question his gaze was offering.</p>
 
@@ -1869,7 +1871,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I think about what would happen if I lost you every day."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"That thought seizes me several times a day. Not just when you're not beside me, but even when we're together like this... even in the moment of climax, fully submerged in the pleasure you give me after entering you and connecting through knotting, the truth is, I'm afraid."</p>
 
@@ -1879,7 +1881,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His voice was calm and steady, without any agitation or tremor, yet strangely, there was something about it that made me feel a vague dread about what he was about to say next. My chest felt chaotic, like an ill-fitting door rattling in a strong wind.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"......Shall we get married?"</p>
 
@@ -1919,7 +1921,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's true that I said it impulsively, but that doesn't mean it lacks substance."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"And it's definitely not something I said just on a whim without sincerity."</p>
 
@@ -1943,7 +1945,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I don't know how you'll take this, but... I only got this far because of you, Director."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Whether it was the issue with Morae nuna and hyung, starting to paint again, or even being able to talk about my father to someone... all of it was possible because you were here, Director."</p>
 
@@ -1951,7 +1953,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even as I think that you might have said that impulsively... just as I was happy when I heard about the marriage talk, putting everything else aside... I, too, want Awi... and I love you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His face looked as if he had heard a declaration of separation rather than a confession of love.</p>
 
@@ -1967,9 +1969,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>My feelings for him were too complex to be contained within the simple phrase "I like you." What I saw through him wasn't just rosy palpitations or butterflies. If the definition of love ultimately differs for every person and every lover, then no matter how carefully I searched, the word closest to what I felt looking at him now was love.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>As if shaking off a deep sleep, he blinked and shook his head a few times. Then he roughly rubbed his face with both hands. When he looked at me again, the whites of his eyes were bloodshot.</p>
 
@@ -1977,7 +1979,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He cupped my cheek, turning my face toward him, and used his long, neat fingers to brush my hair behind my ear.</p>
 
-<p>"Even knowing I'm a man who has never had a serious partner... does Seo Yeehyeon still love me?"</p>
+<p>"Even knowing I'm a man who's never taken relationships seriously, who's never had a serious partner... does Seo Yeehyeon still love me?"</p>
 
 <p>I offered him a silent smile as he tried to crack a joke in a tightly controlled voice. He smiled back, rubbing my earlobe with his thumb. He was so warm when he smiled at me. At those times, he looked happy, like someone who had everything he wanted, and I thought I was successfully conveying my feelings to him.</p>
 
@@ -1997,11 +1999,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Love me in a way that surprises me even more."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"It doesn't have to be the right or healthy way. Just love me enough to truly shock me — forget all restraint and dignity when it comes to me. I want you to be so greedy for me that people point fingers and call you a bad man."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"It has to be that way, or it won't work. I don't think it can."</p>
 
@@ -2059,7 +2061,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He hooked his fingers into my jeans and briefs — already dragged low enough to expose my hips and the heat between my thighs — and pulled them off in one swift motion. I raised my legs, letting him. The jeans, peeled inside out, were flung under the sofa, while the white briefs I'd put on after my shower stayed clenched in his hand.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He straightened his waist and positioned himself between my legs, looking down at me with narrowed eyes. Then, with his nose and mouth covered by the briefs, he stroked the inner thigh resting over his own thigh and slowly ground his hips against me. It looked as if he were breathing in the briefs, or perhaps pressing his lips to them.</p>
 
@@ -2123,7 +2125,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I think something came out... inside..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He paused his movements for a moment. But soon, he began thrusting inside faster than before, grinding his entire body against mine. His wet breaths, moistening my ear and panting close by, overwhelmed my thoughts with arousal. His other hand slipped inside my parted lips, touching the soft inside of my cheek, and I instinctively sucked in, drawing his long finger deep into my mouth.</p>
 
@@ -2143,7 +2145,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Shall we go to the bedroom?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I nodded. Sitting up, he pulled me to sit facing him on his thighs. Even as he carried me like that across the room to the bedroom, he didn't let my arousal cool even slightly, moving his lips constantly from my mouth to my jawline, my neck, my shoulders... kissing everywhere his lips touched.</p>
 
@@ -2185,13 +2187,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi's pheromones... I sometimes wonder what they smell like."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Perhaps surprised by the unexpected topic, his eyes narrowed slightly. He gave his lower lip a quick, moist sweep with his tongue, then briefly slowed the pace of his hips.</p>
 
 <p>"I bet they're a really... good scent, right?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I... won't be able to know, though."</p>
 
@@ -2205,7 +2207,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you forget I'm a Golden?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I won't let anyone smell it...."</p>
 
@@ -2233,7 +2235,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I love you."</p>
 
@@ -2327,7 +2329,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The part of me that I wasn't fully revealing to him — in other words, the part of myself I was turning away from — was still right there, in the place where my father was.</p>
 
-<p>The gentle smile I offered him in his embrace last night, the whispered "I love you" we shared, all the affectionate words, and the happiness of sleeping and waking in his arms — these were not a present that the two of us had built together through mutual effort.</p>
+<p>The whispered "I love you" we shared last night, all those affectionate words, the happiness of falling asleep and waking up beside him, and the quiet smile I wore in his embrace — this life we were living now wasn't something the two of us had built together through mutual effort.</p>
 
 <p>I knew it. Just as I had done with my father's silence, I had only pretended not to know.</p>
 
@@ -2339,7 +2341,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Yesterday... our dinner reservation was canceled, so I went out to meet Reed instead."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Snapping out of my thoughts, I looked back at nuna. Her face was still turned toward Lake Michigan. But I couldn't tell what those sharp, dark eyes behind her sunglasses were actually seeing.</p>
 
@@ -2349,7 +2351,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I was in a gloomy mood, so I agreed to meet him, but honestly, I suspected it wasn't just about grabbing a drink. I got a feeling when we talked for quite a while at the party."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I thought I knew what nuna was trying to say, too. But instead of interrupting, I waited silently for her to continue.</p>
 
@@ -2359,7 +2361,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"He asked if I wanted to work with them."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Even though I expected what she was going to say, I was speechless. As we nibbled away, the popcorn bag lightened, and I grabbed it to keep the wind from blowing it away, swallowing dryly.</p>
 
@@ -2371,7 +2373,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But I wasn't the only one who got the offer."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>The organization "The Hands," which Reed established by designing the system himself and personally recruiting sponsors, was an arts foundation that selected emerging artists struggling to create due to financial constraints — those whose vision aligned with the foundation's — and provided them with accommodation, materials, and studio space for a set period, even handling the management of exhibiting and selling their work.</p>
 
@@ -2401,7 +2403,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Is that because of the Director?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"You and the Director... are dating... right?"</p>
 
@@ -2461,7 +2463,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That's when I met the Director. Even though the work wasn't much different from what I did at the previous gallery... meeting someone who recognized and appreciated my effort to do better made all the difference. I realized that even though I act like I know everything, I'm still just a kid who needs the recognition and praise of adults like Director Liu or Manager Han to grow better."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"The Director and Manager are like second parents to me and Kwon Juhan... I think."</p>
 

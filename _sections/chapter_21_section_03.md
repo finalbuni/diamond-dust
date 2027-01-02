@@ -45,7 +45,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why the sudden rush?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>She waited a moment for an opening, but she couldn't get an answer to that question.</p>
 
@@ -61,7 +61,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I've known you for years, Director. Do you really think I'd believe that?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He leaned back in his seat and stubbed out his cigarette in the car's ashtray.</p>
 
@@ -117,7 +117,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>It was a sharp question from nuna. That didn't mean it was a malicious question — not like waiting for an opening and immediately plunging a knife in.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He didn't deny it, and nuna let out a sigh. Then she reached out and casually placed her hand on my shoulder.</p>
 
@@ -151,7 +151,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Should we sleep separately tonight?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>"It's quite late now... and you have to head out in the morning for the official opening tomorrow."</p>
 
@@ -161,10 +161,10 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Are you genuinely worried about me? Or are you indirectly expressing that you want to sleep separately?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>I knew he regretted his words even before he finished speaking them. He clamped his mouth shut, let out a heavy breath through his nose, and ran a hand over his face as if trying to smooth it out.</p>
 
 <p>"I'm sorry. That last comment was just a stupid outburst. I'm sorry... I think I'm just on edge because so much happened today... So, let's just sleep separately tonight, as you suggested."</p>
 
-<p>Just like nuna, he also forced a smile. <em>Thank you for enduring such a hard day well. Sleep well.</em> He gave me a careful goodnight kiss, but I couldn't sleep properly. He was probably the same. <em>If I'd known it would be like this, I should have just slept together, tracing each other's bare skin and body heat to soothe the fatigue and anxiety.</em> I tossed and turned for a long time, regretting it.</p>
+<p>Just like nuna, he also forced a smile. <em>Thank you for getting through such a difficult day. Sleep well.</em> He gave me a tender goodnight kiss, but I couldn't sleep properly. He was probably the same. <em>If I'd known it would be like this, we should have just fallen asleep together, soothing our fatigue and anxiety with the touch and warmth of each other's skin.</em> I tossed and turned for a long time, regretting it.</p>

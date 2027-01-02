@@ -23,7 +23,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Travel by bus and chartered plane.</p>
 
-<p>He explained that domestic flights in the U.S. often lack proper business-class seating, let alone first class, which is why he usually charters a plane when traveling within the country. He tried to reassure me by saying that chartering in the U.S. was quite common — like rental car companies stationed at every airport, in his words — and wasn't "as expensive as people think." His reasoning was that he would have chartered a plane even without me, and since the cost was the same whether there was one passenger or two within the standard limit, it wasn't an extra expense on my account. Still, I couldn't quite feel comfortable with the situation.</p>
+<p>He explained that domestic flights in the U.S. often lack proper business-class seating, let alone first class, which is why he usually charters a plane when traveling within the country.</p>
+
+<p>He tried to reassure me by saying that chartering in the U.S. was quite common — like rental car companies stationed at every airport, in his words — and wasn't "as expensive as people think." His reasoning was that he would have chartered a plane even without me, and since the cost was the same whether there was one passenger or two within the standard limit, it wasn't an extra expense on my account. Still, I couldn't quite feel comfortable with the situation.</p>
 
 <p>Upon arriving at the airport, we took a taxi straight to the neighborhood called Beacon Hill. That was where he had lived while being homeschooled from age thirteen to fifteen — the home of the person who had guided him toward becoming the near-perfect Golden Alpha he was today.</p>
 
@@ -31,7 +33,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Marcus and Ellen were kind and warm — as much as I had imagined, and then more. Their welcome wasn't courtesy or social obligation; it was genuine. The words that might have carried resentment for years of absence instead spoke of their joy at seeing his face again after so long.</p>
 
-<p>They extended the same warmth to me, introduced as his partner. Just as Jane, who had heard him describe me as "my precious person," had offered me a tender smile, as if I were her son.</p>
+<p>They extended the same warmth to me when he introduced me as his partner. Just as Jane had offered me a tender smile, as if I were her son, after hearing him say that I was someone precious to him.</p>
 
 <p>Our accommodations in Boston weren't a suite at a five-star hotel, but Marcus and Ellen's house — the room at the very end of the second floor, overlooking the alley in front, preserved exactly as it had been when he was a teenage boy.</p>
 
@@ -73,11 +75,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"How about getting something for hyung and nuna too?"</p>
 
-<p>"We already bought a T-shirt, mugs, notebooks... and pencils," I said, pointing to the already overflowing basket he was carrying.</p>
+<p>"We already bought a T-shirt, mugs, notebooks... and pencils."</p>
+
+<p>I answered, pointing to the already overflowing basket he was carrying.</p>
 
 <p>"No, Bali."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>My gaze dropped without meaning to. I was on this trip because of his generosity and consideration, and it wasn't as though I felt no guilt or burden alongside the gratitude. Even setting me aside, he was generous to the people around him — especially those younger than himself — but what he gave me far surpassed ordinary generosity, favor, or kindness. Even accounting for the fact that we were together.</p>
 
@@ -97,7 +101,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"That measly hundred million won — you'll clear it in no time."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"And then you'll be free of me."</p>
 
@@ -111,7 +115,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Your reaction to this is better than when I brought up marriage, which is unsettling."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>He laughed, stepped back, and hung the keychain in its place.</p>
 
@@ -159,7 +163,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm not planning to move there permanently right away — but for the preparation, staying there would be far more efficient than going back and forth."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Think of it as a slightly longer trip... I'd like you to come with me. We can visit overflowing museums and galleries. You can work part-time, paint... You can decide whether to move there permanently after the gallery is up and running."</p>
 
@@ -189,7 +193,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Maybe I'm overthinking this..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"...Is rushing the New York branch opening perhaps... because of me?"</p>
 
@@ -203,9 +207,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I watched him in profile as he slowly ran his tongue along the inside of his cheek, pushed away from the wall, and took a drink of beer. Then I spoke in a solemn voice.</p>
 
-<p>"Yuni nuna and Juhan hyung both rely on you and look up to you, Director, both as their boss and as someone older. And… they feel they owe you a lot."</p>
+<p>"Yuni nuna and Juhan hyung both rely on you and respect you, Director, as their boss and as someone older. And... they regard you as their benefactor."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"You probably… already know that, though."</p>
 
@@ -233,7 +237,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"But no matter how much I've felt that way... it seems like there's been nothing for me to sacrifice for you."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Money, time, affection. If you pour those kinds of things into someone and no loss comes of it — people don't call that a sacrifice, do they?"</p>
 
@@ -249,19 +253,19 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He slid his long, straight fingers down the side of the bottle. His gaze followed his hand downward, and the delicate shadow of his lashes fell across his cheek.</p>
 
-<p>"In Chicago, I told you that you had plenty of time to think things over at your own pace. But the truth is, I never had any intention of going to New York without you — and even when it seemed like you were being included in the decision, the real motive behind it was selfish and calculating."</p>
+<p>"In Chicago, I pretended to be relaxed about it and told you there was plenty of time to think... but the truth is, I never had any intention of going to New York without you. Even when I take you into account in making a decision, my ultimate motive is actually calculating and selfish."</p>
 
 <p>He laughed, a sound like the click of his tongue, then released the bottle and looked at me directly.</p>
 
 <p>"So, Seo Yeehyeon-ssi."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"‘I’ll come to New York with you.’ That’s the only answer I want."</p>
 
 <p>His eyes seemed certain and confident, but held a plea so strong that it looked like certainty and confidence.</p>
 
-<p>I, for my part, had no real attachment to life in Korea or Seoul. My work wasn't there, and neither was anything I'd built. Morae and hyung had already left. If there was anything precious to name, it was only the few relationships tied to Phantom.</p>
+<p>I, for my part, had no real attachment to life in Korea or Seoul. It wasn't as though I'd invested my passion there, built a career there, or had anything to show for my efforts. Morae and hyung had already left. If there was anything precious to name, it was only the few relationships tied to Phantom.</p>
 
 <p>If his home was to shift to another city, and he wanted me with him, I had no intention of refusing and staying behind in Seoul. I was only worried about the motive — why he was abandoning his principles and rushing the New York opening, just as Yuni nuna had said.</p>
 
@@ -275,7 +279,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 </div>
 {% include scene-break.html %}
 <div id="section-2" class="hybrid-section" data-section="2">
-<p>Dinner preparations were in full swing at Marcus and Ellen's house. Not only Margaret, who managed the household in the couple's place, but Marcus and Ellen themselves had gone into the kitchen. They were genuinely delighted by the visit of their second son — who happened to be older than their first — even though his schedule was brief: arrived yesterday, leaving tomorrow.</p>
+<p>Dinner preparations were in full swing at Marcus and Ellen's house. Not only Margaret, who managed the household on behalf of the busy couple, but Marcus and Ellen themselves had gone into the kitchen. They were genuinely delighted by his visit — he was practically their second son, even though he was older than their first — despite its brevity: he'd arrived yesterday and would be leaving tomorrow.</p>
 
 <p>When Marcus opened the front door in his apron, the smell of cooking that had already been drifting through the yard grew stronger. Since we had left the onion rings almost untouched at the pub, the scent of food set off a light twinge of appetite.</p>
 
@@ -293,7 +297,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Marcus said it to his back as he was about to head toward the kitchen, then winked at me.</p>
 
-<p>After stopping by the kitchen with him to greet Ellen and Margaret and ask if there was anything I could help with, I was practically shooed back into the drawing room — preparations were nearly done. While he was on the phone with Jonas in Marcus's study, I waited in the first-floor drawing room, sipping a glass of wine Margaret had poured me and taking in the family photos decorating the room from its thickly carpeted corners to its walls.</p>
+<p>After stopping by the kitchen with him to greet Ellen and Margaret and ask if there was anything I could help with, I was practically shooed back into the drawing room — preparations were nearly done.</p>
+
+<p>While he was on the phone with Jonas in Marcus's study, I waited in the first-floor drawing room, sipping a glass of wine Margaret had poured me and looking through the family photographs displayed throughout the thickly carpeted room.</p>
 
 <p>"This is from Kun's thirteenth birthday party. Impossibly handsome even at that age, wasn't he?"</p>
 
@@ -307,17 +313,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I said of course, and Marcus disappeared toward the study, telling me to make myself at home. In the cozy drawing room overlooking the darkening alley, I leisurely looked through the remaining photos. Among the family pictures there were quite a few of him — not only from his boyhood spent here, but spanning years of continued meetings that proved the depth of their bond, clearly tracing the arc of a boy growing into a man.</p>
 
-<p>At dinner last night — which had stretched past four hours — Marcus had mentioned his childhood nickname: "Never Smile." A boy who never laughed.</p>
+<p>At dinner last night — which had stretched past four hours — Marcus had mentioned his childhood nickname: "Never Smile." A boy who never smiled.</p>
 
 <p>Marcus and Ellen spoke about it lightly, as though it were all safely in the past, and he had simply laughed off their teasing. But as someone who had also lived through a childhood where smiling wasn't possible, I couldn't help but feel a heaviness about why he "couldn't smile."</p>
 
 <p>It didn't need to be as extreme as laughing at a tumbling autumn leaf, as someone once described. But suppressing laughter — or tears, or joy, or anger — during the years when one should feel and express emotion most richly was a bad sign, in any form.</p>
 
-<p>Recalling the story about how his parents had to divorce against their own wishes for his sake, I picked up another solo photograph of him, next to a picture of a younger Marcus and Ellen on a white boat. He was handsomely dressed in riding gear, standing beside a magnificent horse with a glossy coat. From a time unknown to me, someone younger than I am now was looking out at me with a challenging gaze.</p>
+<p>Recalling the story about how his parents had to divorce against their own wishes for his sake, I picked up another solo photograph of him, next to a picture of a younger Marcus and Ellen on a white boat. He was handsomely dressed in riding gear, standing beside a magnificent horse with a glossy coat. From a time unknown to me, a version of him younger than I was now was speaking to me through that defiant gaze.</p>
 
 <p>"DD."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I turned slowly at the calm voice behind me. The thirty-two-year-old him was standing at the entrance to the drawing room.</p>
 
@@ -331,7 +337,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know it as the phenomenon where ice crystals in the atmosphere sparkle when they catch sunlight..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Leaning his shoulder against the wall at the entrance — there was no separate door — he nodded.</p>
 
@@ -353,7 +359,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Later... would you like to go see it together?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"After the New York branch opens without a hitch... once everything settles down... just the two of us, taking our time."</p>
 
@@ -405,7 +411,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Both Kun and Jonas — when did those teenage boys, the ones still trying to figure out who they were, turn into fully grown young men like this? They're not even in their twenties anymore. They've grown up."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I never thought I'd live to see Liu Weikun bring a partner home to meet us."</p>
 
@@ -437,7 +443,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Becoming a Golden doesn't mean pheromones disappear. It only means they're being suppressed. Even though I couldn't experience them directly... as a Beta, I could imagine and empathize with the stress and weight of having to forcibly hold back a drive — like hunger, or the need to sleep."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I came to realize I had been treating her with an outlook that was thoroughly, completely Beta-centric."</p>
 
@@ -459,9 +465,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Whether the alcohol or the fatigue was catching up to him, Marcus rubbed his face with his palm and added that in a dry voice. His light brown eyes, edged with gentle lines, looked a little bloodshot.</p>
 
-<p>"When I came to understand that pheromones aren't simply dangerous — not just a drug that invites assault — but that between two people who love each other, an Alpha and an Omega, they can serve as the conduit for the deepest kind of connection, something close to liberation... it became even harder to bear. Even knowing she wasn't sharing that connection with anyone else, the mere fact that a world of closeness existed within her that I could never reach — and that I had no possibility of sharing it — was enough to send me reeling with groundless jealousy and a sense of inadequacy."</p>
+<p>"When I came to understand that pheromones aren't simply dangerous — not just a drug that could lead to sexual assault — but that between two people who love each other, an Alpha and an Omega, they can serve as the conduit for the deepest kind of connection, something close to liberation... it became even harder to bear. Even knowing she wasn't sharing that connection with anyone else, the mere fact that a world of closeness existed within her that I could never reach — and that I had no possibility of sharing it — was enough to send me reeling with jealousy I had no one to direct it at, and a sense of inadequacy."</p>
 
-<p>I reached for the half-full wine bottle nearby and refilled my glass. Marcus extended his empty glass as well. I remembered the Director’s concern for Marcus, and hesitated — but I couldn't refuse to pour.</p>
+<p>I reached for the half-full wine bottle nearby and refilled my glass. Marcus extended his empty glass as well. Remembering what he'd said out of concern for Marcus, I hesitated — but I couldn't refuse to pour.</p>
 
 <p>Ted barked twice from the backyard. It sounded as though Ellen and he were making the most of their first stretch of time alone together since yesterday, taking it slowly. Marcus and I focused on our wine in silence for a moment.</p>
 
@@ -527,7 +533,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you... train with Marcus here to become a Golden Alpha?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>In the low light, he looked up at me without speaking, then let out a long breath, rose, and settled into the chair across from me.</p>
 
@@ -557,7 +563,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It was a precautionary measure. For something that hadn't happened yet."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"My father's maternal family is a quite prominent family in England. My father's maternal grandfather held a dukedom — one of only about thirty remaining in England at the time — and now my father's maternal uncle, the eldest son of his maternal grandfather, has inherited the title. Modern noble titles are largely ceremonial, but not entirely so at the level of a dukedom. In European society, including England, and in high-society circles around the world, the title still carries real weight — and in fact, my father's maternal family accumulated enormous wealth and influence precisely by maintaining it."</p>
 
@@ -603,7 +609,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I relaxed my shoulders and laughed softly at his clean, precise summation. Then I slumped a little further into my seat and rubbed the back of my neck.</p>
 
-<p>"But... right now, I'm someone who can't even properly face his own wounds. What I really need to paint isn't Juhan hyung, or the impressive landscapes I encountered while traveling. And yet right now — I don't think I can paint anything beyond that."</p>
+<p>"But... right now, I can't even properly face my own wounds. What I really need to paint isn't Juhan hyung, or the impressive landscapes I encountered while traveling. And yet right now — I don't think I can paint anything beyond that."</p>
 
 <p>He had been sitting nearby with his head slightly tilted, listening. Now he got up. He rummaged through the Boston bag where he'd packed his things and produced cigarettes and a lighter, offering me one as well. I looked up at him standing there — larger than usual in the dark — for a moment, then took a cigarette from the open pack and put it between my lips.</p>
 
@@ -613,7 +619,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I don't know how Seo Yeehyeon evaluates himself, but he's someone who tries — however slowly — to face himself and his surroundings honestly. Don't talk about painting as though it's a hurdle that has to be cleared."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Even if you haven't overcome anything, try touching the wound. A wound is like a fingerprint — it belongs only to you. What gets painted by touching it can't overlap with anyone else's work. Instead of waiting for wounds to heal on their own, you keep pressing on them, keep aggravating them, keep transforming them into something that can be seen or heard — and then you put them in front of people. Isn't that the role of art? No matter how much times change — even if serious contemplation is no longer the only meaning art can carry — I believe that what ultimately reaches the deepest part of people, what forces them to expose and confront what they don't want to see, isn't the destruction of form or mockery of art's traditional meaning."</p>
 
@@ -623,7 +629,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The wounds and flaws we most want to hide and deny... may in fact be the individuality and identity that make us unique — distinct from everyone else."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>In the silence, smoking slowly, we traced each other's eyes and lips with our gaze. He broke away first — lowering his head with a heavy, quiet laugh.</p>
 
@@ -631,5 +637,5 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The September night wind coming in through the open window in Boston was not entirely gentle. He stubbed out his cigarette, stood, and leaned over with one hand braced on the back of my chair. He took the half-smoked cigarette from my hand, pressed out the ember, and kissed me. His lips were dry, but the tongue that parted into me, filling the inside, was hot and wet.</p>
 
-<p>Right there, I cupped his cheek — thinking of him at thirteen, buried under the particular loneliness of being special, the alienation of being something outside the universal. I hoped that someday I could offer him a comfort deeper than <em>Alienation</em>. That I could help bring about a maturity in which wounds were accepted as part of what made him himself. If not for my sake — then for his.</p>
+<p>Right there, I cupped his cheek, thinking of him at thirteen, buried beneath the loneliness of being special, the alienation of falling outside the norm. I hoped that someday I could offer him a comfort deeper than <em>Alienation</em>. That I might grow mature enough to embrace wounds as part of what makes us unique. If not for my own sake — then for his.</p>
 </div>

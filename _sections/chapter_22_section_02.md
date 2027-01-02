@@ -11,7 +11,7 @@ section_count: 3
 permalink: /sections/chapter-22/2/
 excerpt_separator: "<!-- section-excerpt-end -->"
 ---
-<p>Dinner preparations were in full swing at Marcus and Ellen's house. Not only Margaret, who managed the household in the couple's place, but Marcus and Ellen themselves had gone into the kitchen. They were genuinely delighted by the visit of their second son — who happened to be older than their first — even though his schedule was brief: arrived yesterday, leaving tomorrow.</p>
+<p>Dinner preparations were in full swing at Marcus and Ellen's house. Not only Margaret, who managed the household on behalf of the busy couple, but Marcus and Ellen themselves had gone into the kitchen. They were genuinely delighted by his visit — he was practically their second son, even though he was older than their first — despite its brevity: he'd arrived yesterday and would be leaving tomorrow.</p>
 
 <p>When Marcus opened the front door in his apron, the smell of cooking that had already been drifting through the yard grew stronger. Since we had left the onion rings almost untouched at the pub, the scent of food set off a light twinge of appetite.</p>
 
@@ -29,7 +29,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Marcus said it to his back as he was about to head toward the kitchen, then winked at me.</p>
 
-<p>After stopping by the kitchen with him to greet Ellen and Margaret and ask if there was anything I could help with, I was practically shooed back into the drawing room — preparations were nearly done. While he was on the phone with Jonas in Marcus's study, I waited in the first-floor drawing room, sipping a glass of wine Margaret had poured me and taking in the family photos decorating the room from its thickly carpeted corners to its walls.</p>
+<p>After stopping by the kitchen with him to greet Ellen and Margaret and ask if there was anything I could help with, I was practically shooed back into the drawing room — preparations were nearly done.</p>
+
+<p>While he was on the phone with Jonas in Marcus's study, I waited in the first-floor drawing room, sipping a glass of wine Margaret had poured me and looking through the family photographs displayed throughout the thickly carpeted room.</p>
 
 <p>"This is from Kun's thirteenth birthday party. Impossibly handsome even at that age, wasn't he?"</p>
 
@@ -43,17 +45,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I said of course, and Marcus disappeared toward the study, telling me to make myself at home. In the cozy drawing room overlooking the darkening alley, I leisurely looked through the remaining photos. Among the family pictures there were quite a few of him — not only from his boyhood spent here, but spanning years of continued meetings that proved the depth of their bond, clearly tracing the arc of a boy growing into a man.</p>
 
-<p>At dinner last night — which had stretched past four hours — Marcus had mentioned his childhood nickname: "Never Smile." A boy who never laughed.</p>
+<p>At dinner last night — which had stretched past four hours — Marcus had mentioned his childhood nickname: "Never Smile." A boy who never smiled.</p>
 
 <p>Marcus and Ellen spoke about it lightly, as though it were all safely in the past, and he had simply laughed off their teasing. But as someone who had also lived through a childhood where smiling wasn't possible, I couldn't help but feel a heaviness about why he "couldn't smile."</p>
 
 <p>It didn't need to be as extreme as laughing at a tumbling autumn leaf, as someone once described. But suppressing laughter — or tears, or joy, or anger — during the years when one should feel and express emotion most richly was a bad sign, in any form.</p>
 
-<p>Recalling the story about how his parents had to divorce against their own wishes for his sake, I picked up another solo photograph of him, next to a picture of a younger Marcus and Ellen on a white boat. He was handsomely dressed in riding gear, standing beside a magnificent horse with a glossy coat. From a time unknown to me, someone younger than I am now was looking out at me with a challenging gaze.</p>
+<p>Recalling the story about how his parents had to divorce against their own wishes for his sake, I picked up another solo photograph of him, next to a picture of a younger Marcus and Ellen on a white boat. He was handsomely dressed in riding gear, standing beside a magnificent horse with a glossy coat. From a time unknown to me, a version of him younger than I was now was speaking to me through that defiant gaze.</p>
 
 <p>"DD."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I turned slowly at the calm voice behind me. The thirty-two-year-old him was standing at the entrance to the drawing room.</p>
 
@@ -67,7 +69,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know it as the phenomenon where ice crystals in the atmosphere sparkle when they catch sunlight..."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Leaning his shoulder against the wall at the entrance — there was no separate door — he nodded.</p>
 
@@ -89,7 +91,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Later... would you like to go see it together?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"After the New York branch opens without a hitch... once everything settles down... just the two of us, taking our time."</p>
 

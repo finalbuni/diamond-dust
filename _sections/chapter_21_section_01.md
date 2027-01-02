@@ -85,7 +85,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought it was surprising that you'd be interested in someone as quintessentially American as Edward Hopper... but then again, maybe not."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"It was Hopper's belief that great art is the perfect expression of the artist's inner life."</p>
 
@@ -129,7 +129,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought... at the very least, I should devote the same number of hours to painting each day as a regular office worker spends at work."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Because now... I'm a full-time artist."</p>
 
@@ -141,7 +141,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm thinking of opening a U.S. branch of Phantom."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His tone was calm — he was trying to deliver it as if it weren't a big deal — but he couldn't entirely hide a sense of gravity or caution. I, too, widened my eyes and felt my shoulders stiffen at the sudden announcement.</p>
 
@@ -173,7 +173,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It's not a simple matter, and a concrete outline won't emerge until next year at the earliest. If I move to New York... will you come with me?"</p>
 
-<p>"..."</p>
+<p>“…….”</p>
 
 <p>My reaction was subtle. It was sudden, but if my instinct wasn't wrong — if it wasn't just self-consciousness — it seemed like he was pushing himself for my sake. While opening an overseas branch might indeed have been his long-held dream, I sensed he was rushing it, at least partly because of me.</p>
 
@@ -207,7 +207,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You're so understanding and thoughtful — you're perfect... so why do I keep wanting to see the needy side of you, the Seo Yeehyeon who throws tantrums?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"The one who wishes I didn't have to go to parties and could just stay together. The one who wishes this was a trip for the two of us instead of a business trip. That Seo Yeehyeon who sulks and won't let go of me."</p>
 

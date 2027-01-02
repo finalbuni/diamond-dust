@@ -53,7 +53,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Both Kun and Jonas — when did those teenage boys, the ones still trying to figure out who they were, turn into fully grown young men like this? They're not even in their twenties anymore. They've grown up."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I never thought I'd live to see Liu Weikun bring a partner home to meet us."</p>
 
@@ -85,7 +85,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Becoming a Golden doesn't mean pheromones disappear. It only means they're being suppressed. Even though I couldn't experience them directly... as a Beta, I could imagine and empathize with the stress and weight of having to forcibly hold back a drive — like hunger, or the need to sleep."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I came to realize I had been treating her with an outlook that was thoroughly, completely Beta-centric."</p>
 
@@ -107,9 +107,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Whether the alcohol or the fatigue was catching up to him, Marcus rubbed his face with his palm and added that in a dry voice. His light brown eyes, edged with gentle lines, looked a little bloodshot.</p>
 
-<p>"When I came to understand that pheromones aren't simply dangerous — not just a drug that invites assault — but that between two people who love each other, an Alpha and an Omega, they can serve as the conduit for the deepest kind of connection, something close to liberation... it became even harder to bear. Even knowing she wasn't sharing that connection with anyone else, the mere fact that a world of closeness existed within her that I could never reach — and that I had no possibility of sharing it — was enough to send me reeling with groundless jealousy and a sense of inadequacy."</p>
+<p>"When I came to understand that pheromones aren't simply dangerous — not just a drug that could lead to sexual assault — but that between two people who love each other, an Alpha and an Omega, they can serve as the conduit for the deepest kind of connection, something close to liberation... it became even harder to bear. Even knowing she wasn't sharing that connection with anyone else, the mere fact that a world of closeness existed within her that I could never reach — and that I had no possibility of sharing it — was enough to send me reeling with jealousy I had no one to direct it at, and a sense of inadequacy."</p>
 
-<p>I reached for the half-full wine bottle nearby and refilled my glass. Marcus extended his empty glass as well. I remembered the Director’s concern for Marcus, and hesitated — but I couldn't refuse to pour.</p>
+<p>I reached for the half-full wine bottle nearby and refilled my glass. Marcus extended his empty glass as well. Remembering what he'd said out of concern for Marcus, I hesitated — but I couldn't refuse to pour.</p>
 
 <p>Ted barked twice from the backyard. It sounded as though Ellen and he were making the most of their first stretch of time alone together since yesterday, taking it slowly. Marcus and I focused on our wine in silence for a moment.</p>
 
@@ -175,7 +175,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you... train with Marcus here to become a Golden Alpha?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>In the low light, he looked up at me without speaking, then let out a long breath, rose, and settled into the chair across from me.</p>
 
@@ -205,7 +205,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It was a precautionary measure. For something that hadn't happened yet."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"My father's maternal family is a quite prominent family in England. My father's maternal grandfather held a dukedom — one of only about thirty remaining in England at the time — and now my father's maternal uncle, the eldest son of his maternal grandfather, has inherited the title. Modern noble titles are largely ceremonial, but not entirely so at the level of a dukedom. In European society, including England, and in high-society circles around the world, the title still carries real weight — and in fact, my father's maternal family accumulated enormous wealth and influence precisely by maintaining it."</p>
 
@@ -251,7 +251,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I relaxed my shoulders and laughed softly at his clean, precise summation. Then I slumped a little further into my seat and rubbed the back of my neck.</p>
 
-<p>"But... right now, I'm someone who can't even properly face his own wounds. What I really need to paint isn't Juhan hyung, or the impressive landscapes I encountered while traveling. And yet right now — I don't think I can paint anything beyond that."</p>
+<p>"But... right now, I can't even properly face my own wounds. What I really need to paint isn't Juhan hyung, or the impressive landscapes I encountered while traveling. And yet right now — I don't think I can paint anything beyond that."</p>
 
 <p>He had been sitting nearby with his head slightly tilted, listening. Now he got up. He rummaged through the Boston bag where he'd packed his things and produced cigarettes and a lighter, offering me one as well. I looked up at him standing there — larger than usual in the dark — for a moment, then took a cigarette from the open pack and put it between my lips.</p>
 
@@ -261,7 +261,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I don't know how Seo Yeehyeon evaluates himself, but he's someone who tries — however slowly — to face himself and his surroundings honestly. Don't talk about painting as though it's a hurdle that has to be cleared."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Even if you haven't overcome anything, try touching the wound. A wound is like a fingerprint — it belongs only to you. What gets painted by touching it can't overlap with anyone else's work. Instead of waiting for wounds to heal on their own, you keep pressing on them, keep aggravating them, keep transforming them into something that can be seen or heard — and then you put them in front of people. Isn't that the role of art? No matter how much times change — even if serious contemplation is no longer the only meaning art can carry — I believe that what ultimately reaches the deepest part of people, what forces them to expose and confront what they don't want to see, isn't the destruction of form or mockery of art's traditional meaning."</p>
 
@@ -271,7 +271,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The wounds and flaws we most want to hide and deny... may in fact be the individuality and identity that make us unique — distinct from everyone else."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>In the silence, smoking slowly, we traced each other's eyes and lips with our gaze. He broke away first — lowering his head with a heavy, quiet laugh.</p>
 
@@ -279,4 +279,4 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The September night wind coming in through the open window in Boston was not entirely gentle. He stubbed out his cigarette, stood, and leaned over with one hand braced on the back of my chair. He took the half-smoked cigarette from my hand, pressed out the ember, and kissed me. His lips were dry, but the tongue that parted into me, filling the inside, was hot and wet.</p>
 
-<p>Right there, I cupped his cheek — thinking of him at thirteen, buried under the particular loneliness of being special, the alienation of being something outside the universal. I hoped that someday I could offer him a comfort deeper than <em>Alienation</em>. That I could help bring about a maturity in which wounds were accepted as part of what made him himself. If not for my sake — then for his.</p>
+<p>Right there, I cupped his cheek, thinking of him at thirteen, buried beneath the loneliness of being special, the alienation of falling outside the norm. I hoped that someday I could offer him a comfort deeper than <em>Alienation</em>. That I might grow mature enough to embrace wounds as part of what makes us unique. If not for my own sake — then for his.</p>
