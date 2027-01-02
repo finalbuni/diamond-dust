@@ -121,7 +121,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>We had hugged before — face to face, or with him holding me from behind while I stood at the induction stove making ramen — but this kind of contact was probably a first. It felt like the casual, unreserved physical intimacy he and Juhan hyung shared, and the warmth of his body against my back felt good in a way that was different from when we expressed deep affection.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>But the moment I thought that, he lowered his face deeply and pressed his lips firmly against my cheek.</p>
 
@@ -151,7 +151,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Which is more worthy of jealousy: giving a piggyback ride, or coming up with the nickname 'honeybee'? What do you think?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His serious expression actually made me laugh. He lunged for my waist, asking if I was trying to brush it off with laughter, and I hurried up the remaining stairs to escape him.</p>
 
@@ -183,7 +183,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"She's about your age, even if she's a graduating senior."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His remark left nuna speechless for a moment and she just chewed her hamburger. But after swallowing it down with a sip of beer, she immediately continued.</p>
 
@@ -225,7 +225,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His exaggerated performance — clearly meant to register with me — made me laugh. Seeing that I wasn't flustered, he glanced over at me and finally gave a slight smile.</p>
 
-<p>Juhan hyung had only figured out that I was attracted to him; he didn't know that Liu and I were already loosely tied together by a shared responsibility.</p>
+<p>Juhan hyung had only figured out that I was attracted to him; hyung had no idea that my relationship with him already bound us together, however loosely, through a shared responsibility.</p>
 
 <p>Still, the reason hyung seemed to be acting hostile toward him was probably not to attack him, but to caution me.</p>
 
@@ -277,7 +277,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Wouldn't it be better for Yeehyeonie to go abroad too?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Everyone's gaze, including his, shifted to Juhan hyung at his rather bold suggestion. The piercings that hyung had removed entirely for the art sessions were back in place, making his face look both dazzling and defiant.</p>
 
@@ -295,7 +295,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If he put his mind to it... he certainly could."</p>
 
-<p><em>"You have no idea what Mr. Lim might do to you, you fool! For his daughter's sake... he's the kind of man who could cripple someone like you — someone with nothing to their name — without batting an eye."</em></p>
+<p><em>"Who knows what Mr. Lim will do to you, you fool! For the sake of his daughter… he's the type who wouldn't blink at crippling a nobody like you."</em></p>
 
 <p>I wanted to deny it, knowing everyone would worry, but the terrified voice of my grandfather — who had cornered hyung in the yard the day we left the village — was still vivid in my memory.</p>
 
@@ -331,7 +331,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Suddenly, he turned toward me. He loosely opened both arms at roughly a 120-degree angle.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>I knew what it meant.</p>
 
@@ -339,11 +339,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"The sketch."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"I don't know what kind of pathetic state I would have been in if this had dragged on for a few more days."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"Thank you for finishing sooner than I expected. I pretended to understand everything, but... honestly, it was close."</p>
 
@@ -379,7 +379,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>There was no logical self-understanding that led me to recognize it as love, no particular incident that served as a catalyst — it simply felt like nothing in the world could be more natural than telling him I loved him in that moment. That was all.</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"...... What is it?"</p>
 
@@ -413,7 +413,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Promise me. It's not a difficult thing."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>All playfulness had vanished from his expression.</p>
 
@@ -429,7 +429,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>We decided to leave the cooler on the rooftop for now and carried the rest of the things downstairs together. By then the sun had completely set. After sorting the trash and sharing a cup of tea, I went down to the studio with him, as he was curious about the direction of my work.</p>
 
-<p>I talked through the image I was currently envisioning, looking at sketches and photos — though I acknowledged things might change during the actual painting process. He listened with a very serious expression, without offering advice or asking questions. His detachment toward someone else's work was very similar to that of my parents or Manager Han back when she taught me, which made it easier to talk openly.</p>
+<p>I talked through the image I was currently envisioning, looking at sketches and photos — though I acknowledged things might change during the actual painting process. He listened with a very serious expression, without offering advice or asking questions. The respectful distance he maintained from another person's work reminded me very much of my parents and Manager Han back when she taught me, which made it easier to talk openly.</p>
 
 <p>"Hmm? When did you take these?"</p>
 
@@ -443,9 +443,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"What's this? Why are you secretly taking pictures? I could be a perfectly good model if you asked."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
-<p><em>Later.</em> I was thinking of asking him when everything inside me had fully settled. Because I didn't want to rush and ruin even one thing about him.</p>
+<p><em>Later.</em> I was thinking of asking him when everything within me had fully ripened. Because I didn't want to rush and ruin even one thing about him.</p>
 
 <p>"You took good pictures, you know? The way the photographer looks at the subject... that shy gaze full of affection — it comes through clearly."</p>
 
@@ -453,7 +453,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Now you understand, right?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Instead of answering, I turned my head to look down at his face. I wanted to run my fingers through the full lashes that were slowly lifting upward as he met my gaze.</p>
 
@@ -461,7 +461,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why I didn't want to show you the photos in Hong Kong."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>"You still look like you don't understand?"</p>
 
@@ -523,7 +523,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Had he ever done anything embarrassing? And before that — had there even been any men around me genuinely trying to appeal to me as a romantic prospect?</p>
 
-<p>The first thing that came to mind was... the evening after meeting Ms. Suki Kim, when we all went to a bar in Soho, and that man with freckles who said he was from Amsterdam. The man had turned back, come to find me, and asked if we could exchange email addresses — and Liu, who seemed sharp enough to pick up on those things, had stayed by my side the entire time even in that private setting.</p>
+<p>The first thing that came to mind was... the evening after meeting Ms. Suki Kim, when we all went to a bar in Soho, and that man with freckles who said he was from Amsterdam. The man had turned back and asked if we could exchange email addresses. And he... he, who I'd thought would be quick to pick up on those things, hadn't stepped aside despite the personal nature of the exchange. He had stayed by my side the entire time.</p>
 
 <p>Was he saying all of that was because he was conscious of me?</p>
 
@@ -535,7 +535,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Putting everything else aside... I simply could not pretend to be fine with other men hovering around you. Whether it was that kid from Amsterdam, or the sleazy gallery representative from New York... or even my friend, someone I grew up with, who’s seen all my worst sides and whose worst sides I’ve seen."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Each person he named was a marker on the journey of jealousy he was admitting to. And I couldn't absorb everything he was saying as reality so quickly.</p>
 
@@ -617,7 +617,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you sleep well?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Lying on my side, I slowly blinked, eyes cast downward toward my chest, and raised my head from the pillow at the voice coming from above me.</p>
 
@@ -665,7 +665,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His unmistakably romantic expressions of affection sent a tingle down my spine first thing in the morning. Starting the day surrounded by such affection the moment I opened my eyes was… probably not good for my heart.</p>
 
-<p>"Did we sleep together? Or did you just arrive a little while ago?"</p>
+<p>"Did we... fall asleep together? Or did you just come down a little while ago?"</p>
 
 <p>I carefully placed my hand over the fingers touching the rim of my ear and asked.</p>
 
@@ -679,11 +679,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Still... it's a shame."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His hand, which had been at my ear, shifted to cup my cheek broadly, his gaze asking what, exactly, was such a shame. His large palm — big enough to cover my entire face — always felt good, and I instinctively rubbed my cheek against it like a calm cat or dog.</p>
 
-<p>"It was the first time we slept together, and I didn't even know..."</p>
+<p>"It was the first time we'd fallen asleep together, and I didn't even know..."</p>
 
 <p>His lips curved softly. The affection in his gaze as he looked at me was more than enough to feel, even through his eyes alone. For someone like me, those expressions were perhaps easier to understand and more trustworthy than words.</p>
 
@@ -717,7 +717,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If we... have sex... does that really mean we can't stay together until morning?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Seeing the slight flutter in his eyelids, I suddenly realized how foolish my question was and had the strong urge to bury my face in the pillow. As expected, he let out a low chuckle a moment later. And this time, he cupped my face with both hands.</p>
 
@@ -739,11 +739,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I want to remember the August sun blazing down on the garden. The parabolic arc of a rainbow cast over the water spraying from the aqua gun connected to the hose. The cry of the cicadas clinging to the oak tree, seeming to symbolize summer itself. The awareness of being alive that came from the tiny beads of sweat beginning to seep out onto my skin after I took off my t-shirt.</p>
 
-<p>As he had mentioned, the rain from the night before must have been very slight, because when I stepped out into the garden, the ground was already parched under the fierce sunlight. August was now past its midpoint, but the intense heat remained.</p>
+<p>As he had mentioned, the rain from the night before must have been very slight, because when I stepped out into the garden, the ground was already parched under the fierce sunlight. It was already mid-August, but the intense heat remained.</p>
 
 <p>With ample sunlight and water, the plants were full of vitality even as people wilted under the prolonged heat wave. The weeds, too, surged with the same vigor, so after first pulling up the ones that had sprouted again in just a few days, I connected the hose to the spigot in the corner of the garden.</p>
 
-<p>Shwaaaaaa.</p>
+<p>Shwaaaa.</p>
 
 <p>The sound of the water alone made it feel as if the surrounding temperature had dropped a degree or two. I directed the stream toward the sweet osmanthus whose branches I had pruned with clumsy hands, and brought my left hand close to the nozzle. The water was cold. The sun pouring down on my bare shoulders and back was hot enough to scorch.</p>
 
@@ -761,7 +761,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Surprisingly, I felt no shame. For some reason I wasn't embarrassed. I kept the aqua gun running and held his gaze as he stood there on the steps.</p>
 
-<p>With a faint smile, he unfolded his arms and came down the stairs. He wrapped his arms around me from behind, pressing his lips to my ear as his hands stroked my chest and stomach — slick and gleaming with sweat.</p>
+<p>Standing in the white light, he smiled faintly, unfolded his arms, and came down the stairs. He wrapped his arms around me from behind, pressing his lips to my ear as his hands stroked my chest and stomach — slick and gleaming with sweat.</p>
 
 <p>My summer got a little hotter.</p>
 
@@ -787,7 +787,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I... I think I should go see a doctor."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His hands, which had been lightly massaging my neck and shoulders, gradually stilled.</p>
 
@@ -827,5 +827,5 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I wanted to remember every detail — the heat of August, the sensation of his kiss painting new feelings onto my lips and tongue that I hadn't known before, and the sweet, sour, hot — and sometimes startlingly unfamiliar — taste of those summer days as my first feelings for another person carefully ripened.</p>
 
-<p>About the first infatuation they say becomes the benchmark for all subsequent relationships in a person's history, and the object of that infatuation, whom I could never forget — Liu Weikun.</p>
+<p>About that first experience of falling for someone, which they say becomes the measure of every subsequent relationship in a person's life, and the person I'd fallen for, whom I would never forget — Liu Weikun.</p>
 </div>

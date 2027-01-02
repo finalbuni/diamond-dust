@@ -27,7 +27,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know this might sound persistent, but — "</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"What did you talk about? With Choi Inwu."</p>
 
@@ -49,7 +49,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He said he worried about me getting hurt outside because I seemed too gentle, too accustomed to keeping my mouth shut even when misunderstandings led to being taken advantage of.</p>
 
-<p>But I wasn't the gentle, kind kind of person who stayed silent out of goodness. I was simply a coward — more accustomed to resignation than most, conditioned to avoid situations where problems might surface. A coward who, instead of telling the person I liked who I really was, silently drank beer and enjoyed his worried gaze.</p>
+<p>But I wasn't the gentle, kind kind of person who stayed silent out of goodness. I was simply a coward — more accustomed to resignation than most, conditioned to avoid situations where problems might surface. </p>
+
+<p>A coward who, instead of telling the person I liked who I really was, silently drank beer and enjoyed his worried gaze.</p>
 
 <p>"The wine Choi Inwu brought. Do you know it's one often ordered when people are trying to seduce someone?"</p>
 
@@ -69,7 +71,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"About Chicago."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Earlier, because I said it while we were knotted, it might have sounded like something impulsive. I want you to know it wasn't."</p>
 
@@ -87,7 +89,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He said it with conviction, then lowered his head and smiled. Watching his long, solid neck as he swallowed his beer, I took a couple of sips of my own.</p>
 
-<p>It wasn't only him who lacked confidence about a separation of just a few days. The anxiety I felt about his impending absence was instinctive — deep enough that I'd been actively trying not to think about his business trip, even feeling a vague, formless dread about it. This wasn't just the selfish desire to stay close and not be apart. I had never imagined that even once I liked someone and started something with them, I would want such an intimate connection. That he said it first was, honestly, a relief.</p>
+<p>It wasn't only him who lacked confidence about a separation of just a few days. The anxiety I felt about his impending absence was instinctive — deep enough that I'd been actively trying not to think about his business trip, even feeling a vague, formless dread about it. This wasn't just the selfish desire to stay close and not be apart. </p>
+
+<p>I had never imagined that even once I liked someone and started something with them, I would want such an intimate connection. That he said it first was, honestly, a relief.</p>
 
 <p>"After the last exhibition, I said something."</p>
 
@@ -99,7 +103,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Maybe that's because I'm someone who stays silent."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>I pressed my lips together once, then continued.</p>
 
@@ -165,7 +169,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even if that world included his son.</p>
 
-<p>"That night, after the doctor left, my uncle said over a glass of soju in our kitchen: 'There's nothing physically wrong. It's possible your father has simply chosen to close himself off. He can hear everything and say everything — he may simply have decided not to.'"</p>
+<p><em>"There's nothing physically wrong. It's possible your father has simply chosen to close himself off. He can hear everything and say everything — he may simply have decided not to."</em></p>
+
+<p>That was what my uncle had said that night, after the doctor left, as he drank soju in our kitchen.</p>
 
 <p>I think I understood.</p>
 
@@ -187,7 +193,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Sitting with my knees drawn up, hands loosely clasped in front of my ankles, I paused in my story and looked up at him — hoping his expression wasn't one of too much pain.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Hmm…"</p>
 
@@ -201,7 +207,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"No — I just hoped it was that you… somehow, as time passed, hanging out with friends got more fun, and painting felt trivial. That you naturally drifted away from the brush through the whims of adolescence. Maybe."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Because I was afraid I'd hear a story like this."</p>
 
@@ -211,7 +217,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It would be a lie to say it's nothing — but now, it doesn't feel like I'm going to die from it anymore. I haven't overcome it, but it's become duller."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He was looking at me as if to ask, <em>is that something you can actually say?</em> — but I could read in his expression that he was holding himself back, knowing such words wouldn't help me and would only pour out raw emotion he'd regret later.</p>
 
@@ -225,7 +231,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"In that process — the emotions I couldn't properly handle — they probably distorted my inner self into an unnatural shape. And I let myself freeze in that state."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He couldn't easily open his mouth. Complex, varied emotions surfaced and faded in his eyes as he looked at me.</p>
 
@@ -235,7 +241,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I lowered my head further, resting my chin on my knees. I couldn't help thinking of Morae and hyung, Yuni nuna, and Juhan hyung — all fighting so hard to push through the obstacles in front of their lives. I felt small by comparison.</p>
 
-<p>"But I think I've realized — what I was pursuing wasn't peace or safety. It was numbness. It was just another form of silence, different from my father's. I was the one who gagged myself."</p>
+<p>"But I think I've realized — what I was pursuing wasn't peace or safety. It was a life without flavor. It was just another form of silence, different from my father's. I was the one who gagged myself."</p>
 
 <p>The path they each chose might not be the one absolutely correct answer. Their present selves might not be perfect either. Behind every choice I'd witnessed and heard about, someone had to sacrifice something. What mattered was that I felt ashamed before their choices and their efforts to take responsibility for them.</p>
 
@@ -257,7 +263,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"This may sound presumptuous, and it's probably — still too early to say."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"But right now — just a little — I think I might be able to understand my father. Not fully, of course. I still have so many things I want to ask, and the resentment and hatred are so large that I'm afraid to even ask them and hear the answers. But I do have this vague feeling — that I might understand a little."</p>
 
@@ -285,7 +291,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I already cried enough before."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"And now — because Kun is here. Because Awi is here."</p>
 
@@ -297,7 +303,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I think that?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"That I'm not alone anymore — because you're here, Director. Am I… wrong to think that?"</p>
 
@@ -305,7 +311,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I speak frankly?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He cupped my chin and tilted my face up to meet his eyes, and when I looked at him, my eyes burned.</p>
 

@@ -41,7 +41,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hmm. I never said it was because of Liu Weikun, so why are you defending him?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>My ears burned hot. I lowered my head, and hyung laughed — not a mocking laugh that made a joke of my clumsy excuse.</p>
 
@@ -69,7 +69,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Inwu hyung's eyes narrowed ever so slightly, but before I could think anything of it, the door was pulled open from outside.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>As the door opened, he — who had been about to step right in — visibly flinched and stopped. Inwu hyung, sitting with a clear view of the door, raised his wine glass toward him with a smile. His eyes, slightly widened and stiffened, quickly scanned hyung, me, and the wine and crackers on the table. Some inexplicable tension made me stand up awkwardly without thinking.</p>
 
@@ -233,7 +233,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If you leave like this now — "</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Unable to find anything better to say to make him stay, I bit and released my lower lip hard. Not having the courage to look at his face, I dropped my gaze to his shoulder and spoke helplessly.</p>
 
@@ -247,7 +247,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Right now I'm too — anyway, it's better if we're not together."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Whatever you're thinking, I'm leaving because of work. Nothing else."</p>
 
@@ -267,7 +267,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His judgment — that it was better for us not to be together right now — might perhaps have been the slightly more mature decision. Trying to console myself with that, I pulled my legs up onto the sofa, bent my knees, and rested the beer bottle on them. I didn't really know what cigarettes tasted like, but I suddenly felt like having one after a long time without.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>My body stiffened at a mechanical sound mixed in with the rain. The sound of someone entering the door code. I awkwardly got up. My heart began beating fast, but I didn't want to anticipate and then be disappointed. Maybe he had forgotten something. His briefcase was still here. Or maybe he had come back still angry, intending to continue the argument.</p>
 
@@ -277,7 +277,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm sorry for acting so childish."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>As if wanting to make it clear the fault was his, he spoke with emphasis.</p>
 
@@ -345,7 +345,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Tell me not to leave. That you don't like it — whoever it is — me being alone with someone else."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Hearing my own words confirmed through his mouth made my gaze wander in embarrassment. It suddenly seemed strange that I felt more ashamed of what I'd said earlier than of the hand now moving against me beneath my pants.</p>
 
@@ -361,7 +361,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why would I mind?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"That's what I want to do to Seo Yeehyeon-ssi. Why would I mind if you wanted the same thing with me?"</p>
 
@@ -381,7 +381,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I do… So much so that I feel unfamiliar to myself with this childish stubbornness — I want you a lot too, Director."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>With an expression as though he'd heard something he couldn't quite believe, he traced every corner of my face before pressing his lips to mine. Unlike the hand between my legs — rough enough to make his broad shoulders shake — the kiss was slow and deliberate.</p>
 
@@ -413,7 +413,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even when I'm working — I only think of you lately."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"I'm over thirty. To have nothing but sex on my mind all day — do you know how pathetic I feel?"</p>
 
@@ -433,7 +433,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Here."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Knowing where his next target would be as he mapped out each sensitive point of my body, I swallowed with a shameless anticipation. The hand that had been stroking my cock moved past the back of my hand — which had gone still inside my underwear — and delved deeper. My heels shifted as the back of his hand deliberately rubbed and pressed against my entrance.</p>
 
@@ -487,7 +487,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why don't you like it? Because it feels good?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>As though he'd struck the exact center of the target, I was speechless. I tried to swallow to wet my dry mouth, but there was nothing to swallow. He pressed his hand over mine, moving in the same direction, and pushed firmly upward inside me — while with his other hand he brushed my hair back.</p>
 
@@ -553,7 +553,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Just…"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"I'm… turned on."</p>
 
@@ -615,7 +615,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Like now, when he was focused between my legs wearing the face of an inexperienced, late-blooming boy seeing another person's private parts for the very first time.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>I slid the hands that had been stroking both sides of my groin deeper and began touching my Beta — the place we'd just been moving in together. His eyes widened. His breathing roughened. His shoulders, which looked as solid as stone walls, trembled. He didn't seem to notice, but the grip on my knees had grown very strong.</p>
 
@@ -627,7 +627,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I used to mock that nonsense — the idea that every man but me is a wolf — and think it was only insecure, small-minded people who said things like that."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>His tip — slick with the copious pre-cum typical of an Alpha — kept slipping, barely grazing the entrance without quite entering. That tantalizing contact made my lower body twitch and squirm.</p>
 
@@ -641,7 +641,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Handsome, cute, with a great body — and on top of that, sexy too. How could I not feel anxious?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Joke or earnest. I examined his face.</p>
 
@@ -689,7 +689,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then I'll just have to show you. How sexy Seo Yeehyeon is."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Not knowing what he intended, I could only breathe in ragged gasps — and then, after kissing my lips, he raised his upper body and pulled back. The sensation of his thick cock, which had been locked in so tightly it felt ready to split me, dragging back against my inner walls as it withdrew was so vivid I instinctively raised my head and looked down. As if showing it off, he looked at me with his sweat-drenched face and smiled.</p>
 
@@ -719,7 +719,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"This is Seo Yeehyeon's phone. Whatever happens to the file after — that's entirely up to Seo Yeehyeon."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He watched me closely from beneath his lowered eyelids.</p>
 
@@ -801,7 +801,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A moan escaped even though nothing was touching my body, as though I had received intense stimulation. My arm braced on the sheet trembled, and my chest twitched. He became absorbed in framing my chest on the screen with an almost clinical intensity, adjusting the angle repeatedly.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>His hand stopped, and his gaze slowly lifted to meet mine — because my own hand had begun to caress the nipple on the screen.</p>
 
@@ -911,7 +911,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm your Alpha."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>In the rising tension just before orgasm, his words felt like a small declaration. The furrow between his brows, for a moment, didn't seem caused only by lust. He said it again.</p>
 
@@ -975,11 +975,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Kun."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Having called those names, I understood. How much I had wanted to call him by his name rather than his title.</p>
 
@@ -989,13 +989,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>This time, he called my name. The camera — which had been capturing the crimson flickering of the knotting — was no longer aimed at us. All that faced me was the blue flame leaping from him.</p>
 
 <p>"Come to Chicago with me. Please, come with me."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Will you… come with me?"</p>
 
@@ -1079,7 +1079,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Director."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>His twitching eyebrows seemed to express dissatisfaction at the usual title returning after sex — but he didn't voice it.</p>
 

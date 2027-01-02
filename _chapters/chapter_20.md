@@ -21,7 +21,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His parents had wanted nothing more than for their troublesome second son to behave. They had accepted his terms without argument — no more than thirty-five hours a week, no high-risk surgeries — and hired him on those conditions.</p>
 
-<p>Becoming a doctor in the first place had never been his choice. The arrangement he and his parents had quietly settled into was this: he would hold an internal medicine specialist title, take a clinic in the family hospital where his siblings all held positions, and show up. Minimum responsibility and maximum freedom.</p>
+<p>Becoming a doctor in the first place had never been his choice. The arrangement he and his parents had quietly settled into was this: he would hold an internal medicine specialist title, take a clinic in the family hospital where his siblings all held positions, and show up. </p>
+
+<p>Minimum responsibility and maximum freedom.</p>
 
 <p>It was the life he had wanted, and he had no complaints. Yet sometime after he turned thirty, he had begun to feel something missing. Not having complaints didn't equal satisfaction, and he was cultivated enough to feel a dim, occasional sense of accountability toward himself — about humanity, about the meaning of a finite life — whether he liked it or not.</p>
 
@@ -51,7 +53,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Anyone would think this was your room."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>The tall man — navy Italian linen suit, broad shoulders, a relatively lean waist, hands shoved into his trouser pockets — didn't move a muscle.</p>
 
@@ -67,7 +69,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You…"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Have you ever been bound to an Omega as an Alpha?"</p>
 
@@ -89,7 +91,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>The face now turned toward him wore an expression different from anything he recognized, but he wasn't inclined to make allowances for it.</p>
 
-<p>"Weren't you serious? Calling it dangerous was just a good excuse — I thought you were so smitten with Yeehyeon-ssi you wanted to keep him tucked away in your house. And now here's the great Liu Weikun sitting around talking about pheromones because he got his nose pierced by some Omega? You're insane — "</p>
+<p>"Weren't you serious? Calling it dangerous was just a good excuse — I thought you were so smitten with Yeehyeon-ssi you wanted to keep him tucked away in your house. And now here's the great Liu Weikun sitting around talking about pheromones because some Omega is leading him around by the nose? You're insane..."</p>
 
 <p>The man's eyes twisted with contempt. His distorted mouth extinguished his agitation.</p>
 
@@ -121,7 +123,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He sat him down at the dining table in front of the stark kitchen, which bore almost no signs of habitation — like a model home. He offered a drink; the man nodded and asked if he could smoke.</p>
 
-<p>His appearance called for something strong, so he poured whiskey over ice. The man, who usually showed little reaction to alcohol, took out a cigarette the moment a dish was offered as an ashtray and lit it as though he'd been waiting.</p>
+<p>His appearance called for something strong, so he poured whiskey over ice. The man hadn't shown much interest in the whiskey, but the moment Inwu offered him a plate to use as an ashtray, he took a cigarette from his jacket pocket and put it between his lips as though he'd been waiting for it.</p>
 
 <p>The cigarette burned halfway down. Half the whiskey in the on-the-rocks glasses was emptied. The man said nothing.</p>
 
@@ -155,7 +157,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>There were likely various reasons behind the habit of compromising at a moderate level in everything. He could guess at them. But at this age, he couldn't whine about his circumstances. He also lacked the drive or energy to examine himself from the root.</p>
 
-<p>While calling the man's restraint an unnecessary burden — as though he were carrying some solemn duty — he might actually have quietly admired that intensity, so sharply contrasting with his own life. Probably so.</p>
+<p>Although he had dismissed the man's determination to fight his pheromones, as though carrying some solemn duty, as unnecessary resistance, perhaps he had secretly admired that intensity, so sharply at odds with his own life. Probably so.</p>
 
 <p>"I thought the attraction, interest, and sexual desire evoked by pheromones were all disgusting and unpleasant. And in practice, I never found anyone's pheromones the least bit tempting. But…"</p>
 
@@ -167,7 +169,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Explain it so I can understand. What does this have to do with Yeehyeon-ssi?"</p>
 
-<p>Ignoring him, the man took out a new cigarette and lit it. He drew so deeply his cheeks hollowed, then exhaled a long stream of smoke and asked:</p>
+<p>Ignoring him, the man took out a new cigarette and lit it. </p>
+
+<p>He drew so deeply his cheeks hollowed, then exhaled a long stream of smoke and asked:</p>
 
 <p>"Have you ever heard of a Ghost?"</p>
 
@@ -183,7 +187,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"A Ghost? Hey — isn't that going a bit far back? Ghost is something even Wikipedia covers in about three lines before moving on, a dried-up legend — no, something that couldn't even be verified as having existed in the past, surfacing only in the oral traditions of European royalty. There probably aren't many Alphas or Omegas left who even know the term. Liu Weikun, you're special enough already without dragging in legends like that."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>The man's eyes, watching from across the table, showed no wavering. He knew. He knew this wasn't the kind of person to make something like that up.</p>
 
@@ -211,7 +215,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Avoiding eye contact, the man spoke as if making an excuse, and Inwu slammed his fist on the table, raising his voice.</p>
 
-<p>"So you slept with him two, three more times to confirm that? Knowing it might lead to Changing — whatever that means?"</p>
+<p>"So you slept with him two, three more times to confirm that? Fuck, knowing it might lead to Changing — whatever that is?"</p>
 
 <p>The man's gaze, which had been fixed on a point on the table, snapped sharply toward him.</p>
 
@@ -219,7 +223,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I thought I knew you to some extent — your patterns, if not your essence — but listening to you today, I have no idea who you are."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>The man closed his mouth and drank. His face conceded there was no room for excuses. But he wanted the man to offer something — just enough to satisfy him, or at least to settle the anger.</p>
 
@@ -229,7 +233,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You released pheromones? You?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>The more he listened, the more he felt pushed toward confusion. The man postponed answering. Instead, as though suddenly aware he'd stopped smoking while telling the story, he brought the cigarette to his lips and drew deep. Then he spoke as if something were crumbling in him.</p>
 
@@ -241,7 +245,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"No — this doesn't make sense. Yeehyeon-ssi never detected my pheromones at all."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>The man's fierce eyes demanded an explanation, but he had no intention of being intimidated.</p>
 
@@ -257,7 +261,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Increasingly unable to recognize the man before him, he shrugged and clicked his tongue in a dry laugh.</p>
 
-<p>"That's right. Unfortunately. If he had reacted to my pheromones back then and something had happened between me and Yeehyeon-ssi — he wouldn't have ended up tangled with someone like you."</p>
+<p>"That's right. Unfortunately. If he had reacted to my pheromones back then and something had happened between me and Yeehyeon-ssi, he wouldn't have ended up with someone like you and had his life ruined."</p>
 
 <p>A cold blue gaze pierced him sharply.</p>
 
@@ -267,7 +271,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Whether Seo Yeehyeon thinks of himself as a Beta or is some rare mutation, it's none of my business anyway, and I'm not the type to be curious about others to that degree."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"But I couldn't ignore him. I was watching his every move, I was curious, I wanted to know, I wanted to dig into it — I couldn't help but reach out and touch. If I hadn’t been a Ghost in the first place — "</p>
 
@@ -293,7 +297,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"You've dragged things to this point — whether it matters or not isn't yours to decide."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Most people whose secondary gender manifests after they become adults can't accept the physical changes and fall apart. If a man manifests as an Omega, or a woman as an Alpha, the psychological shock is even greater. There are people who never adapt and take their own lives. It isn't a rare story, as you know. But this — it wasn't his own body manifesting on its own. It was done to him by someone else."</p>
 
@@ -311,9 +315,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He doubted his own hearing. It was as if a sudden brake had been applied and his center of gravity had lurched forward, threatening to send him stumbling. That word choice was as shocking as everything else the man had told him today.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He opened his mouth and lost his words. The man, having become conscious of the word he'd unconsciously chosen — <em>love</em> — averted his eyes for whatever reason. But he made no move to correct or retract what he'd said.</p>
 
@@ -341,7 +345,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Who's the one who made this mess? And now you're talking about worrying Yeehyeon-ssi?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Do you think keeping it hidden now resolves anything? Playing with someone else's life as you please — "</p>
 
@@ -363,7 +367,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Changing someone's body without their knowledge is what you call seriousness? And then, later, offering a pitiful excuse — that your pheromones wanted to bond with him as an Alpha and Omega? That your precious Alpha nature and pheromones desired Seo Yeehyeon?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Strictly speaking, he wasn't Yeehyeon's family or longtime friend — but the man, narrowing his brow and setting his jaw, did not push back against the emotional accusation. He closed his mouth and endured, as if wanting to punish himself through the rebuke.</p>
 
@@ -371,7 +375,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why? Why didn't you just wait until he was one hundred percent Omega and even pregnant before you said anything? Huh?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>The man turned his chin toward his shoulder, tilting his gaze further sideways, and swept his hair back. Sensing the meaning behind that reaction, he clicked his tongue and gripped the neck of the heavy brown liquor bottle.</p>
 
@@ -381,17 +385,17 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"So. What do you want from me? Isn't this the wrong time to be telling me all this?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
-<p>This was a man who had lived keeping even his closest friend in the dark about what he was. There was no way he had come now simply to confess, or to ease the guilt of turning his 'serious partner' into an Omega through conversation.</p>
+<p>This was a man who had lived without revealing even to his closest friend that he was a Ghost. There was no way he had come now simply to confess, or to ease the guilt of turning his 'serious partner' into an Omega by talking about it.</p>
 
 <p>The man couldn't bring himself to speak as the cigarette burned all the way to the filter. He drank two more glasses of whiskey, but only the edges of his eyes reddened slightly — he didn't seem to be drawing any strength from the alcohol.</p>
 
 <p>Stubbing out the cigarette that looked like it wouldn't produce smoke even if drawn, the man spoke in a tight, urgent voice.</p>
 
-<p>"The Changing symptoms have started appearing. He's been feeling unwell."</p>
+<p>"The Changing symptoms have started appearing... The person I'm with, he's been feeling unwell."</p>
 
-<p>"He…?"</p>
+<p>"The person you're with...?"</p>
 
 <p>Ha. He had nothing left to say, so he simply kept shaking his head. The sight of this man readily acknowledging a relationship to someone else, without the slightest aversion to it, was foreign. He never spoke about his purely physical partners one way or another.</p>
 
@@ -443,7 +447,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even if it meant keeping him physically far away from you, you should have removed Yeehyeon-ssi from that situation."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"In the end, you only dragged it out and made things worse — because you were afraid he might refuse to become an Omega and push you away."</p>
 
@@ -477,7 +481,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"When I get back from Chicago — I'll tell him everything. Until then, just help me buy a little time. Please."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"I'm leaving."</p>
 
@@ -519,7 +523,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Hmm. I never said it was because of Liu Weikun, so why are you defending him?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>My ears burned hot. I lowered my head, and hyung laughed — not a mocking laugh that made a joke of my clumsy excuse.</p>
 
@@ -547,7 +551,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Inwu hyung's eyes narrowed ever so slightly, but before I could think anything of it, the door was pulled open from outside.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>As the door opened, he — who had been about to step right in — visibly flinched and stopped. Inwu hyung, sitting with a clear view of the door, raised his wine glass toward him with a smile. His eyes, slightly widened and stiffened, quickly scanned hyung, me, and the wine and crackers on the table. Some inexplicable tension made me stand up awkwardly without thinking.</p>
 
@@ -711,7 +715,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If you leave like this now — "</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Unable to find anything better to say to make him stay, I bit and released my lower lip hard. Not having the courage to look at his face, I dropped my gaze to his shoulder and spoke helplessly.</p>
 
@@ -725,7 +729,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Right now I'm too — anyway, it's better if we're not together."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Whatever you're thinking, I'm leaving because of work. Nothing else."</p>
 
@@ -745,7 +749,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His judgment — that it was better for us not to be together right now — might perhaps have been the slightly more mature decision. Trying to console myself with that, I pulled my legs up onto the sofa, bent my knees, and rested the beer bottle on them. I didn't really know what cigarettes tasted like, but I suddenly felt like having one after a long time without.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>My body stiffened at a mechanical sound mixed in with the rain. The sound of someone entering the door code. I awkwardly got up. My heart began beating fast, but I didn't want to anticipate and then be disappointed. Maybe he had forgotten something. His briefcase was still here. Or maybe he had come back still angry, intending to continue the argument.</p>
 
@@ -755,7 +759,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm sorry for acting so childish."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>As if wanting to make it clear the fault was his, he spoke with emphasis.</p>
 
@@ -823,7 +827,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Tell me not to leave. That you don't like it — whoever it is — me being alone with someone else."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Hearing my own words confirmed through his mouth made my gaze wander in embarrassment. It suddenly seemed strange that I felt more ashamed of what I'd said earlier than of the hand now moving against me beneath my pants.</p>
 
@@ -839,7 +843,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why would I mind?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"That's what I want to do to Seo Yeehyeon-ssi. Why would I mind if you wanted the same thing with me?"</p>
 
@@ -859,7 +863,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I do… So much so that I feel unfamiliar to myself with this childish stubbornness — I want you a lot too, Director."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>With an expression as though he'd heard something he couldn't quite believe, he traced every corner of my face before pressing his lips to mine. Unlike the hand between my legs — rough enough to make his broad shoulders shake — the kiss was slow and deliberate.</p>
 
@@ -891,7 +895,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Even when I'm working — I only think of you lately."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"I'm over thirty. To have nothing but sex on my mind all day — do you know how pathetic I feel?"</p>
 
@@ -911,7 +915,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Here."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Knowing where his next target would be as he mapped out each sensitive point of my body, I swallowed with a shameless anticipation. The hand that had been stroking my cock moved past the back of my hand — which had gone still inside my underwear — and delved deeper. My heels shifted as the back of his hand deliberately rubbed and pressed against my entrance.</p>
 
@@ -965,7 +969,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Why don't you like it? Because it feels good?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>As though he'd struck the exact center of the target, I was speechless. I tried to swallow to wet my dry mouth, but there was nothing to swallow. He pressed his hand over mine, moving in the same direction, and pushed firmly upward inside me — while with his other hand he brushed my hair back.</p>
 
@@ -1031,7 +1035,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Just…"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"I'm… turned on."</p>
 
@@ -1093,7 +1097,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Like now, when he was focused between my legs wearing the face of an inexperienced, late-blooming boy seeing another person's private parts for the very first time.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>I slid the hands that had been stroking both sides of my groin deeper and began touching my Beta — the place we'd just been moving in together. His eyes widened. His breathing roughened. His shoulders, which looked as solid as stone walls, trembled. He didn't seem to notice, but the grip on my knees had grown very strong.</p>
 
@@ -1105,7 +1109,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I used to mock that nonsense — the idea that every man but me is a wolf — and think it was only insecure, small-minded people who said things like that."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>His tip — slick with the copious pre-cum typical of an Alpha — kept slipping, barely grazing the entrance without quite entering. That tantalizing contact made my lower body twitch and squirm.</p>
 
@@ -1119,7 +1123,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Handsome, cute, with a great body — and on top of that, sexy too. How could I not feel anxious?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Joke or earnest. I examined his face.</p>
 
@@ -1167,7 +1171,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Then I'll just have to show you. How sexy Seo Yeehyeon is."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Not knowing what he intended, I could only breathe in ragged gasps — and then, after kissing my lips, he raised his upper body and pulled back. The sensation of his thick cock, which had been locked in so tightly it felt ready to split me, dragging back against my inner walls as it withdrew was so vivid I instinctively raised my head and looked down. As if showing it off, he looked at me with his sweat-drenched face and smiled.</p>
 
@@ -1197,7 +1201,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"This is Seo Yeehyeon's phone. Whatever happens to the file after — that's entirely up to Seo Yeehyeon."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He watched me closely from beneath his lowered eyelids.</p>
 
@@ -1279,7 +1283,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>A moan escaped even though nothing was touching my body, as though I had received intense stimulation. My arm braced on the sheet trembled, and my chest twitched. He became absorbed in framing my chest on the screen with an almost clinical intensity, adjusting the angle repeatedly.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>His hand stopped, and his gaze slowly lifted to meet mine — because my own hand had begun to caress the nipple on the screen.</p>
 
@@ -1389,7 +1393,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I'm your Alpha."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>In the rising tension just before orgasm, his words felt like a small declaration. The furrow between his brows, for a moment, didn't seem caused only by lust. He said it again.</p>
 
@@ -1453,11 +1457,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Awi."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Kun."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>Having called those names, I understood. How much I had wanted to call him by his name rather than his title.</p>
 
@@ -1467,13 +1471,13 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Seo Yeehyeon."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>This time, he called my name. The camera — which had been capturing the crimson flickering of the knotting — was no longer aimed at us. All that faced me was the blue flame leaping from him.</p>
 
 <p>"Come to Chicago with me. Please, come with me."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Will you… come with me?"</p>
 
@@ -1557,7 +1561,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Director."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>His twitching eyebrows seemed to express dissatisfaction at the usual title returning after sex — but he didn't voice it.</p>
 
@@ -1617,7 +1621,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I know this might sound persistent, but — "</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"What did you talk about? With Choi Inwu."</p>
 
@@ -1639,7 +1643,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He said he worried about me getting hurt outside because I seemed too gentle, too accustomed to keeping my mouth shut even when misunderstandings led to being taken advantage of.</p>
 
-<p>But I wasn't the gentle, kind kind of person who stayed silent out of goodness. I was simply a coward — more accustomed to resignation than most, conditioned to avoid situations where problems might surface. A coward who, instead of telling the person I liked who I really was, silently drank beer and enjoyed his worried gaze.</p>
+<p>But I wasn't the gentle, kind kind of person who stayed silent out of goodness. I was simply a coward — more accustomed to resignation than most, conditioned to avoid situations where problems might surface. </p>
+
+<p>A coward who, instead of telling the person I liked who I really was, silently drank beer and enjoyed his worried gaze.</p>
 
 <p>"The wine Choi Inwu brought. Do you know it's one often ordered when people are trying to seduce someone?"</p>
 
@@ -1659,7 +1665,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"About Chicago."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Earlier, because I said it while we were knotted, it might have sounded like something impulsive. I want you to know it wasn't."</p>
 
@@ -1677,7 +1683,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>He said it with conviction, then lowered his head and smiled. Watching his long, solid neck as he swallowed his beer, I took a couple of sips of my own.</p>
 
-<p>It wasn't only him who lacked confidence about a separation of just a few days. The anxiety I felt about his impending absence was instinctive — deep enough that I'd been actively trying not to think about his business trip, even feeling a vague, formless dread about it. This wasn't just the selfish desire to stay close and not be apart. I had never imagined that even once I liked someone and started something with them, I would want such an intimate connection. That he said it first was, honestly, a relief.</p>
+<p>It wasn't only him who lacked confidence about a separation of just a few days. The anxiety I felt about his impending absence was instinctive — deep enough that I'd been actively trying not to think about his business trip, even feeling a vague, formless dread about it. This wasn't just the selfish desire to stay close and not be apart. </p>
+
+<p>I had never imagined that even once I liked someone and started something with them, I would want such an intimate connection. That he said it first was, honestly, a relief.</p>
 
 <p>"After the last exhibition, I said something."</p>
 
@@ -1689,7 +1697,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Maybe that's because I'm someone who stays silent."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>I pressed my lips together once, then continued.</p>
 
@@ -1755,7 +1763,9 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Even if that world included his son.</p>
 
-<p>"That night, after the doctor left, my uncle said over a glass of soju in our kitchen: 'There's nothing physically wrong. It's possible your father has simply chosen to close himself off. He can hear everything and say everything — he may simply have decided not to.'"</p>
+<p><em>"There's nothing physically wrong. It's possible your father has simply chosen to close himself off. He can hear everything and say everything — he may simply have decided not to."</em></p>
+
+<p>That was what my uncle had said that night, after the doctor left, as he drank soju in our kitchen.</p>
 
 <p>I think I understood.</p>
 
@@ -1777,7 +1787,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>Sitting with my knees drawn up, hands loosely clasped in front of my ankles, I paused in my story and looked up at him — hoping his expression wasn't one of too much pain.</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Hmm…"</p>
 
@@ -1791,7 +1801,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"No — I just hoped it was that you… somehow, as time passed, hanging out with friends got more fun, and painting felt trivial. That you naturally drifted away from the brush through the whims of adolescence. Maybe."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"Because I was afraid I'd hear a story like this."</p>
 
@@ -1801,7 +1811,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"It would be a lie to say it's nothing — but now, it doesn't feel like I'm going to die from it anymore. I haven't overcome it, but it's become duller."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He was looking at me as if to ask, <em>is that something you can actually say?</em> — but I could read in his expression that he was holding himself back, knowing such words wouldn't help me and would only pour out raw emotion he'd regret later.</p>
 
@@ -1815,7 +1825,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"In that process — the emotions I couldn't properly handle — they probably distorted my inner self into an unnatural shape. And I let myself freeze in that state."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He couldn't easily open his mouth. Complex, varied emotions surfaced and faded in his eyes as he looked at me.</p>
 
@@ -1825,7 +1835,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>I lowered my head further, resting my chin on my knees. I couldn't help thinking of Morae and hyung, Yuni nuna, and Juhan hyung — all fighting so hard to push through the obstacles in front of their lives. I felt small by comparison.</p>
 
-<p>"But I think I've realized — what I was pursuing wasn't peace or safety. It was numbness. It was just another form of silence, different from my father's. I was the one who gagged myself."</p>
+<p>"But I think I've realized — what I was pursuing wasn't peace or safety. It was a life without flavor. It was just another form of silence, different from my father's. I was the one who gagged myself."</p>
 
 <p>The path they each chose might not be the one absolutely correct answer. Their present selves might not be perfect either. Behind every choice I'd witnessed and heard about, someone had to sacrifice something. What mattered was that I felt ashamed before their choices and their efforts to take responsibility for them.</p>
 
@@ -1847,7 +1857,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"This may sound presumptuous, and it's probably — still too early to say."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"But right now — just a little — I think I might be able to understand my father. Not fully, of course. I still have so many things I want to ask, and the resentment and hatred are so large that I'm afraid to even ask them and hear the answers. But I do have this vague feeling — that I might understand a little."</p>
 
@@ -1875,7 +1885,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"I already cried enough before."</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"And now — because Kun is here. Because Awi is here."</p>
 
@@ -1887,7 +1897,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I think that?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>"That I'm not alone anymore — because you're here, Director. Am I… wrong to think that?"</p>
 
@@ -1895,7 +1905,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Can I speak frankly?"</p>
 
-<p>"……."</p>
+<p>“…….”</p>
 
 <p>He cupped my chin and tilted my face up to meet his eyes, and when I looked at him, my eyes burned.</p>
 

@@ -15,7 +15,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Did you sleep well?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Lying on my side, I slowly blinked, eyes cast downward toward my chest, and raised my head from the pillow at the voice coming from above me.</p>
 
@@ -63,7 +63,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>His unmistakably romantic expressions of affection sent a tingle down my spine first thing in the morning. Starting the day surrounded by such affection the moment I opened my eyes was… probably not good for my heart.</p>
 
-<p>"Did we sleep together? Or did you just arrive a little while ago?"</p>
+<p>"Did we... fall asleep together? Or did you just come down a little while ago?"</p>
 
 <p>I carefully placed my hand over the fingers touching the rim of my ear and asked.</p>
 
@@ -77,11 +77,11 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"Still... it's a shame."</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>His hand, which had been at my ear, shifted to cup my cheek broadly, his gaze asking what, exactly, was such a shame. His large palm — big enough to cover my entire face — always felt good, and I instinctively rubbed my cheek against it like a calm cat or dog.</p>
 
-<p>"It was the first time we slept together, and I didn't even know..."</p>
+<p>"It was the first time we'd fallen asleep together, and I didn't even know..."</p>
 
 <p>His lips curved softly. The affection in his gaze as he looked at me was more than enough to feel, even through his eyes alone. For someone like me, those expressions were perhaps easier to understand and more trustworthy than words.</p>
 
@@ -115,7 +115,7 @@ excerpt_separator: "<!-- section-excerpt-end -->"
 
 <p>"If we... have sex... does that really mean we can't stay together until morning?"</p>
 
-<p>"......"</p>
+<p>“…….”</p>
 
 <p>Seeing the slight flutter in his eyelids, I suddenly realized how foolish my question was and had the strong urge to bury my face in the pillow. As expected, he let out a low chuckle a moment later. And this time, he cupped my face with both hands.</p>
 
